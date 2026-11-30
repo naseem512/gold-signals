@@ -34,11 +34,12 @@
     if (settings.mode !== 'active') { settings.mode = 'active'; store.set('nt_mode', 'active'); migratedToActive = true; }
   }
   let inst = MARKETS.byId(settings.market);
-  let timer = null, loading = false, lastView = null, loadSeq = 0, lastSource = '', lastData = null, lastBasePrice = null, mkt = { closed: false, stale: false };
+  let timer = null, loading = false, lastView = null, loadSeq = 0, lastSource = '', lastData = null, lastBasePrice = null, shown = null, newsEvents = [], mkt = { closed: false, stale: false };
 
   // ---------- formatting ----------
   const fmtP = (n, d = inst.digits) => n == null || !isFinite(n) ? '—' : Number(n).toFixed(d);
   const fmt = (n, d = 2) => n == null || !isFinite(n) ? '—' : Number(n).toFixed(d);
+  const pips = d => Math.round(d / inst.pip).toLocaleString('en-US');
   const money = n => (n < 0 ? '-$' : '$') + Math.abs(n).toFixed(2);
   const fmtTime = t => new Date(t).toLocaleString([], { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -214,6 +215,7 @@
 
     renderSignal(candles, ind, bt, lastClosed, price, trend);
     renderAnalysis(candles, ind, lastClosed, price, trend);
+    renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt);
     drawChart();
     renderReport(candles, btF, btN, lastClosed);
   }
@@ -312,6 +314,7 @@
   // Shows a trade (a strategy signal, or the always-on trend trade) with levels, MT5 order and steps.
   function showTrade(active, lastClosed, price, isTrend) {
     const card = $('signalCard');
+    shown = { t: active, isTrend, market: inst.id, mode: settings.mode };
     const dir = active.side === 'BUY' ? 1 : -1;
     const isNew = active.index === lastClosed;
     const progR = (price - active.entry) * dir / active.slDist;
@@ -336,8 +339,9 @@
     $('quick').innerHTML =
       cell('', active.pending ? 'Stop price' : 'Entry', 'qE', fmtP(active.entry), active.pending ? `Abhi ${fmtP(price)}` : 'Market price') +
       cell('', 'Lot', 'qL', esc(sized.sizeText).replace(' lot', ''), `Risk ${money(riskUsd)}`) +
-      cell('sl', 'Stop Loss', 'qS', fmtP(active.sl), `${fmtP(active.slDist)} ${dir > 0 ? 'neeche' : 'upar'}`) +
-      cell('tp', 'Take Profit', 'qT', fmtP(active.tp2), `Munafa ~${money(riskUsd * GS.CONFIG.TARGET_R)}`);
+      cell('sl', 'Stop Loss', 'qS', fmtP(active.sl), `${pips(active.slDist)} pips · -${money(riskUsd)}`) +
+      cell('tp', 'Take Profit', 'qT', fmtP(active.tp2), `${pips(active.slDist * GS.CONFIG.TARGET_R)} pips · +${money(riskUsd * GS.CONFIG.TARGET_R)}`);
+    if (shown) { shown.lotText = sized.sizeText; shown.riskUsd = riskUsd; }
     $('quickLine').innerHTML = `TP1 <b>${fmtP(active.tp1)}</b> par aadha band karein, phir SL entry par · Risk ${fmt(riskUsd / settings.balance * 100, 1)}% of balance`
       + (sized.risk.tooBig ? ` <span class="bad">· 0.01 lot bhi aapke ${fmt(settings.risk, 1)}% risk se zyada hai</span>` : '');
     renderLotCalc(active, price, sized);
@@ -374,6 +378,112 @@
         : `<p class="lot-ok">✅ Is trade ke liye sahi volume: <b>${sized.sizeText}</b> (nuqsan ho to ~${money(sized.risk.usd)}, TP par munafa ~${money(sized.risk.usd * GS.CONFIG.TARGET_R)}). Is se zyada na rakhein.</p>`}
       <table class="bt lot-table"><thead><tr><th>Balance</th><th>Lot (${fmt(settings.risk, 1)}% risk)</th><th>SL par nuqsan</th></tr></thead><tbody>${rows}</tbody></table>
       <p class="fine">Formula: lot = (balance × risk%) ÷ (SL ka faasla × ${perLot.toLocaleString('en-US')}), neeche 0.01 tak round. Balance aur risk Settings mein badlein (abhi ${money(settings.balance)}, ${fmt(settings.risk, 1)}%). Naye trader ke liye 1% ya kam behtar hai.</p>`;
+  }
+
+  // ---------- market sessions (Pakistan time) ----------
+  function renderSessions() {
+    const h = new Date().getUTCHours();
+    const S = [['Asia', 0, 9, '5AM-2PM'], ['London', 7, 16, '12PM-9PM'], ['New York', 12, 21, '5PM-2AM']];
+    const open = S.filter(s => h >= s[1] && h < s[2]).map(s => s[0]);
+    $('sessions').innerHTML = S.map(s => `<span class="${open.includes(s[0]) ? 'on' : ''}">${s[0]} <small>${s[3]}</small></span>`).join('')
+      + `<em>${mkt.closed ? 'Market band' : open.includes('London') && open.includes('New York') ? 'London + NY: sab se tez waqt' : open.length ? open.join(' + ') + ' khula' : 'Halka waqt'}</em>`;
+  }
+
+  // ---------- economic calendar (news.json written by the cloud job) ----------
+  async function loadNews() {
+    try { newsEvents = (await (await fetch('news.json?t=' + Date.now(), { cache: 'no-store' })).json()).events || []; } catch { newsEvents = []; }
+    renderNews();
+  }
+  const pkt = t => new Date(t).toLocaleString([], { weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+  function renderNews() {
+    const now = Date.now();
+    const up = newsEvents.filter(e => e.t > now - 60 * 60 * 1000).slice(0, 8);
+    $('newsList').innerHTML = up.length ? up.map(e => {
+      const mins = Math.round((e.t - now) / 60000);
+      const when = mins < -1 ? 'abhi guzri' : mins < 60 ? `${Math.max(0, mins)} min baad` : mins < 24 * 60 ? `${Math.round(mins / 60)} ghante baad` : '';
+      return `<li><span><b>${esc(e.title)}</b> <small>${pkt(e.t)}${e.forecast ? ' · forecast ' + esc(e.forecast) : ''}</small></span><span class="res ${mins < 60 && mins > -30 ? 'loss' : 'plan'}">${when || 'USD'}</span></li>`;
+    }).join('') : '<li class="muted">Agle dino mein koi bari USD khabar nahi (ya data abhi nahi aaya).</li>';
+    const hot = newsEvents.find(e => e.t > now - 30 * 60 * 1000 && e.t < now + 60 * 60 * 1000);
+    const w = $('newsWarn');
+    if (hot) {
+      const mins = Math.round((hot.t - now) / 60000);
+      w.textContent = `⚠ ${mins > 0 ? mins + ' minute baad' : 'Abhi abhi'}: ${hot.title} (USD bari khabar). Is waqt nayi trade na lagayein, market bahut tez aur ulta-pulta hilti hai.`;
+      w.hidden = false;
+    } else w.hidden = true;
+  }
+
+  // ---------- signal copy / share (Telegram-style text) ----------
+  function signalText() {
+    if (!shown) return '';
+    const t = shown.t, m = MARKETS.byId(shown.market);
+    const f = n => Number(n).toFixed(m.digits);
+    return [
+      `${m.id} ${t.pending ? t.side + ' STOP @ ' + f(t.entry) : t.side + ' @ ' + f(t.entry)}`,
+      `SL: ${f(t.sl)}`, `TP1: ${f(t.tp1)}`, `TP2: ${f(t.tp2)}`,
+      shown.lotText ? `Lot: ${shown.lotText}` : '',
+      `(${t.pending ? 'Pending order' : shown.isTrend ? 'Trend trade' : 'Signal'} · Naseem Trader)`,
+    ].filter(Boolean).join('\n');
+  }
+
+  // ---------- my trades journal (stored on this phone) ----------
+  const jGet = () => { try { return JSON.parse(store.get('nt_journal', '[]')) || []; } catch { return []; } };
+  const jSet = a => store.set('nt_journal', JSON.stringify(a.slice(-100)));
+  function takeTrade() {
+    if (!shown) return;
+    const t = shown.t, a = jGet();
+    const key = shown.market + t.side + Math.round(t.entry * 100);
+    if (a.some(x => x.key === key && Date.now() - x.at < 6 * H)) { toast('Ye trade pehle se save hai'); return; }
+    a.push({ key, at: Date.now(), market: shown.market, side: t.side, kind: t.pending ? 'pending' : shown.isTrend ? 'trend' : 'signal',
+      entry: t.entry, sl: t.sl, tp1: t.tp1, tp2: t.tp2, slDist: t.slDist, lot: shown.lotText || '', riskUsd: shown.riskUsd || 0, iv: MODE().iv, status: 'open' });
+    jSet(a); toast('Save ho gaya: Report → Meri trades'); renderJournal(lastView && lastView.candles);
+  }
+  // Resolve saved trades against the candles of the market on screen (closed results are stored for good).
+  function renderJournal(candles) {
+    const a = jGet();
+    if (candles) for (const j of a) {
+      if (j.status !== 'open' && j.status !== 'pending' || j.market !== inst.id || j.iv !== MODE().iv) continue;
+      const k = candles.findIndex(c => c.t + j.iv > j.at);
+      if (k < 0) continue;
+      let start = k - 1;
+      if (j.kind === 'pending') {
+        const dir = j.side === 'BUY' ? 1 : -1;
+        const f = candles.findIndex((c, i) => i >= k && (dir > 0 ? c.h >= j.entry : c.l <= j.entry));
+        if (f < 0) { j.status = Date.now() - j.at > 12 * H ? 'expired' : 'pending'; continue; }
+        start = f - 1;
+      }
+      const lc = candles[candles.length - 1].t + j.iv > Date.now() ? candles.length - 2 : candles.length - 1;
+      const r = GS.resolve({ index: start, side: j.side, entry: j.entry, sl: j.sl, tp1: j.tp1, tp2: j.tp2, slDist: j.slDist }, candles, lc);
+      if (r.result === 'open') { j.status = 'open'; j.live = (candles[candles.length - 1].c - j.entry) * (j.side === 'BUY' ? 1 : -1) / j.slDist; j.tp1Hit = r.tp1Hit; }
+      else { j.status = r.exit; j.r = r.r; j.tp1Hit = r.tp1Hit; }
+    }
+    jSet(a);
+    const closed = a.filter(j => j.r != null), usd = closed.reduce((s, j) => s + j.r * j.riskUsd, 0);
+    $('jSum').textContent = closed.length ? `${closed.length} band · ${closed.filter(j => j.r > 0).length} jeet · ${usd >= 0 ? '+' : ''}${money(usd)}` : '';
+    if (!a.length) return;
+    $('journal').innerHTML = a.slice().reverse().map((j, idx) => {
+      const m = MARKETS.byId(j.market), f = n => Number(n).toFixed(m.digits);
+      const lab = j.status === 'open' ? `Chal rahi ${j.live != null ? (j.live >= 0 ? '+' : '') + fmt(j.live, 1) + 'R' : ''}`
+        : j.status === 'pending' ? 'Order abhi khula nahi' : j.status === 'expired' ? 'Order expire (khula nahi)'
+        : `${{ tp: 'TP2', sl: j.tp1Hit ? 'SL (TP1 ke baad)' : 'SL', time: 'Time' }[j.status] || j.status} ${j.r >= 0 ? '+' : ''}${money(j.r * j.riskUsd)}`;
+      const cls = j.status === 'open' || j.status === 'pending' ? 'open' : j.status === 'expired' ? 'muted' : j.r > 0 ? 'win' : 'loss';
+      return `<li><span><span class="tag ${j.side.toLowerCase()}">${j.side}</span> ${m.id} ${f(j.entry)} <small>${fmtTime(j.at)} · ${j.lot || ''}</small></span><span class="res ${cls}">${lab}</span><button class="jdel" data-i="${a.length - 1 - idx}" type="button" aria-label="Delete">×</button></li>`;
+    }).join('');
+  }
+
+  // ---------- monthly performance of the app's own signals ----------
+  function renderMonths(bt) {
+    const by = {};
+    for (const t of bt.trades) if (t.result !== 'open') {
+      const k = new Date(t.time).toISOString().slice(0, 7);
+      const b = by[k] = by[k] || { n: 0, w: 0, r: 0, p: 0 };
+      b.n++; if (t.r > 0) b.w++; b.r += t.r; b.p += t.r * t.slDist / inst.pip;
+    }
+    const keys = Object.keys(by).sort().reverse();
+    $('monthBody').innerHTML = keys.length ? keys.map(k => {
+      const b = by[k], pct = b.r * settings.risk;
+      return `<tr><td>${new Date(k + '-01T00:00:00Z').toLocaleDateString([], { month: 'short', year: '2-digit' })}</td><td>${b.n}</td><td>${Math.round(b.w / b.n * 100)}%</td><td class="${b.p >= 0 ? 'up' : 'down'}">${b.p >= 0 ? '+' : ''}${Math.round(b.p).toLocaleString('en-US')}</td><td class="${b.r >= 0 ? 'up' : 'down'}">${b.r >= 0 ? '+' : ''}${fmt(b.r, 1)}R (${pct >= 0 ? '+' : ''}${fmt(pct, 1)}%)</td></tr>`;
+    }).join('') : '<tr><td colspan="5" class="muted">—</td></tr>';
+    $('monthNote').textContent = `${inst.id} · ${GS.MODES[settings.mode].name} mode ke signals, spread ka kharcha shamil, har trade par ${fmt(settings.risk, 1)}% risk maan kar. Loss wali trades bhi gini gayi hain. Ye app ke rules ka hisaab hai, kisi ki asal trades ka nahi.`;
   }
 
   function lateReason(active, isNew, progR) {
@@ -908,6 +1018,21 @@
     $('calibInfo').textContent = 'Reset ho gaya. App ab asal spot price dikhayegi.';
     if (lastData) render(lastData.candles, lastData.source, lastData.offset);
   });
+  $('btnTook').addEventListener('click', takeTrade);
+  $('btnShare').addEventListener('click', async () => {
+    const txt = signalText();
+    if (!txt) return;
+    if (navigator.share) { try { await navigator.share({ text: txt }); return; } catch { /* fall back to copy */ } }
+    copyText(txt);
+  });
+  $('journal').addEventListener('click', e => {
+    const b = e.target.closest('.jdel');
+    if (!b) return;
+    const a = jGet(); a.splice(+b.dataset.i, 1); jSet(a);
+    if (!a.length) $('journal').innerHTML = '<li class="muted">Abhi koi trade save nahi.</li>';
+    renderJournal(lastView && lastView.candles);
+  });
+  loadNews(); setInterval(loadNews, 30 * 60 * 1000);
   $('quick').addEventListener('click', e => {
     const btn = e.target.closest('.copy[data-copy]');
     if (btn) copyText($(btn.dataset.copy).textContent);
@@ -941,7 +1066,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 20;
+  const APP_VERSION = 21;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

@@ -502,3 +502,9 @@ test('Setup alerts: only when the setup changes, at most 2 a day', () => {
   assert.ok(counts.length > 10);
   assert.ok(counts.every(c => c <= 2));
 });
+
+test('Every market has a pip size (gold 0.1)', () => {
+  for (const m of M.INSTRUMENTS) assert.ok(m.pip > 0, m.id);
+  assert.equal(M.byId('XAUUSD').pip, 0.1);
+  assert.equal(M.byId('EURUSD').pip, 0.0001);
+});

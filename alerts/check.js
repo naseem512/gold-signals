@@ -16,6 +16,8 @@ const M = require('../instruments.js');
 
 const H = GS.HOUR;
 const STATE_FILE = path.join(__dirname, 'state.json');
+const NEWS_FILE = path.join(__dirname, '..', 'news.json'); // served by GitHub Pages, read by the app
+let NEWS_NOTE = '';
 const NTFY = (process.env.NTFY_SERVER || 'https://ntfy.sh').replace(/\/$/, '');
 const KEY = (process.env.TWELVEDATA_KEY || '').trim();
 const DRY = process.env.DRY_RUN === '1';
@@ -69,7 +71,36 @@ async function candlesFor(inst, tf = '1H') {
   return inst.closesWeekend ? GS.marketCandles(c) : c;
 }
 
+// High-impact USD news (ForexFactory weekly calendar, free). Refreshed every 6 hours; news.json is only
+// rewritten when the list changes, so the repo isn't committed to for nothing.
+async function updateNews(state, now) {
+  let cur = null;
+  try { cur = JSON.parse(fs.readFileSync(NEWS_FILE, 'utf8')); } catch { /* first run */ }
+  if (cur && state.newsAt && now - Date.parse(state.newsAt) < 6 * H) return cur;
+  const ev = [];
+  for (const w of ['thisweek', 'nextweek']) {
+    try {
+      const list = await getJSON(`https://nfs.faireconomy.media/ff_calendar_${w}.json`, 2);
+      for (const e of list) if (e.impact === 'High' && (e.country === 'USD' || e.country === 'All'))
+        ev.push({ t: Date.parse(e.date), title: e.title, country: e.country, forecast: e.forecast || '', previous: e.previous || '' });
+    } catch (e) { console.log(`news ${w}: ${e.message}`); }
+  }
+  if (!ev.length) return cur;
+  state.newsAt = new Date(now).toISOString();
+  const seen = new Set(), events = ev.filter(e => isFinite(e.t) && !seen.has(e.t + e.title) && seen.add(e.t + e.title)).sort((a, b) => a.t - b.t);
+  const out = { events };
+  if (!cur || JSON.stringify(cur.events) !== JSON.stringify(events)) fs.writeFileSync(NEWS_FILE, JSON.stringify(out, null, 1) + '\n');
+  return out;
+}
+
+const pkTime = t => new Date(t).toLocaleTimeString('en-GB', { timeZone: 'Asia/Karachi', hour: '2-digit', minute: '2-digit' });
+function newsNote(news, now) {
+  const next = (news && news.events || []).find(e => e.t > now - 30 * 60 * 1000 && e.t < now + 3 * H);
+  return next ? `\n⚠ ${pkTime(next.t)} (PK time): ${next.title} (USD bari khabar). Khabar se 30 min pehle aur baad trade na lein.` : '';
+}
+
 async function notify(inst, ev, mode = 'active') {
+  if (NEWS_NOTE && /karein|trade|STOP/.test(ev.title)) ev = { ...ev, body: ev.body + NEWS_NOTE };
   // "App kholein" opens the app on the same market and mode, so the card shows this trade with its lot size.
   const url = `${M.APP_URL}?m=${inst.id}&mode=${mode}`;
   await post(M.topicFor(inst.id, mode), ev, url);
@@ -215,6 +246,7 @@ async function main() {
 
   const state = fs.existsSync(STATE_FILE) ? JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')) : {};
   state.markets = state.markets || {};
+  try { NEWS_NOTE = newsNote(await updateNews(state, now), now); } catch (e) { console.log('news: ' + e.message); }
   let failures = 0;
   for (const inst of M.INSTRUMENTS) {
     try {

@@ -43,6 +43,9 @@
   // One topic with the signals of every market's picked mode (only markets graded ok/strong get a pick).
   const ALL_TOPIC = NTFY_BASE + '-all';
   const topicFor = (id, mode = 'active') => NTFY_BASE + '-' + id.toLowerCase() + (mode === 'active' ? '' : '-' + mode);
+  // Pip size as traders count it (gold 0.1, most forex 0.0001, JPY pairs 0.01, BTC $1, ETH $0.1).
+  const PIP = { XAUUSD: 0.1, XAGUSD: 0.01, EURUSD: 0.0001, GBPUSD: 0.0001, USDJPY: 0.01, BTCUSD: 1, ETHUSD: 0.1 };
+  INSTRUMENTS.forEach(m => { m.pip = PIP[m.id] || Math.pow(10, -m.digits) * 10; });
   const byId = id => INSTRUMENTS.find(m => m.id === id) || INSTRUMENTS[0];
 
   // PAXG (Binance) trades a few dollars away from spot gold, which is what MT5 brokers quote.

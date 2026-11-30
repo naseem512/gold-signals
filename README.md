@@ -105,3 +105,13 @@ DRY_RUN=1 node alerts/check.js
 - A trend trade now needs a score of 7/7, or 6/7 with price on the trend side of EMA21: PF 1.59 / 1.46 (was 1.48 / 1.38), available about 55% of the time.
 - The hero price updates every 5 seconds from the Binance ticker, with the spot and broker gaps applied.
 - Why mostly SELL lately: gold has been falling since September. Over 2.5 years the app gave 144 BUY and 101 SELL.
+
+## v4.3: features common in competitor signal apps
+Common features from a scan of signal apps and Telegram gold bots, and what the app does for each:
+- **Performance history, losses included:** Report → monthly table of the app's own signals with trades, win %, pips, and R/% at your risk.
+- **News warnings (economic calendar):** the cloud job pulls high-impact USD events from the free ForexFactory weekly feed every 6h into `news.json`. The app lists them in Pakistan time and shows a warning from 60 min before an event to 30 min after it. Alerts sent within 3h of an event get a news line.
+- **Market sessions:** Asia, London and New York, with a note on the London–NY overlap.
+- **Pips:** shown next to SL and TP (gold pip = 0.1).
+- **Copy-paste / share format:** "📋 Signal copy" gives Telegram-style text (side, entry, SL, TP1, TP2, lot).
+- **Trade journal:** "✓ Maine ye trade li" saves the trade on the phone. Report → Meri trades tracks it to TP, SL or expiry (pending) and shows the $ result.
+- **Not added:** inflated accuracy claims ("80-90% win"), which none of these apps prove with audited data, and an auto-trading EA, which needs the user's explicit decision.

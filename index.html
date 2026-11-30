@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=20">
+  <link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=20" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=21" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -35,6 +35,7 @@
         <div class="price" id="price">—</div>
         <div class="price-meta"><span id="change">—</span> · <span id="source">—</span></div>
         <div class="price-note" id="priceNote" hidden></div>
+        <div class="sessions" id="sessions"></div>
       </div>
 
       <div class="card signal-card" id="signalCard">
@@ -45,10 +46,15 @@
         <div class="signal" id="signalText">—</div>
         <div class="note" id="signalNote"></div>
         <div class="meter" id="meter" hidden></div>
+        <div class="warn-box news-warn" id="newsWarn" hidden></div>
 
         <div id="tradeBox" hidden>
           <div class="quick" id="quick"></div>
           <div class="quick-line" id="quickLine"></div>
+          <div class="btn-row">
+            <button class="ghost" id="btnTook" type="button">✓ Maine ye trade li</button>
+            <button class="ghost" id="btnShare" type="button">📋 Signal copy</button>
+          </div>
           <details class="more lotcalc" id="lotWrap">
             <summary id="lotSum">Lot (volume) kitna rakhein?</summary>
             <div id="lotCalc"></div>
@@ -67,6 +73,12 @@
         <p class="analysis-verdict" id="analysisVerdict">—</p>
         <ul class="checks analysis-checks" id="analysisChecks"></ul>
         <ul class="analysis" id="analysis"><li class="muted">—</li></ul>
+      </div>
+
+      <div class="card">
+        <div class="label">Bari khabrein (USD) · Pakistan time</div>
+        <ul class="history news" id="newsList"><li class="muted">Loading…</li></ul>
+        <p class="fine">NFP, CPI, FOMC jaisi khabron par gold minton mein $20-50 hil jata hai. Khabar se 30 minute pehle aur 30 minute baad tak nayi trade na lein.</p>
       </div>
 
       <div class="card chart-card">
@@ -119,6 +131,20 @@
         <div class="label">Is market par strategy</div>
         <div class="verdict-text" id="verdictText">—</div>
         <div class="note" id="verdictNote"></div>
+      </div>
+
+      <div class="card">
+        <div class="row-between"><span class="label">Meri trades</span><span class="muted small-txt" id="jSum"></span></div>
+        <ul class="history" id="journal"><li class="muted">Abhi koi trade save nahi. Trade lagane ke baad card par "✓ Maine ye trade li" dabayein; app khud SL/TP ka nateeja track karegi.</li></ul>
+      </div>
+
+      <div class="card">
+        <div class="label">Mahana performance (app ke signals, loss samait)</div>
+        <table class="bt month-table">
+          <thead><tr><th>Mahina</th><th>Trades</th><th>Jeet</th><th>Pips</th><th>Nateeja</th></tr></thead>
+          <tbody id="monthBody"><tr><td colspan="5" class="muted">—</td></tr></tbody>
+        </table>
+        <p class="fine" id="monthNote"></p>
       </div>
 
       <div class="card">
@@ -229,7 +255,7 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v4.2</p>
+      <p class="version">Naseem Trader v4.3</p>
     </section>
   </main>
 
@@ -241,9 +267,9 @@
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=20"></script>
-  <script src="indicators.js?v=20"></script>
-  <script src="platforms.js?v=20"></script>
-  <script src="app.js?v=20"></script>
+  <script src="instruments.js?v=21"></script>
+  <script src="indicators.js?v=21"></script>
+  <script src="platforms.js?v=21"></script>
+  <script src="app.js?v=21"></script>
 </body>
 </html>

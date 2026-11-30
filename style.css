@@ -289,3 +289,16 @@ details.more .checks { margin-top: 8px; }
 .lot-table { margin-top: 8px; }
 .lot-table tr.me td { color: var(--gold); font-weight: 700; }
 .lot-table .bad { color: var(--sell); }
+
+/* ---------- v4.3: sessions, news, journal, months ---------- */
+.sessions { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 8px; font-size: 11px; }
+.sessions span { padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.sessions span small { opacity: .8; }
+.sessions span.on { color: var(--buy); border-color: rgba(32,197,107,.5); background: var(--buy-bg); }
+.sessions em { flex-basis: 100%; text-align: center; font-style: normal; color: var(--muted); font-size: 11px; }
+.news-warn { font-weight: 600; }
+.history.news li small, #journal li small { display: block; color: var(--muted); font-size: 11px; }
+#journal li { position: relative; padding-right: 30px; }
+.jdel { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); background: none; border: 0; color: var(--muted); font-size: 18px; }
+.month-table td.up { color: var(--buy); } .month-table td.down { color: var(--sell); }
+.btn-row .ghost { font-size: 13px; padding: 9px 8px; }
