@@ -256,6 +256,27 @@
     showTrade(active, lastClosed, price, false);
   }
 
+  // Strength meter (0-100%): how many of the 7 checks agree with the 4H trend. Tested buckets: 6-7 good,
+  // 4-5 weak, 0-3 avoid (see GS.strengthAt).
+  function strengthText(st) {
+    const side = st.dir > 0 ? 'BUY' : 'SELL';
+    return st.score === 7 ? `${side}: bahut mazboot (7/7). Laga do.`
+      : st.score === 6 ? `${side}: mazboot (6/7). Laga sakte hain.`
+      : st.score >= 4 ? `${side} ki taraf jhukao, lekin kamzor (${st.score}/7). Intezar karein ya pending order.`
+      : `Rukh kamzor (${st.score}/7). Trade na karein.`;
+  }
+  function renderMeter(st) {
+    const el = $('meter');
+    if (!st || mkt.closed || mkt.stale) { el.hidden = true; return; }
+    const side = st.dir > 0 ? 'BUY' : 'SELL', cls = st.score >= 6 ? (st.dir > 0 ? 'buy' : 'sell') : st.score >= 4 ? 'mid' : 'low';
+    const word = st.score >= 6 ? 'LAGA DO' : st.score >= 4 ? 'INTEZAR' : 'TRADE NAHI';
+    el.className = 'meter ' + cls;
+    el.innerHTML = `<div class="meter-top"><span>${side} taqat</span><b>${st.pct}%</b><em>${word}</em></div>
+      <div class="meter-bar"><i style="width:${st.pct}%"></i></div>
+      <div class="meter-dots">${st.factors.map(f => `<span class="${f.ok ? 'ok' : ''}" title="${esc(f.label)}"></span>`).join('')}</div>`;
+    el.hidden = false;
+  }
+
   // Plain-language chart + market analysis shown under the trade card.
   function renderAnalysis(candles, ind, i, price, trend) {
     const htf = ind.htf[i], r = ind.rsi[i], a = ind.atr[i], tf = MODE().tf;
@@ -272,9 +293,10 @@
     const vol = a / atrAvg;
     const dir = trend === 'up' && htf === 'up' ? 1 : trend === 'down' && htf === 'down' ? -1 : 0;
     const right = dir && (price - ind.e21[i]) * dir >= 0;
-    const verdict = !dir ? 'Rukh saaf nahi: 1H aur 4H alag taraf hain. Is waqt trade se bachna behtar hai.'
-      : right ? `${dir > 0 ? 'BUY' : 'SELL'} ka rujhan mazboot hai: dono trend ${dir > 0 ? 'upar' : 'neeche'} aur price sahi taraf.`
-      : `${dir > 0 ? 'BUY' : 'SELL'} ka rujhan hai, lekin price abhi ulti taraf (pullback) mein hai. Wapas aane par entry behtar hai.`;
+    const st = GS.strengthAt(ind, candles, i, price);
+    renderMeter(st);
+    const verdict = !st ? 'Data kam hai.' : strengthText(st);
+    $('analysisChecks').innerHTML = st ? `<li class="ok">4H trend ${st.dir > 0 ? 'upar' : 'neeche'} (bunyaad)</li>` + st.factors.map(f => `<li class="${f.ok ? '' : 'bad'}">${esc(f.label)}</li>`).join('') : '';
     $('analysis').innerHTML = [
       `<li><span>Rukh (${tf})</span><b>${w(trend)}</b><small>EMA50 ${ind.e50[i] > ind.e200[i] ? '>' : '<'} EMA200, price EMA200 se ${price > ind.e200[i] ? 'upar' : 'neeche'}</small></li>`,
       `<li><span>Bara rukh (4H)</span><b>${w(htf)}</b><small>4H candles ka EMA50</small></li>`,
@@ -284,7 +306,7 @@
       `<li><span>Moving averages</span><b>Price ${price > ind.e21[i] ? 'EMA21 se upar' : 'EMA21 se neeche'}</b><small>${pos(price, ind.e50[i], 'EMA50')}, ${pos(price, ind.e200[i], 'EMA200')}</small></li>`,
     ].join('');
     $('analysisVerdict').textContent = verdict;
-    $('analysisVerdict').className = 'analysis-verdict ' + (!dir ? 'muted' : dir > 0 ? 'buy' : 'sell');
+    $('analysisVerdict').className = 'analysis-verdict ' + (!st || st.score < 6 ? 'muted' : st.dir > 0 ? 'buy' : 'sell');
   }
 
   // Shows a trade (a strategy signal, or the always-on trend trade) with levels, MT5 order and steps.
@@ -368,11 +390,7 @@
     return {
       side, kind: 'trend', entry: price, slDist: d, index: i, time: Date.now(), tp1Hit: false,
       sl: price - dir * d, tp1: price + dir * d * GS.CONFIG.TP1_R, tp2: price + dir * d * GS.CONFIG.TARGET_R,
-      checks: [
-        { label: `${MODE().tf} trend ${w} hai`, ok: true },
-        { label: `4H trend bhi ${w} hai`, ok: true },
-        { label: `Price EMA21 se ${w} hai (trend ki sahi taraf)`, ok: true },
-      ],
+      checks: [{ label: `4H trend ${w} (bunyaad)`, ok: true }].concat(GS.strengthAt(ind, lastView.candles, i, price).factors),
     };
   }
 
@@ -748,7 +766,26 @@
     }
   }
 
+  // Live price tick every 5s for Binance-fed markets (hero price only), so it moves with MT5.
+  let tickTimer = null;
+  function startTicker() {
+    clearInterval(tickTimer);
+    if (!inst.binance || (inst.td && settings.key)) return;
+    tickTimer = setInterval(async () => {
+      if (document.hidden || !lastData || loading) return;
+      try {
+        const r = await fetch(`https://data-api.binance.vision/api/v3/ticker/price?symbol=${inst.binance}`, { cache: 'no-store' });
+        let p = +(await r.json()).price;
+        if (!(p > 0)) return;
+        const onBinance = PLATFORMS.byId(settings.platform).kind.startsWith('binance');
+        if (!onBinance) { if (lastData.offset != null) p += lastData.offset; p += brokerAdj(); }
+        $('price').textContent = fmtP(p);
+      } catch { /* next tick */ }
+    }, 5000);
+  }
+
   function schedule() {
+    startTicker();
     clearInterval(timer);
     const usingTD = inst.td && settings.key;
     timer = setInterval(refresh, usingTD ? 5 * 60 * 1000 : 60 * 1000); // TwelveData free: 800 calls/day
@@ -879,7 +916,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 18;
+  const APP_VERSION = 19;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

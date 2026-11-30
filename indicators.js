@@ -98,11 +98,28 @@
     return out;
   }
 
+  // Daily trend: close of the last CLOSED daily bar vs EMA20 of daily closes (+1 / -1 / null). No repaint.
+  function dailyTrend(candles, iv = HOUR) {
+    const D = 24 * HOUR, bars = [];
+    for (const c of candles) {
+      const b = Math.floor(c.t / D), last = bars[bars.length - 1];
+      if (last && last.b === b) last.c = c.c; else bars.push({ b, c: c.c });
+    }
+    const e = ema(bars.map(x => x.c), 20), out = new Array(candles.length).fill(null);
+    let k = -1;
+    for (let i = 0; i < candles.length; i++) {
+      const closedAt = candles[i].t + iv;
+      while (k + 1 < bars.length && (bars[k + 1].b + 1) * D <= closedAt) k++;
+      if (k >= 0 && e[k] != null) out[i] = bars[k].c > e[k] ? 1 : -1;
+    }
+    return out;
+  }
+
   function computeAll(candles, iv = HOUR) {
     const closes = candles.map(c => c.c);
     return {
       e9: ema(closes, 9), e21: ema(closes, 21), e50: ema(closes, 50), e200: ema(closes, 200),
-      rsi: rsi(closes, 14), atr: atr(candles, 14), htf: htfTrend(candles, iv),
+      rsi: rsi(closes, 14), atr: atr(candles, 14), htf: htfTrend(candles, iv), daily: dailyTrend(candles, iv),
     };
   }
 
@@ -199,13 +216,34 @@
     return makeSig(ind, candles, i, mode, side, 'breakout', checks);
   }
 
-  // Trend trade (any time, gold 1H): +1 / -1 when the trend of candle i and the 4H trend agree and `price`
-  // is on the trend side of EMA21, else 0. Entering then at market (SL 2.5 ATR, TP 3R) tested
-  // PF 1.48 / 1.38 on 2.5y PAXG / 2.4y GC (win ~38%); the wrong side of EMA21 was not profitable.
+  // Strength score: direction = 4H trend; 7 checks that agree with it (Nov 2026 test, entering at market at
+  // every hour, SL 2.5 ATR, TP 3R, 2.5y PAXG / 2.4y GC): score 0-1 PF < 1, 2-5 PF 1.1-1.3, 6-7 PF 1.44-1.61
+  // with both halves > 1.3. `price` = latest price (live), the rest from closed candle i.
+  function strengthAt(ind, candles, i, price) {
+    const htf = ind.htf[i];
+    if (!htf || i < 25 || ind.atr[i] == null || ind.e21[i - 5] == null) return null;
+    const dir = htf === 'up' ? 1 : -1, w = dir > 0 ? 'upar' : 'neeche', a = ind.atr[i];
+    let lo = Infinity, hi = -Infinity;
+    for (let j = i - 19; j <= i; j++) { lo = Math.min(lo, candles[j].l); hi = Math.max(hi, candles[j].h); }
+    const f = [
+      { key: 'trend', label: `1H trend bhi ${w}`, ok: trendAt(ind, candles, i) === (dir > 0 ? 'up' : 'down') },
+      { key: 'daily', label: `Daily trend bhi ${w}`, ok: ind.daily[i] === dir },
+      { key: 'ema', label: `Price EMA21 se ${w} (trend ki sahi taraf)`, ok: (price - ind.e21[i]) * dir > 0 },
+      { key: 'slope', label: `EMA21 ka jhukao ${w} ki taraf`, ok: (ind.e21[i] - ind.e21[i - 5]) * dir > 0 },
+      { key: 'rsi', label: `Momentum ${dir > 0 ? 'khareedaron' : 'bechne walon'} ke haq mein (RSI ${Math.round(ind.rsi[i])})`, ok: (ind.rsi[i] - 50) * dir > 0 },
+      { key: 'ext', label: 'Price had se zyada door nahi nikli (EMA21 se 2 ATR ke andar)', ok: Math.abs(price - ind.e21[i]) < 2 * a },
+      { key: 'range', label: `Price 20 candles ki range ke ${dir > 0 ? 'upar' : 'neeche'} wale hisse mein`, ok: (price - (hi + lo) / 2) * dir > 0 },
+    ];
+    const score = f.filter(x => x.ok).length;
+    return { dir, score, pct: Math.round(score / 7 * 100), factors: f };
+  }
+
+  // Trend trade (market order now, gold 1H): strength 7/7, or 6/7 with price on the trend side of EMA21.
+  // Entering at every such hour: PF 1.59 / 1.46 (halves 1.38/1.80, 1.32/1.61), win ~40%, ~55% of the time.
   function trendTradeDir(ind, candles, i, price) {
-    const tr = trendAt(ind, candles, i), htf = ind.htf[i];
-    const dir = tr === 'up' && htf === 'up' ? 1 : tr === 'down' && htf === 'down' ? -1 : 0;
-    return dir && (price - ind.e21[i]) * dir >= 0 ? dir : 0;
+    const s = strengthAt(ind, candles, i, price);
+    if (!s) return 0;
+    return s.score === 7 || (s.score === 6 && s.factors[2].ok) ? s.dir : 0;
   }
 
   // Pending STOP order (gold 1H): when the trends agree but price has moved to the wrong side of EMA21
@@ -214,6 +252,7 @@
   // PF 1.27 / 1.28 (halves 1.04/1.48, 1.11/1.48). Weaker than signals and trend trades.
   const PENDING_HOURS = 12;
   function pendingStopDir(ind, candles, i, price) {
+    if (trendTradeDir(ind, candles, i, price)) return 0; // a market trade is better
     const tr = trendAt(ind, candles, i), htf = ind.htf[i];
     const dir = tr === 'up' && htf === 'up' ? 1 : tr === 'down' && htf === 'down' ? -1 : 0;
     return dir && (price - ind.e21[i]) * dir < 0 ? dir : 0;
@@ -302,7 +341,7 @@
 
   const api = {
     CONFIG, MODES, modeOf, HOUR, isMarketClosed, marketCandles, ema, rsi, atr, htfTrend, computeAll, trendAt,
-    filterChecks, pullbackAt, breakoutAt, trendTradeDir, pendingStopDir, PENDING_HOURS, signalAt, resolve, backtest, lotSize, shiftCandles,
+    filterChecks, pullbackAt, breakoutAt, strengthAt, dailyTrend, trendTradeDir, pendingStopDir, PENDING_HOURS, signalAt, resolve, backtest, lotSize, shiftCandles,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.GS = api;

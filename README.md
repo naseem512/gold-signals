@@ -98,3 +98,10 @@ DRY_RUN=1 node alerts/check.js
 - The Signal card leads with the action in large text (SELL / BUY / SELL STOP / TRADE NAHI) and a quality badge: ⭐⭐⭐ signal, ⭐⭐ trend trade, ⭐ pending order. Below it is a 2×2 grid of Entry/Stop price, Lot (with $ risk), Stop Loss and Take Profit (with $ reward), each with a Copy button, then the TP1 and risk line. Step-by-step MT5 instructions and the "why" checklist are folded underneath.
 - Settings → **Price ko MT5 se milayein**: enter the current MT5 Bid. The app stores the gap for each market and shifts every price, SL and TP by it, so levels match the user's broker. Cloud alerts still use spot.
 - A saved spot gap is now trusted for 6 hours instead of 3 days.
+
+## v4.1: strength meter (taqat %) + live price
+- `GS.strengthAt` takes the 4H trend as the direction and scores 7 checks against it: 1H trend, daily trend (EMA20 of closed daily bars), price vs EMA21, EMA21 slope, RSI side, not overextended (< 2 ATR from EMA21), and side of the 20-candle range. Entering at market at every hour on 2.5y PAXG / 2.4y GC, by score: 0-1 PF < 1, 2-5 PF 1.1-1.3, 6-7 PF 1.44-1.61 (both halves > 1.3).
+- The card shows a meter ("SELL taqat 86% · LAGA DO / INTEZAR / TRADE NAHI"), and the analysis card lists all 7 checks with ✓ and ✗.
+- A trend trade now needs a score of 7/7, or 6/7 with price on the trend side of EMA21: PF 1.59 / 1.46 (was 1.48 / 1.38), available about 55% of the time.
+- The hero price updates every 5 seconds from the Binance ticker, with the spot and broker gaps applied.
+- Why mostly SELL lately: gold has been falling since September. Over 2.5 years the app gave 144 BUY and 101 SELL.

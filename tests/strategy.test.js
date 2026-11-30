@@ -443,22 +443,28 @@ test('Active breakout: close beyond the 40-candle extreme in the trend, filters 
 });
 
 // ---------- trend trade (always-on, gold 1H) ----------
-test('Trend trade direction: needs 1H and 4H trend agreement and price on the trend side of EMA21', () => {
+test('Strength score: 7 checks vs the 4H trend; trend trade needs 7/7 or 6/7 on the right side of EMA21', () => {
   const m = GS.marketCandles(fixture), ind = GS.computeAll(m);
   let n = 0;
   for (let i = 300; i < m.length; i++) {
-    const p = m[i].c, d = GS.trendTradeDir(ind, m, i, p), tr = GS.trendAt(ind, m, i);
+    const p = m[i].c, s = GS.strengthAt(ind, m, i, p), d = GS.trendTradeDir(ind, m, i, p);
+    if (!s) continue;
+    assert.equal(s.factors.length, 7);
+    assert.equal(s.dir, ind.htf[i] === 'up' ? 1 : -1);
+    assert.equal(s.score, s.factors.filter(f => f.ok).length);
     if (d) {
       n++;
-      assert.equal(tr, d > 0 ? 'up' : 'down');
-      assert.equal(ind.htf[i], d > 0 ? 'up' : 'down');
-      assert.ok((p - ind.e21[i]) * d >= 0);
-      assert.equal(GS.trendTradeDir(ind, m, i, ind.e21[i] - d * ind.atr[i]), 0); // wrong side of EMA21
-    } else if ((tr === 'up' && ind.htf[i] === 'up') || (tr === 'down' && ind.htf[i] === 'down')) {
-      assert.ok((p - ind.e21[i]) * (tr === 'up' ? 1 : -1) < 0);
-    }
+      assert.equal(d, s.dir);
+      assert.ok(s.score === 7 || (s.score === 6 && (p - ind.e21[i]) * d > 0));
+      assert.equal(GS.pendingStopDir(ind, m, i, p), 0);
+    } else assert.ok(s.score < 6 || (s.score === 6 && (p - ind.e21[i]) * s.dir <= 0));
   }
   assert.ok(n > 200);
+});
+
+test('Daily trend uses only closed daily bars (no repaint)', () => {
+  const m = GS.marketCandles(fixture), full = GS.computeAll(m).daily;
+  for (let i = 900; i < m.length; i += 13) assert.equal(GS.computeAll(m.slice(0, i + 1)).daily[i], full[i], 'at ' + i);
 });
 
 // ---------- pending STOP order (gold 1H) ----------
