@@ -279,3 +279,13 @@ details.more .checks { margin-top: 8px; }
 .meter.mid em, .meter.mid b { color: var(--wait); } .meter.mid .meter-bar i, .meter.mid .meter-dots .ok { background: var(--wait); }
 .meter.low em, .meter.low b { color: var(--muted); } .meter.low .meter-dots .ok { background: var(--muted); }
 .analysis-checks { margin-top: 8px; }
+
+/* ---------- v4.2: lot calculator ---------- */
+.lotcalc #lotCalc { padding: 8px 2px 0; }
+.lot-why { margin: 0; font-size: 13px; }
+.lot-ok, .lot-warn { margin: 8px 0 0; font-size: 13px; padding: 8px 10px; border-radius: 10px; }
+.lot-ok { background: var(--buy-bg); border: 1px solid rgba(32,197,107,.35); }
+.lot-warn { background: rgba(232,177,34,.1); border: 1px solid rgba(232,177,34,.35); color: var(--wait); }
+.lot-table { margin-top: 8px; }
+.lot-table tr.me td { color: var(--gold); font-weight: 700; }
+.lot-table .bad { color: var(--sell); }

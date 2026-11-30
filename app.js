@@ -340,6 +340,7 @@
       cell('tp', 'Take Profit', 'qT', fmtP(active.tp2), `Munafa ~${money(riskUsd * GS.CONFIG.TARGET_R)}`);
     $('quickLine').innerHTML = `TP1 <b>${fmtP(active.tp1)}</b> par aadha band karein, phir SL entry par · Risk ${fmt(riskUsd / settings.balance * 100, 1)}% of balance`
       + (sized.risk.tooBig ? ` <span class="bad">· 0.01 lot bhi aapke ${fmt(settings.risk, 1)}% risk se zyada hai</span>` : '');
+    renderLotCalc(active, price, sized);
     $('tradeBox').hidden = false;
     renderChecks(isTrend || settings.filter ? active.checks : null);
 
@@ -351,6 +352,30 @@
   }
 
   // Plain-language instructions: can a newcomer still enter this signal right now? '' = yes.
+  // Lot (volume) explained: how the lot was computed from balance x risk% and the SL distance,
+  // plus the right lot for common balances, so the user never sizes a trade by guesswork.
+  function renderLotCalc(t, price, sized) {
+    const perLot = usdPerPoint(price);             // $ per 1.00 price move on 1.00 lot
+    const per001 = perLot * 0.01 * t.slDist;        // $ lost at SL with 0.01 lot
+    const budget = settings.balance * settings.risk / 100;
+    const lotFor = (bal, pct) => Math.floor(bal * pct / 100 / (t.slDist * perLot) * 100 + 1e-9) / 100;
+    const minBal = Math.ceil(per001 / (settings.risk / 100));
+    const isMt = !sized.platform || ['mt', 'ctrader', 'other'].includes(sized.platform.kind);
+    $('lotSum').textContent = isMt ? `Lot (volume) kitna rakhein? Aapke liye: ${sized.sizeText}` : `Size kitna rakhein? Aapke liye: ${sized.sizeText}`;
+    const rows = [500, 1000, 2000, 5000, 10000, 25000].map(b => {
+      const l = lotFor(b, settings.risk);
+      return `<tr${b === settings.balance ? ' class="me"' : ''}><td>$${b.toLocaleString('en-US')}</td><td>${l > 0 ? l.toFixed(2) : '<span class="bad">Trade na lein</span>'}</td><td>${l > 0 ? money(l * t.slDist * perLot) : money(per001) + '+'}</td></tr>`;
+    }).join('');
+    $('lotCalc').innerHTML = `
+      <p class="lot-why">Aapka balance <b>${money(settings.balance)}</b> × risk <b>${fmt(settings.risk, 1)}%</b> = har trade par zyada se zyada <b>${money(budget)}</b> ka nuqsan.
+      Is trade ka SL <b>${fmtP(t.slDist)}</b> door hai, is liye <b>0.01 lot</b> par SL hit hone se <b>${money(per001)}</b> ka nuqsan hoga.</p>
+      ${sized.risk.tooBig
+        ? `<p class="lot-warn">⚠ Aapke balance ke liye ye trade <b>bari</b> hai: sab se chhota lot (0.01) bhi ${money(per001)} ka risk hai, jo aapke ${fmt(settings.risk, 1)}% (${money(budget)}) se zyada hai. Behtar hai ye trade chhor dein, ya kam se kam <b>${money(minBal)}</b> balance par lein. Volume <b>0.01 se zyada hargiz na</b> rakhein.</p>`
+        : `<p class="lot-ok">✅ Is trade ke liye sahi volume: <b>${sized.sizeText}</b> (nuqsan ho to ~${money(sized.risk.usd)}, TP par munafa ~${money(sized.risk.usd * GS.CONFIG.TARGET_R)}). Is se zyada na rakhein.</p>`}
+      <table class="bt lot-table"><thead><tr><th>Balance</th><th>Lot (${fmt(settings.risk, 1)}% risk)</th><th>SL par nuqsan</th></tr></thead><tbody>${rows}</tbody></table>
+      <p class="fine">Formula: lot = (balance × risk%) ÷ (SL ka faasla × ${perLot.toLocaleString('en-US')}), neeche 0.01 tak round. Balance aur risk Settings mein badlein (abhi ${money(settings.balance)}, ${fmt(settings.risk, 1)}%). Naye trader ke liye 1% ya kam behtar hai.</p>`;
+  }
+
   function lateReason(active, isNew, progR) {
     if (mkt.closed) return 'Market abhi band hai. Market khulne par app dobara dekhein.';
     else if (mkt.stale) return 'Price ka data purana hai, is liye abhi trade na lagayein. Internet check kar ke Refresh dabayein.';
@@ -916,7 +941,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 19;
+  const APP_VERSION = 20;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
