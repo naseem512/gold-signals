@@ -115,3 +115,7 @@ Common features from a scan of signal apps and Telegram gold bots, and what the 
 - **Copy-paste / share format:** "📋 Signal copy" gives Telegram-style text (side, entry, SL, TP1, TP2, lot).
 - **Trade journal:** "✓ Maine ye trade li" saves the trade on the phone. Report → Meri trades tracks it to TP, SL or expiry (pending) and shows the $ result.
 - **Not added:** inflated accuracy claims ("80-90% win"), which none of these apps prove with audited data, and an auto-trading EA, which needs the user's explicit decision.
+
+## v5.0: Home / Analysis layout
+- **Home** answers everything at a glance: price and sessions, the trade card (action, taqat meter, Entry/Lot/SL/TP), and **Abhi ka haal**. That block has a one-line outlook (direction, 4H/Daily summary, the app's verdict), your open trade with live R/$, the next big news, the nearest support and resistance, and the app's 30-day record. The MT5 order and recent signals follow.
+- **Analysis** (new tab): an Investing.com-style **technical summary** for 15m, 1H, 4H and Daily (votes from EMA 9/21/50/100/200, RSI and EMA9/21 → Strong Buy … Strong Sell), **classic daily pivots** (R3…S3, the last full trading day, with live price slotted in), the 7-check analysis, chart, news list and all-markets scanner.

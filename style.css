@@ -302,3 +302,23 @@ details.more .checks { margin-top: 8px; }
 .jdel { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); background: none; border: 0; color: var(--muted); font-size: 18px; }
 .month-table td.up { color: var(--buy); } .month-table td.down { color: var(--sell); }
 .btn-row .ghost { font-size: 13px; padding: 9px 8px; }
+
+/* ---------- v5: Home + Analysis ---------- */
+.tabs { grid-template-columns: repeat(4, 1fr); }
+.outlook { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
+.home-info { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.home-info li { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 9px 11px; }
+.home-info span { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.home-info b { display: block; font-size: 15px; margin-top: 2px; }
+.home-info small { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+.tech-table td.tv b { display: block; font-size: 14px; }
+.tech-table td.tv small { display: block; font-size: 11px; color: var(--muted); }
+.tv.sbuy b, .tv.buy b { color: var(--buy); } .tv.ssell b, .tv.sell b { color: var(--sell); } .tv.neutral b { color: var(--wait); }
+.pivots { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.pivots li { display: grid; grid-template-columns: 56px 1fr auto; align-items: baseline; padding: 7px 10px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); }
+.pivots span { font-size: 12px; color: var(--muted); font-weight: 700; }
+.pivots b { font-variant-numeric: tabular-nums; }
+.pivots small { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.pivots li.r b { color: var(--sell); } .pivots li.s b { color: var(--buy); } .pivots li.p b { color: var(--gold); }
+.pivots li.near { border-color: var(--gold); }
+.pivots li.now { order: 0; background: transparent; border-style: dashed; }

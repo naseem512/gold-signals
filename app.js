@@ -34,7 +34,7 @@
     if (settings.mode !== 'active') { settings.mode = 'active'; store.set('nt_mode', 'active'); migratedToActive = true; }
   }
   let inst = MARKETS.byId(settings.market);
-  let timer = null, loading = false, lastView = null, loadSeq = 0, lastSource = '', lastData = null, lastBasePrice = null, shown = null, newsEvents = [], mkt = { closed: false, stale: false };
+  let timer = null, loading = false, lastView = null, loadSeq = 0, lastSource = '', lastData = null, lastBasePrice = null, shown = null, newsEvents = [], lastStrength = null, tech = null, techAt = 0, techFor = '', mkt = { closed: false, stale: false };
 
   // ---------- formatting ----------
   const fmtP = (n, d = inst.digits) => n == null || !isFinite(n) ? '—' : Number(n).toFixed(d);
@@ -216,8 +216,10 @@
     renderSignal(candles, ind, bt, lastClosed, price, trend);
     renderAnalysis(candles, ind, lastClosed, price, trend);
     renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt);
+    loadTech();
     drawChart();
     renderReport(candles, btF, btN, lastClosed);
+    renderHome(price);
   }
 
   function renderSignal(candles, ind, bt, lastClosed, price, trend) {
@@ -268,6 +270,7 @@
       : `Rukh kamzor (${st.score}/7). Trade na karein.`;
   }
   function renderMeter(st) {
+    lastStrength = st;
     const el = $('meter');
     if (!st || mkt.closed || mkt.stale) { el.hidden = true; return; }
     const side = st.dir > 0 ? 'BUY' : 'SELL', cls = st.score >= 6 ? (st.dir > 0 ? 'buy' : 'sell') : st.score >= 4 ? 'mid' : 'low';
@@ -378,6 +381,104 @@
         : `<p class="lot-ok">✅ Is trade ke liye sahi volume: <b>${sized.sizeText}</b> (nuqsan ho to ~${money(sized.risk.usd)}, TP par munafa ~${money(sized.risk.usd * GS.CONFIG.TARGET_R)}). Is se zyada na rakhein.</p>`}
       <table class="bt lot-table"><thead><tr><th>Balance</th><th>Lot (${fmt(settings.risk, 1)}% risk)</th><th>SL par nuqsan</th></tr></thead><tbody>${rows}</tbody></table>
       <p class="fine">Formula: lot = (balance × risk%) ÷ (SL ka faasla × ${perLot.toLocaleString('en-US')}), neeche 0.01 tak round. Balance aur risk Settings mein badlein (abhi ${money(settings.balance)}, ${fmt(settings.risk, 1)}%). Naye trader ke liye 1% ya kam behtar hai.</p>`;
+  }
+
+  // ---------- technical summary (Investing.com style) + daily pivots ----------
+  // Own data: 15m and 1H (one Binance page each); 4H and Daily are built from the 1H candles.
+  function bucket(c, ms) {
+    const out = [];
+    for (const k of c) {
+      const b = Math.floor(k.t / ms), l = out[out.length - 1];
+      if (l && l.b === b) { l.h = Math.max(l.h, k.h); l.l = Math.min(l.l, k.l); l.c = k.c; l.n++; }
+      else out.push({ b, t: b * ms, o: k.o, h: k.h, l: k.l, c: k.c, n: 1 });
+    }
+    return out;
+  }
+  function votes(c) {
+    const cl = c.map(x => x.c), p = cl[cl.length - 1];
+    let buy = 0, sell = 0;
+    for (const n of [9, 21, 50, 100, 200]) {
+      if (cl.length < n + 1) continue;
+      const e = GS.ema(cl, n)[cl.length - 1];
+      if (p > e) buy++; else sell++;
+    }
+    const r = GS.rsi(cl, 14)[cl.length - 1];
+    if (r > 55) buy++; else if (r < 45) sell++;
+    const e9 = GS.ema(cl, 9), e21 = GS.ema(cl, 21);
+    if (e9[cl.length - 1] > e21[cl.length - 1]) buy++; else sell++;
+    const net = buy - sell;
+    const label = net >= 5 ? ['Strong Buy', 'Zor se khareedo', 'sbuy'] : net >= 2 ? ['Buy', 'Khareedo', 'buy'] : net <= -5 ? ['Strong Sell', 'Zor se becho', 'ssell'] : net <= -2 ? ['Sell', 'Becho', 'sell'] : ['Neutral', 'Barabar', 'neutral'];
+    return { buy, sell, label, rsi: r };
+  }
+  async function loadTech(force) {
+    if (!inst.binance || (inst.td && settings.key)) { $('techBody').innerHTML = '<tr><td colspan="4" class="muted">Is market ke liye summary abhi nahi (sirf Binance data wali markets).</td></tr>'; tech = null; return; }
+    if (!force && techFor === inst.id && Date.now() - techAt < 5 * 60 * 1000) { renderTech(); return; }
+    techAt = Date.now(); techFor = inst.id;
+    try {
+      const get = async iv => (await (await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${inst.binance}&interval=${iv}&limit=1000`, { cache: 'no-store' })).json())
+        .map(r => ({ t: r[0], o: +r[1], h: +r[2], l: +r[3], c: +r[4] }));
+      let [m15, h1] = await Promise.all([get('15m'), get('1h')]);
+      if (inst.closesWeekend) { m15 = GS.marketCandles(m15); h1 = GS.marketCandles(h1); }
+      tech = { m15, h1, h4: bucket(h1, 4 * H), d1: bucket(h1, 24 * H) };
+    } catch { tech = null; }
+    renderTech(); renderHome();
+  }
+  function priceAdj() { // spot gap + the user's broker gap, same as the main view
+    const onBinance = PLATFORMS.byId(settings.platform).kind.startsWith('binance');
+    return onBinance || !lastData ? 0 : (lastData.offset || 0) + brokerAdj();
+  }
+  function renderTech() {
+    if (!tech) return;
+    const rows = [['15 min', tech.m15], ['1 ghanta', tech.h1], ['4 ghante', tech.h4], ['Daily', tech.d1]].map(([n, c]) => ({ n, v: votes(c) }));
+    tech.rows = rows;
+    $('techBody').innerHTML = rows.map(r => `<tr><td>${r.n}</td><td class="tv ${r.v.label[2]}"><b>${r.v.label[0]}</b><small>${r.v.label[1]}</small></td><td>${r.v.buy}</td><td>${r.v.sell}</td></tr>`).join('');
+    $('techTime').textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    // classic pivots from the last COMPLETED day
+    // last COMPLETED full trading day (skips today and short stubs like Sunday's 2-hour open)
+    const d = tech.d1, prev = d.slice(0, -1).reverse().find(x => x.n >= 12) || null;
+    if (!prev) return;
+    const adj = priceAdj(), Hd = prev.h + adj, Ld = prev.l + adj, Cd = prev.c + adj, P = (Hd + Ld + Cd) / 3;
+    const lv = [['R3', Hd + 2 * (P - Ld)], ['R2', P + (Hd - Ld)], ['R1', 2 * P - Ld], ['Pivot', P], ['S1', 2 * P - Hd], ['S2', P - (Hd - Ld)], ['S3', Ld - 2 * (Hd - P)]];
+    const now = parseFloat($('price').textContent) || (tech.h1[tech.h1.length - 1].c + adj);
+    let near = 0; lv.forEach((x, k) => { if (Math.abs(x[1] - now) < Math.abs(lv[near][1] - now)) near = k; });
+    tech.pivots = lv; tech.price = now;
+    const all = lv.map((x, k) => ({ n: x[0], v: x[1], k })).concat([{ n: 'Abhi', v: now, k: -1 }]).sort((a, b) => b.v - a.v);
+    $('pivots').innerHTML = all.map(x => x.k < 0
+      ? `<li class="now"><span>Abhi</span><b>${fmtP(now)}</b><small>price</small></li>`
+      : `<li class="${x.n[0] === 'R' ? 'r' : x.n[0] === 'S' ? 's' : 'p'}${x.k === near ? ' near' : ''}"><span>${x.n}</span><b>${fmtP(x.v)}</b><small>${x.v > now ? '+' : ''}${fmtP(x.v - now)}</small></li>`).join('');
+  }
+
+  // ---------- Home: one short status block ----------
+  function renderHome(price) {
+    const items = [];
+    // 1) the user's own open trade
+    const open = jGet().filter(j => (j.status === 'open' || j.status === 'pending') && j.market === inst.id);
+    for (const j of open.slice(-2)) {
+      const dir = j.side === 'BUY' ? 1 : -1, p = parseFloat($('price').textContent);
+      const r = isFinite(p) ? (p - j.entry) * dir / j.slDist : null;
+      items.push(`<li><span>Aapki trade</span><b class="${r == null ? '' : r >= 0 ? 'up' : 'down'}">${j.side} ${fmtP(j.entry)}${j.status === 'pending' ? ' (pending)' : r == null ? '' : ` · ${r >= 0 ? '+' : ''}${fmt(r, 1)}R (${r * j.riskUsd >= 0 ? '+' : ''}${money(r * j.riskUsd)})`}</b><small>SL ${fmtP(j.sl)} · TP ${fmtP(j.tp2)}</small></li>`);
+    }
+    // 2) next big news
+    const now = Date.now(), nx = newsEvents.find(e => e.t > now - 30 * 60 * 1000);
+    if (nx) {
+      const m = Math.round((nx.t - now) / 60000);
+      items.push(`<li><span>Agli bari khabar</span><b class="${m < 60 ? 'down' : ''}">${esc(nx.title)}</b><small>${pkt(nx.t)} · ${m < 0 ? 'abhi guzri' : m < 60 ? m + ' min baad' : m < 1440 ? Math.round(m / 60) + ' ghante baad' : Math.round(m / 1440) + ' din baad'}</small></li>`);
+    }
+    // 3) nearest support / resistance
+    if (tech && tech.pivots) {
+      const p = tech.price, above = tech.pivots.filter(x => x[1] > p).sort((a, b) => a[1] - b[1])[0], below = tech.pivots.filter(x => x[1] < p).sort((a, b) => b[1] - a[1])[0];
+      if (above && below) items.push(`<li><span>Qareebi levels</span><b>Upar ${fmtP(above[1])} · Neeche ${fmtP(below[1])}</b><small>Upar ${above[0]} (rukawat) · neeche ${below[0]} (sahara)</small></li>`);
+    }
+    // 4) last 30 days of app signals
+    const sum = $('recentSum').textContent;
+    if (sum) items.push(`<li><span>App ka record</span><b>${esc(sum.replace('Pichle 30 din: ', ''))}</b><small>Pichle 30 din (loss samait)</small></li>`);
+    $('homeInfo').innerHTML = items.join('');
+    // outlook sentence
+    const st = lastStrength, rows = tech && tech.rows;
+    const big = rows ? `Bara rukh (4H: ${rows[2].v.label[0]}, Daily: ${rows[3].v.label[0]})` : '';
+    $('outlook').innerHTML = mkt.closed ? 'Market band hai. Khulne par app khud update hogi.'
+      : !st ? 'Analysis load ho raha hai…'
+      : `<b>${inst.name}</b> ${st.dir > 0 ? 'upar ↑' : 'neeche ↓'} ki taraf hai. ${big ? big + '. ' : ''}App ka faisla: <b>${strengthText(st)}</b>`;
   }
 
   // ---------- market sessions (Pakistan time) ----------
@@ -844,7 +945,7 @@
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
     store.set('nt_tab', name);
     window.scrollTo(0, 0);
-    if (name === 'signal') requestAnimationFrame(drawChart);
+    if (name === 'analysis') requestAnimationFrame(drawChart);
   }
 
   function marketHintText(m, mode) {
@@ -1066,7 +1167,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 21;
+  const APP_VERSION = 22;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

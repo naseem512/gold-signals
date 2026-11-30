@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=21" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=22" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -68,25 +68,10 @@
         </details>
       </div>
 
-      <div class="card">
-        <div class="label">Market analysis</div>
-        <p class="analysis-verdict" id="analysisVerdict">—</p>
-        <ul class="checks analysis-checks" id="analysisChecks"></ul>
-        <ul class="analysis" id="analysis"><li class="muted">—</li></ul>
-      </div>
-
-      <div class="card">
-        <div class="label">Bari khabrein (USD) · Pakistan time</div>
-        <ul class="history news" id="newsList"><li class="muted">Loading…</li></ul>
-        <p class="fine">NFP, CPI, FOMC jaisi khabron par gold minton mein $20-50 hil jata hai. Khabar se 30 minute pehle aur 30 minute baad tak nayi trade na lein.</p>
-      </div>
-
-      <div class="card chart-card">
-        <div class="row-between">
-          <span class="label">Chart · <span id="chartTf">1H</span></span>
-          <span class="legend"><i class="l21"></i>EMA21 <i class="l50"></i>EMA50</span>
-        </div>
-        <canvas id="chart" height="220"></canvas>
+      <div class="card status-card">
+        <div class="label">Abhi ka haal</div>
+        <p class="outlook" id="outlook">—</p>
+        <ul class="home-info" id="homeInfo"></ul>
       </div>
 
       <div class="card" id="mt5Card" hidden>
@@ -104,12 +89,6 @@
       </div>
 
       <div class="card">
-        <div class="row-between"><span class="label">Sab markets</span><span class="muted small-txt" id="scanTime"></span></div>
-        <ul class="history scan" id="scanList"><li class="muted">Loading…</li></ul>
-        <p class="fine">Har market apne sab se behtar test hue mode par. Tap karein to wahi market khul jayegi. Ye sab "Theek" darje ke hain (Gold sirf Safe mode mein "Mazboot" hai), is liye risk 1% ya kam rakhein.</p>
-      </div>
-
-      <div class="card">
         <div class="label">Pichle signals</div>
         <ul class="history" id="recent"><li class="muted">—</li></ul>
         <p class="fine" id="recentSum"></p>
@@ -123,6 +102,52 @@
           <div><span>ATR 14</span><b id="mAtr">—</b></div>
         </div>
       </div>
+    </section>
+
+    <!-- ============ ANALYSIS TAB ============ -->
+    <section class="tab" id="tab-analysis" hidden>
+      <div class="card">
+        <div class="row-between"><span class="label">Technical summary</span><span class="muted small-txt" id="techTime"></span></div>
+        <table class="bt tech-table">
+          <thead><tr><th>Timeframe</th><th>Faisla</th><th>Khareedo</th><th>Becho</th></tr></thead>
+          <tbody id="techBody"><tr><td colspan="4" class="muted">Loading…</td></tr></tbody>
+        </table>
+        <p class="fine">Har timeframe par 5 moving averages (EMA 9/21/50/100/200), RSI aur EMA9/21 ki ginti: kitne "khareedo" aur kitne "becho" keh rahe hain. Ye market ka haal batata hai; trade ka faisla upar Home card par hai.</p>
+      </div>
+
+      <div class="card">
+        <div class="row-between"><span class="label">Support / Resistance (pivot points)</span><span class="muted small-txt">Kal ke din se</span></div>
+        <ul class="pivots" id="pivots"><li class="muted">—</li></ul>
+        <p class="fine">Classic daily pivots. Price aksar in levels par rukti ya palat'ti hai. SL in ke thora peeche hona behtar hai.</p>
+      </div>
+
+      <div class="card">
+        <div class="label">Market analysis</div>
+        <p class="analysis-verdict" id="analysisVerdict">—</p>
+        <ul class="checks analysis-checks" id="analysisChecks"></ul>
+        <ul class="analysis" id="analysis"><li class="muted">—</li></ul>
+      </div>
+
+      <div class="card chart-card">
+        <div class="row-between">
+          <span class="label">Chart · <span id="chartTf">1H</span></span>
+          <span class="legend"><i class="l21"></i>EMA21 <i class="l50"></i>EMA50</span>
+        </div>
+        <canvas id="chart" height="220"></canvas>
+      </div>
+
+      <div class="card">
+        <div class="label">Bari khabrein (USD) · Pakistan time</div>
+        <ul class="history news" id="newsList"><li class="muted">Loading…</li></ul>
+        <p class="fine">NFP, CPI, FOMC jaisi khabron par gold minton mein $20-50 hil jata hai. Khabar se 30 minute pehle aur 30 minute baad tak nayi trade na lein.</p>
+      </div>
+
+      <div class="card">
+        <div class="row-between"><span class="label">Sab markets</span><span class="muted small-txt" id="scanTime"></span></div>
+        <ul class="history scan" id="scanList"><li class="muted">Loading…</li></ul>
+        <p class="fine">Har market apne sab se behtar test hue mode par. Tap karein to wahi market khul jayegi. Ye sab "Theek" darje ke hain (Gold sirf Safe mode mein "Mazboot" hai), is liye risk 1% ya kam rakhein.</p>
+      </div>
+
     </section>
 
     <!-- ============ REPORT TAB ============ -->
@@ -255,21 +280,22 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v4.3</p>
+      <p class="version">Naseem Trader v5.0</p>
     </section>
   </main>
 
   <nav class="tabs">
-    <button class="tab-btn active" data-tab="signal" type="button"><span>◉</span>Signal</button>
+    <button class="tab-btn active" data-tab="signal" type="button"><span>⌂</span>Home</button>
+    <button class="tab-btn" data-tab="analysis" type="button"><span>📊</span>Analysis</button>
     <button class="tab-btn" data-tab="report" type="button"><span>▤</span>Report</button>
     <button class="tab-btn" data-tab="settings" type="button"><span>⚙</span>Settings</button>
   </nav>
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=21"></script>
-  <script src="indicators.js?v=21"></script>
-  <script src="platforms.js?v=21"></script>
-  <script src="app.js?v=21"></script>
+  <script src="instruments.js?v=22"></script>
+  <script src="indicators.js?v=22"></script>
+  <script src="platforms.js?v=22"></script>
+  <script src="app.js?v=22"></script>
 </body>
 </html>
