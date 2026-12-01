@@ -1116,7 +1116,18 @@
     $('signalNote').textContent = note || '';
     $('verdictNote').textContent = '';
     $('signalCard').classList.remove('buy', 'sell', 'wait');
-    ['tradeBox', 'mt5Card', 'checks', 'actionBox', 'priceNote', 'whyWrap'].forEach(id => ($(id).hidden = true));
+    ['tradeBox', 'mt5Card', 'checks', 'actionBox', 'priceNote', 'whyWrap', 'meter', 'shortTerm', 'newsWarn'].forEach(id => ($(id).hidden = true));
+    // nothing from the previous market may stay on screen
+    shown = null; lastStrength = null; tech = null; techFor = '';
+    $('quality').textContent = '';
+    $('outlook').textContent = note || '—';
+    $('homeInfo').innerHTML = '';
+    $('analysisVerdict').textContent = '—'; $('analysisChecks').innerHTML = ''; $('analysis').innerHTML = '';
+    $('techBody').innerHTML = '<tr><td colspan="4" class="muted">—</td></tr>';
+    $('pivots').innerHTML = '<li class="muted">—</li>';
+    $('recent').innerHTML = '<li class="muted">—</li>'; $('recentSum').textContent = '';
+    $('callsSum').textContent = '—'; $('callsList').innerHTML = '';
+    $('monthBody').innerHTML = '<tr><td colspan="5" class="muted">—</td></tr>';
     $('btBody').innerHTML = '<tr><td colspan="3" class="muted">—</td></tr>';
     $('history').innerHTML = '<li class="muted">—</li>';
     const cv = $('chart'); cv.getContext('2d').clearRect(0, 0, cv.width, cv.height);
@@ -1376,7 +1387,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 29;
+  const APP_VERSION = 30;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
