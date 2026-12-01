@@ -216,6 +216,7 @@
     renderSignal(candles, ind, bt, lastClosed, price, trend);
     renderAnalysis(candles, ind, lastClosed, price, trend);
     renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt); renderMyTrades(price);
+    renderCalls(candles, ind, lastClosed);
     loadTech();
     drawChart();
     renderReport(candles, btF, btN, lastClosed);
@@ -692,6 +693,46 @@
     j.status = 'closed'; j.exit = p; j.r = (p - j.entry) * (j.side === 'BUY' ? 1 : -1) / j.slDist; j.noticed = true; j.closedAt = Date.now();
     jSet(a); toast(`Band: ${j.r * j.riskUsd >= 0 ? '+' : ''}${money(j.r * j.riskUsd)}`);
     renderMyTrades(); renderJournal(lastView && lastView.candles);
+  }
+
+  // ---------- scorecard: every call the Home card would have shown, and what happened ----------
+  function renderCalls(candles, ind, lc) {
+    if (inst.id !== 'XAUUSD' || MODE().tf !== '1H') {
+      $('callsSum').textContent = 'Ye record Gold (Active/Safe, 1H) ke liye hai.'; $('callsList').innerHTML = ''; return;
+    }
+    // One trade at a time, like a person following the card: a new call is taken only after the previous
+    // trade has closed (or its pending order expired).
+    const from = candles[lc].t - 30 * 24 * H, out = [];
+    let prev = '', busy = -1;
+    for (let i = 300; i <= lc; i++) {
+      const p = candles[i].c, td = GS.trendTradeDir(ind, candles, i, p), pd = td ? 0 : GS.pendingStopDir(ind, candles, i, p);
+      const key = td ? 'T' + td : pd ? 'P' + pd : '';
+      if (candles[i].t >= from && key && key !== prev && i > busy) {
+        const d = td || pd, sd = ind.atr[i] * GS.CONFIG.SL_ATR, side = d > 0 ? 'BUY' : 'SELL';
+        let e = p, start = i, res = null;
+        if (pd) {
+          e = ind.e21[i];
+          let f = -1;
+          for (let j = i + 1; j <= Math.min(i + GS.PENDING_HOURS, lc); j++) if (d > 0 ? candles[j].h >= e : candles[j].l <= e) { f = j; break; }
+          if (f < 0) { res = { label: i + GS.PENDING_HOURS <= lc ? 'Khula hi nahi' : 'Pending', cls: 'muted' }; busy = i + GS.PENDING_HOURS; }
+          else start = f - 1;
+        }
+        if (!res) {
+          const r = GS.resolve({ index: start, side, entry: e, slDist: sd, sl: e - d * sd, tp1: e + d * sd, tp2: e + d * sd * GS.CONFIG.TARGET_R }, candles, lc);
+          const rr = r.r == null ? null : r.r - inst.cost / sd;
+          busy = r.exitIndex == null ? Infinity : r.exitIndex;
+          res = r.result === 'open' ? { label: 'Chal rahi', cls: 'open' } : { label: `${{ tp: 'TP', sl: 'SL', time: 'Time' }[r.exit]} ${rr >= 0 ? '+' : ''}${fmt(rr, 1)}R`, cls: rr > 0 ? 'win' : 'loss', r: rr };
+        }
+        out.push({ t: candles[i].t, kind: td ? 'Trend trade' : 'Pending', side, e, res });
+      }
+      prev = key;
+    }
+    const closed = out.filter(o => o.res.r != null), wins = closed.filter(o => o.res.r > 0).length, sumR = closed.reduce((s, o) => s + o.res.r, 0);
+    $('callsSum').innerHTML = closed.length
+      ? `<b>${out.length}</b> calls · <b class="up">${wins} jeetin</b> · <b class="down">${closed.length - wins} haarin</b> · kul <b class="${sumR >= 0 ? 'up' : 'down'}">${sumR >= 0 ? '+' : ''}${fmt(sumR, 1)}R</b> <small>(${fmt(settings.risk, 1)}% risk par ${sumR >= 0 ? '+' : ''}${fmt(sumR * settings.risk, 1)}%)</small>`
+      : 'Pichle 30 din mein koi band call nahi.';
+    $('callsList').innerHTML = out.slice().reverse().map(o =>
+      `<li><span><span class="tag ${o.side.toLowerCase()}">${o.side}</span> ${fmtP(o.e)} <small>${fmtTime(o.t + H)} · ${o.kind}</small></span><span class="res ${o.res.cls}">${o.res.label}</span></li>`).join('') || '<li class="muted">—</li>';
   }
 
   // ---------- monthly performance of the app's own signals ----------
@@ -1303,7 +1344,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 25;
+  const APP_VERSION = 26;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

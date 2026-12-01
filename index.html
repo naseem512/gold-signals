@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=25" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=26" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -187,6 +187,13 @@
       </div>
 
       <div class="card">
+        <div class="row-between"><span class="label">App ki har call ka nateeja</span><span class="muted small-txt">Pichle 30 din</span></div>
+        <div class="calls-sum" id="callsSum">—</div>
+        <ul class="history" id="callsList"><li class="muted">—</li></ul>
+        <p class="fine">Agar aap Home card ki har call follow karte (ek waqt mein ek trade, pichli band hone ke baad agli), to kya hota: TP (jeet), SL (haar), chal rahi, ya pending jo khula hi nahi. Aaj ke rules pichle har ghante par lagaye gaye hain. Spread ka kharcha shamil.</p>
+      </div>
+
+      <div class="card">
         <div class="row-between"><span class="label">Meri trades</span><span class="muted small-txt" id="jSum"></span></div>
         <ul class="history" id="journal"><li class="muted">Abhi koi trade save nahi. Trade lagane ke baad card par "✓ Maine ye trade li" dabayein; app khud SL/TP ka nateeja track karegi.</li></ul>
       </div>
@@ -308,7 +315,7 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v5.3</p>
+      <p class="version">Naseem Trader v5.4</p>
     </section>
   </main>
 
@@ -321,9 +328,9 @@
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=25"></script>
-  <script src="indicators.js?v=25"></script>
-  <script src="platforms.js?v=25"></script>
-  <script src="app.js?v=25"></script>
+  <script src="instruments.js?v=26"></script>
+  <script src="indicators.js?v=26"></script>
+  <script src="platforms.js?v=26"></script>
+  <script src="app.js?v=26"></script>
 </body>
 </html>
