@@ -59,9 +59,9 @@
       "tp1": 1795574700000
     },
     "XAUUSD-setup": {
-      "count": 1,
+      "count": 2,
       "day": "2026-12-01",
-      "key": "trendSELL"
+      "key": "pendingSELL"
     }
   },
   "newsAt": "2026-11-30T21:55:19.693Z"
