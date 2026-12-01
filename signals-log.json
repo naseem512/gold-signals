@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "t": 1796158845252,
+  "market": "XAUUSD",
+  "mode": "scalp",
+  "title": "XAUUSD: abhi SELL karein (Scalp 15m)",
+  "type": "open",
+  "id": 1796157900000,
+  "side": "SELL",
+  "entry": 3614.399893,
+  "sl": 3631.464365176136,
+  "tp1": 3597.3354208238634,
+  "tp2": 3563.20647647159
+ }
+]
