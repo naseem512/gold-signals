@@ -493,7 +493,9 @@
     const big = rows ? `Bara rukh (4H: ${rows[2].v.label[0]}, Daily: ${rows[3].v.label[0]})` : '';
     $('outlook').innerHTML = mkt.closed ? 'Market band hai. Khulne par app khud update hogi.'
       : !st ? 'Analysis load ho raha hai…'
-      : `<b>${inst.name}</b> ${st.dir > 0 ? 'upar ↑' : 'neeche ↓'} ki taraf hai. ${big ? big + '. ' : ''}App ka faisla: <b>${strengthText(st)}</b>`;
+      : st.score < 4
+        ? `<b>${inst.name}</b> ka rukh abhi saaf nahi: alag timeframes alag taraf ishara kar rahe hain. ${big ? big + '. ' : ''}App ka faisla: <b>Trade na karein, intezar.</b>`
+        : `<b>${inst.name}</b> ${st.score >= 6 ? '' : 'halka sa '}${st.dir > 0 ? 'upar ↑' : 'neeche ↓'} ki taraf hai. ${big ? big + '. ' : ''}App ka faisla: <b>${strengthText(st)}</b>`;
   }
 
   // ---------- market sessions (Pakistan time) ----------
@@ -1301,7 +1303,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 24;
+  const APP_VERSION = 25;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
