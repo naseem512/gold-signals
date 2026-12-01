@@ -232,6 +232,7 @@
       const tt = trendTrade(ind, lastClosed, price, trend) || pendingTrade(ind, lastClosed, price);
       if (tt) { showTrade(tt, lastClosed, price, true); return; }
       card.classList.add('wait');
+      shown = null; $('shortTerm').hidden = true;
       $('signalText').textContent = 'TRADE NAHI';
       $('signalChip').textContent = 'Intezar';
       $('quality').textContent = '';
@@ -318,6 +319,7 @@
   function showTrade(active, lastClosed, price, isTrend) {
     const card = $('signalCard');
     shown = { t: active, isTrend, market: inst.id, mode: settings.mode };
+    setTimeout(updateShortTerm, 0);
     const dir = active.side === 'BUY' ? 1 : -1;
     const isNew = active.index === lastClosed;
     const progR = (price - active.entry) * dir / active.slDist;
@@ -427,12 +429,25 @@
     const onBinance = PLATFORMS.byId(settings.platform).kind.startsWith('binance');
     return onBinance || !lastData ? 0 : (lastData.offset || 0) + brokerAdj();
   }
+  // The 15m summary against the trade on screen: tell the user the market is bouncing against the trade.
+  function updateShortTerm() {
+    const el = $('shortTerm');
+    if (!tech || !tech.rows || !shown || shown.market !== inst.id) { el.hidden = true; return; }
+    const s15 = tech.rows[0].v.label[2], h1 = tech.rows[1].v.label[2], side = shown.t.side;
+    const against = side === 'SELL' ? /buy/.test(s15) : /sell/.test(s15);
+    if (!against) { el.hidden = true; return; }
+    const w = side === 'SELL' ? 'upar' : 'neeche';
+    el.textContent = `Abhi 15 minute par market ${w} ja rahi hai${(side === 'SELL' ? /buy/.test(h1) : /sell/.test(h1)) ? ' (1 ghante par bhi)' : ''}. Ye bare ${side === 'SELL' ? 'downtrend' : 'uptrend'} mein chhoti wapsi hai: ${shown.t.pending ? 'pending order tabhi chalega jab price wapas mude' : `entry ke liye 15 min ke wapas ${side === 'SELL' ? 'neeche' : 'upar'} mudne ka intezar behtar hai`}.`;
+    el.hidden = false;
+  }
+
   function renderTech() {
     if (!tech) return;
     const rows = [['15 min', tech.m15], ['1 ghanta', tech.h1], ['4 ghante', tech.h4], ['Daily', tech.d1]].map(([n, c]) => ({ n, v: votes(c) }));
     tech.rows = rows;
     $('techBody').innerHTML = rows.map(r => `<tr><td>${r.n}</td><td class="tv ${r.v.label[2]}"><b>${r.v.label[0]}</b><small>${r.v.label[1]}</small></td><td>${r.v.buy}</td><td>${r.v.sell}</td></tr>`).join('');
     $('techTime').textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    updateShortTerm();
     // classic pivots from the last COMPLETED day
     // last COMPLETED full trading day (skips today and short stubs like Sunday's 2-hour open)
     const d = tech.d1, prev = d.slice(0, -1).reverse().find(x => x.n >= 12) || null;
@@ -750,6 +765,9 @@
         : trend === 'unknown' ? 'Data kam hai.'
         : `${MODE().tf} trend ${trend === 'up' ? 'upar' : 'neeche'} hai lekin 4H trend ${htf === 'up' ? 'upar' : 'neeche'}. Jab tak dono ek taraf na hon, trade na karein.`;
       return { kind: 'wait', why: rej + why };
+    }
+    if ((price - ind.e50[i]) * dir < 0) {
+      return { kind: 'wait', why: rej + `Bara rukh ${dir > 0 ? 'upar' : 'neeche'} hai, lekin abhi market ${dir > 0 ? 'neeche' : 'upar'} ja rahi hai (price EMA50 ${fmtP(ind.e50[i])} se ${dir > 0 ? 'neeche' : 'upar'}). Is waqt na ${dir > 0 ? 'BUY' : 'SELL'} karein na ulti trade: intezar karein jab tak rukh saaf na ho.` };
     }
     const side = dir > 0 ? 'BUY' : 'SELL';
     const gap = (price - zone) * dir; // >0: price is still away from the zone on the trend side
@@ -1283,7 +1301,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 23;
+  const APP_VERSION = 24;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

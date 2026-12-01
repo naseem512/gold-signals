@@ -455,9 +455,9 @@ test('Strength score: 7 checks vs the 4H trend; trend trade needs 7/7 or 6/7 on 
     if (d) {
       n++;
       assert.equal(d, s.dir);
-      assert.ok(s.score === 7 || (s.score === 6 && (p - ind.e21[i]) * d > 0));
+      assert.ok(s.score === 7 || (s.score === 6 && (p - ind.e21[i]) * d > 0 && ind.daily[i] === d));
       assert.equal(GS.pendingStopDir(ind, m, i, p), 0);
-    } else assert.ok(s.score < 6 || (s.score === 6 && (p - ind.e21[i]) * s.dir <= 0));
+    } else assert.ok(s.score < 6 || (s.score === 6 && ((p - ind.e21[i]) * s.dir <= 0 || ind.daily[i] !== s.dir)));
   }
   assert.ok(n > 200);
 });
@@ -474,7 +474,7 @@ test('Pending stop direction: trends agree and price on the WRONG side of EMA21;
   for (let i = 300; i < m.length; i++) {
     const p = m[i].c, pd = GS.pendingStopDir(ind, m, i, p), td = GS.trendTradeDir(ind, m, i, p);
     assert.ok(!(pd && td), 'pending and trend trade at the same time at ' + i);
-    if (pd) { n++; assert.ok((p - ind.e21[i]) * pd < 0); assert.equal(ind.htf[i], pd > 0 ? 'up' : 'down'); }
+    if (pd) { n++; assert.ok((p - ind.e21[i]) * pd < 0); assert.ok((p - ind.e50[i]) * pd > 0, 'pending past EMA50 at ' + i); assert.equal(ind.htf[i], pd > 0 ? 'up' : 'down'); }
   }
   assert.ok(n > 50);
   assert.equal(GS.PENDING_HOURS, 12);

@@ -348,3 +348,5 @@ details.more .checks { margin-top: 8px; }
 .lt-ends { display: flex; justify-content: space-between; font-size: 11px; }
 .lt-ends .up { color: var(--buy); } .lt-ends .down { color: var(--sell); }
 .live-trade .btn-row .ghost[disabled] { opacity: .45; }
+
+.info-box { margin-top: 10px; padding: 9px 11px; border-radius: 10px; font-size: 13px; background: rgba(120,160,255,.08); border: 1px solid rgba(120,160,255,.35); color: #b9c8ff; }

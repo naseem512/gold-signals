@@ -128,3 +128,9 @@ Home → **Meri trades (live)** → "+ Apni trade add karein". Enter BUY/SELL, t
 - the $ result at SL and at TP.
 
 When the live price touches SL or TP, the trade closes by itself with a toast and an in-app notification. "Trade band kar di" closes it at the current price. Closed trades go to Report → Meri trades with the $ result. Data stays on the phone (`nt_journal`).
+
+## v5.2: no trades against a clear counter-move
+- A **pending order** is no longer given once price has pulled back past EMA50, for example gold rallying while the 4H trend is still down. PAXG PF 1.33 → 1.57 (halves 1.48 / 1.64); GC unchanged at 1.30. In that case the card says the market is moving against the big trend and to wait.
+- A **trend trade** at 6/7 now also needs the daily trend on its side. PF 1.59 → 1.63 on PAXG, 1.47 → 1.53 on GC.
+- Momentum filters that block trades whenever the last few hours moved against the trend were tested too (6h and 12h, at 0.5 and 1 ATR). They did not help, because small bounces inside a trend are normal.
+- If the 15-minute summary runs against the trade on screen, the card says so (for example "15 minute par market upar ja rahi hai… chhoti wapsi").

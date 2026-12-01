@@ -243,7 +243,8 @@
   function trendTradeDir(ind, candles, i, price) {
     const s = strengthAt(ind, candles, i, price);
     if (!s) return 0;
-    return s.score === 7 || (s.score === 6 && s.factors[2].ok) ? s.dir : 0;
+    // Dec 2026: a 6/7 setup also needs the daily trend on its side (PF 1.59->1.63 PAXG, 1.47->1.53 GC).
+    return s.score === 7 || (s.score === 6 && s.factors[2].ok && s.factors[1].ok) ? s.dir : 0;
   }
 
   // Pending STOP order (gold 1H): when the trends agree but price has moved to the wrong side of EMA21
@@ -255,7 +256,9 @@
     if (trendTradeDir(ind, candles, i, price)) return 0; // a market trade is better
     const tr = trendAt(ind, candles, i), htf = ind.htf[i];
     const dir = tr === 'up' && htf === 'up' ? 1 : tr === 'down' && htf === 'down' ? -1 : 0;
-    return dir && (price - ind.e21[i]) * dir < 0 ? dir : 0;
+    // Dec 2026: no pending order once the pullback has gone past EMA50 (a real counter-move, e.g. gold
+    // rallying while the 4H trend is still down). PAXG PF 1.33 -> 1.57 (halves 1.48/1.64), GC 1.31 -> 1.30.
+    return dir && (price - ind.e21[i]) * dir < 0 && (price - ind.e50[i]) * dir > 0 ? dir : 0;
   }
 
   // Signal on the CLOSE of candle i (i must be a closed candle).
