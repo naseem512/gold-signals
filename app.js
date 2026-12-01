@@ -43,6 +43,8 @@
   const money = n => (n < 0 ? '-$' : '$') + Math.abs(n).toFixed(2);
   const fmtTime = t => new Date(t).toLocaleString([], { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // A contract size far from the market's normal one (gold 100) makes lots wrong by the same factor.
+  const contractOdd = () => { const c = parseFloat(settings.contract); return c > 0 && (c < inst.contract / 10 || c > inst.contract * 10); };
   const usdPerPoint = price => {
     const c = parseFloat(settings.contract);
     return c > 0 ? c * (inst.usdPerPoint(price) / inst.contract) : inst.usdPerPoint(price);
@@ -274,7 +276,7 @@
   function renderMeter(st) {
     lastStrength = st;
     const el = $('meter');
-    if (!st || mkt.closed || mkt.stale) { el.hidden = true; return; }
+    if (!st || mkt.closed || mkt.stale || (shown && !shown.isTrend)) { el.hidden = true; return; }
     const side = st.dir > 0 ? 'BUY' : 'SELL', cls = st.score >= 6 ? (st.dir > 0 ? 'buy' : 'sell') : st.score >= 4 ? 'mid' : 'low';
     const word = st.score >= 6 ? 'LAGA DO' : st.score >= 4 ? 'INTEZAR' : 'TRADE NAHI';
     el.className = 'meter ' + cls;
@@ -349,7 +351,9 @@
       cell('tp', 'Take Profit', 'qT', fmtP(active.tp2), `${pips(active.slDist * GS.CONFIG.TARGET_R)} pips · +${money(riskUsd * GS.CONFIG.TARGET_R)}`);
     if (shown) { shown.lotText = sized.sizeText; shown.riskUsd = riskUsd; }
     $('quickLine').innerHTML = `TP1 <b>${fmtP(active.tp1)}</b> par aadha band karein, phir SL entry par · Risk ${fmt(riskUsd / settings.balance * 100, 1)}% of balance`
-      + (sized.risk.tooBig ? ` <span class="bad">· 0.01 lot bhi aapke ${fmt(settings.risk, 1)}% risk se zyada hai</span>` : '');
+      + (sized.risk.tooBig ? ` <span class="bad">· 0.01 lot bhi aapke ${fmt(settings.risk, 1)}% risk se zyada hai</span>` : '')
+      + (contractOdd() || (sized.size > 5 && (!sized.platform || sized.platform.kind === 'mt'))
+        ? `<br><span class="bad">⚠ Lot ${esc(sized.sizeText)} bahut bara lag raha hai. Settings → Advanced → <b>Contract size</b> check karein (abhi ${settings.contract || inst.contract}, ${inst.name} ka aam ${inst.contract}). Shak ho to khali chhor dein.</span>` : '');
     renderLotCalc(active, price, sized);
     $('tradeBox').hidden = false;
     renderChecks(isTrend || settings.filter ? active.checks : null);
@@ -1271,6 +1275,7 @@
     settings.balance = b > 0 ? b : 1000;
     settings.risk = r > 0 && r <= 5 ? r : 1;
     settings.contract = parseFloat(c) > 0 ? c : '';
+    if (contractOdd()) setTimeout(() => toast(`Contract size ${settings.contract} ajeeb hai (${inst.id} ka aam ${inst.contract}). Lot ghalat aa sakta hai.`), 1200);
     settings.key = $('setKey').value.trim();
     settings.filter = $('setFilter').checked;
     store.set('nt_market', settings.market); store.set('nt_balance', settings.balance); store.set('nt_risk', settings.risk);
@@ -1371,7 +1376,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 28;
+  const APP_VERSION = 29;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
