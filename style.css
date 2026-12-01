@@ -322,3 +322,29 @@ details.more .checks { margin-top: 8px; }
 .pivots li.r b { color: var(--sell); } .pivots li.s b { color: var(--buy); } .pivots li.p b { color: var(--gold); }
 .pivots li.near { border-color: var(--gold); }
 .pivots li.now { order: 0; background: transparent; border-style: dashed; }
+
+/* ---------- v5.1: my live trades ---------- */
+.mini-btn { border: 1px solid var(--gold); color: var(--gold); background: transparent; border-radius: 999px; font-size: 12px; font-weight: 700; padding: 5px 10px; }
+.trade-form { margin-top: 10px; }
+.side-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 6px 0 10px; }
+.side-toggle label { margin: 0; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; color: var(--text); font-weight: 700; }
+.side-toggle label:has(input:checked) { border-color: var(--gold); background: rgba(242,193,78,.08); }
+.side-toggle input { width: auto; margin: 0; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 10px; }
+.form-grid label:last-child { grid-column: 1 / -1; }
+.trade-form .bad { color: var(--sell); }
+.live-trade { margin-top: 10px; padding: 12px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line); }
+.live-trade.win { border-color: rgba(32,197,107,.45); } .live-trade.loss { border-color: rgba(240,71,90,.45); }
+.lt-top { font-size: 13px; } .lt-top small { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+.pl { font-size: 32px; font-weight: 800; margin-top: 6px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.pl small { display: block; font-size: 13px; font-weight: 600; margin-top: 2px; }
+.pl.up, .pl-state.up { color: var(--buy); } .pl.down, .pl-state.down { color: var(--sell); } .pl.muted { font-size: 15px; color: var(--muted); }
+.pl-state { font-weight: 800; font-size: 13px; letter-spacing: .04em; margin-top: 4px; }
+.lt-bar { position: relative; height: 8px; border-radius: 6px; margin: 12px 0 6px; background: linear-gradient(90deg, rgba(240,71,90,.55), rgba(255,255,255,.08) 50%, rgba(32,197,107,.55)); }
+.lt-bar i { position: absolute; top: -4px; width: 3px; height: 16px; border-radius: 2px; transform: translateX(-50%); }
+.lt-entry { background: var(--muted); }
+.lt-now { width: 12px !important; height: 12px !important; top: -2px !important; border-radius: 50% !important; border: 2px solid var(--bg); }
+.lt-now.up { background: var(--buy); } .lt-now.down { background: var(--sell); }
+.lt-ends { display: flex; justify-content: space-between; font-size: 11px; }
+.lt-ends .up { color: var(--buy); } .lt-ends .down { color: var(--sell); }
+.live-trade .btn-row .ghost[disabled] { opacity: .45; }

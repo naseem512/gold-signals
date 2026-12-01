@@ -215,7 +215,7 @@
 
     renderSignal(candles, ind, bt, lastClosed, price, trend);
     renderAnalysis(candles, ind, lastClosed, price, trend);
-    renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt);
+    renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt); renderMyTrades(price);
     loadTech();
     drawChart();
     renderReport(candles, btF, btN, lastClosed);
@@ -452,8 +452,8 @@
   function renderHome(price) {
     const items = [];
     // 1) the user's own open trade
-    const open = jGet().filter(j => (j.status === 'open' || j.status === 'pending') && j.market === inst.id);
-    for (const j of open.slice(-2)) {
+    const open = [];
+    for (const j of open) {
       const dir = j.side === 'BUY' ? 1 : -1, p = parseFloat($('price').textContent);
       const r = isFinite(p) ? (p - j.entry) * dir / j.slDist : null;
       items.push(`<li><span>Aapki trade</span><b class="${r == null ? '' : r >= 0 ? 'up' : 'down'}">${j.side} ${fmtP(j.entry)}${j.status === 'pending' ? ' (pending)' : r == null ? '' : ` · ${r >= 0 ? '+' : ''}${fmt(r, 1)}R (${r * j.riskUsd >= 0 ? '+' : ''}${money(r * j.riskUsd)})`}</b><small>SL ${fmtP(j.sl)} · TP ${fmtP(j.tp2)}</small></li>`);
@@ -553,9 +553,14 @@
         start = f - 1;
       }
       const lc = candles[candles.length - 1].t + j.iv > Date.now() ? candles.length - 2 : candles.length - 1;
-      const r = GS.resolve({ index: start, side: j.side, entry: j.entry, sl: j.sl, tp1: j.tp1, tp2: j.tp2, slDist: j.slDist }, candles, lc);
+      const r = GS.resolve({ index: start, side: j.side, entry: j.entry, sl: j.sl, tp1: j.tp1, tp2: j.tp2, slDist: j.slDist, maxHold: j.kind === 'manual' ? 1e9 : undefined }, candles, lc);
       if (r.result === 'open') { j.status = 'open'; j.live = (candles[candles.length - 1].c - j.entry) * (j.side === 'BUY' ? 1 : -1) / j.slDist; j.tp1Hit = r.tp1Hit; }
-      else { j.status = r.exit; j.r = r.r; j.tp1Hit = r.tp1Hit; }
+      else {
+        j.status = r.exit; j.tp1Hit = r.tp1Hit;
+        // TP that the user chose: R = distance to it (the engine reports its own 3R target)
+        j.r = r.exit === 'tp' && r.r === GS.CONFIG.TARGET_R ? (j.tp2 - j.entry) * (j.side === 'BUY' ? 1 : -1) / j.slDist : r.r;
+        if (j.kind === 'manual') tradeClosedNotice(j);
+      }
     }
     jSet(a);
     const closed = a.filter(j => j.r != null), usd = closed.reduce((s, j) => s + j.r * j.riskUsd, 0);
@@ -565,10 +570,111 @@
       const m = MARKETS.byId(j.market), f = n => Number(n).toFixed(m.digits);
       const lab = j.status === 'open' ? `Chal rahi ${j.live != null ? (j.live >= 0 ? '+' : '') + fmt(j.live, 1) + 'R' : ''}`
         : j.status === 'pending' ? 'Order abhi khula nahi' : j.status === 'expired' ? 'Order expire (khula nahi)'
-        : `${{ tp: 'TP2', sl: j.tp1Hit ? 'SL (TP1 ke baad)' : 'SL', time: 'Time' }[j.status] || j.status} ${j.r >= 0 ? '+' : ''}${money(j.r * j.riskUsd)}`;
+        : `${{ tp: 'TP', sl: j.tp1Hit ? 'SL (TP1 ke baad)' : 'SL', time: 'Time', closed: 'Khud band ki' }[j.status] || j.status} ${j.r >= 0 ? '+' : ''}${money(j.r * j.riskUsd)}`;
       const cls = j.status === 'open' || j.status === 'pending' ? 'open' : j.status === 'expired' ? 'muted' : j.r > 0 ? 'win' : 'loss';
       return `<li><span><span class="tag ${j.side.toLowerCase()}">${j.side}</span> ${m.id} ${f(j.entry)} <small>${fmtTime(j.at)} · ${j.lot || ''}</small></span><span class="res ${cls}">${lab}</span><button class="jdel" data-i="${a.length - 1 - idx}" type="button" aria-label="Delete">×</button></li>`;
     }).join('');
+  }
+
+  // ---------- my live trades: entered by the user, P/L updated with every price tick ----------
+  function liveRows(price) {
+    const all = jGet(), open = all.filter(j => j.status === 'open' || j.status === 'pending');
+    return open.map(j => {
+      const m = MARKETS.byId(j.market), dir = j.side === 'BUY' ? 1 : -1, here = j.market === inst.id;
+      const p = here ? price : null;
+      const usd = p == null ? null : j.lotNum ? (p - j.entry) * dir * j.lotNum * j.perLot : (p - j.entry) * dir / j.slDist * j.riskUsd;
+      return { j, m, dir, p, usd };
+    });
+  }
+  function renderMyTrades(price) {
+    if (!isFinite(price)) price = parseFloat($('price').textContent);
+    // live SL / TP hit on the user's own trades (no need to wait for the candle to close)
+    if (isFinite(price)) {
+      const all = jGet(); let changed = false;
+      for (const j of all) {
+        if (j.kind !== 'manual' || j.status !== 'open' || j.market !== inst.id) continue;
+        const dir = j.side === 'BUY' ? 1 : -1;
+        if ((price - j.sl) * dir <= 0) { j.status = 'sl'; j.r = -1; changed = true; tradeClosedNotice(j); }
+        else if ((price - j.tp2) * dir >= 0) { j.status = 'tp'; j.r = (j.tp2 - j.entry) * dir / j.slDist; changed = true; tradeClosedNotice(j); }
+      }
+      if (changed) { jSet(all); renderJournal(null); }
+    }
+    const rows = liveRows(price);
+    if (!rows.length) { $('myTrades').innerHTML = '<p class="muted small-txt">Koi khuli trade nahi. MT5 mein trade lagane ke baad "+ Apni trade add karein" dabayein: app har 5 second batayegi ke trade profit mein hai ya loss mein, aur kitna.</p>'; return; }
+    $('myTrades').innerHTML = rows.map(({ j, m, dir, p, usd }) => {
+      const f = n => Number(n).toFixed(m.digits);
+      const bal = j.balance || settings.balance;
+      const riskSL = j.riskUsd, rewTP = j.lotNum ? Math.abs(j.tp2 - j.entry) * j.lotNum * j.perLot : Math.abs(j.tp2 - j.entry) / j.slDist * j.riskUsd;
+      const up = usd != null && usd >= 0;
+      const pos = p == null ? null : Math.max(0, Math.min(100, ((p - j.sl) / (j.tp2 - j.sl)) * 100));
+      const entryPos = Math.max(0, Math.min(100, ((j.entry - j.sl) / (j.tp2 - j.sl)) * 100));
+      const pipsNow = p == null ? null : Math.round((p - j.entry) * dir / m.pip);
+      const head = p == null ? `<div class="pl muted">Live P/L ke liye ${m.id} kholein</div>`
+        : j.status === 'pending' ? `<div class="pl muted">Pending order: price ${f(j.entry)} tak nahi aayi</div>`
+        : `<div class="pl ${up ? 'up' : 'down'}">${up ? '+' : '-'}${money(Math.abs(usd)).replace('-', '')}<small>${up ? '+' : ''}${fmt(usd / bal * 100, 2)}% balance · ${pipsNow >= 0 ? '+' : ''}${pipsNow.toLocaleString('en-US')} pips</small></div>
+           <div class="pl-state ${up ? 'up' : 'down'}">${up ? '▲ PROFIT mein chal rahi hai' : '▼ LOSS mein chal rahi hai'}</div>`;
+      return `<div class="live-trade ${up ? 'win' : p == null ? '' : 'loss'}">
+        <div class="lt-top"><span class="tag ${j.side.toLowerCase()}">${j.side}</span> <b>${m.id}</b> · ${j.lot || ''} · entry ${f(j.entry)}<small>${fmtTime(j.at)}</small></div>
+        ${head}
+        <div class="lt-bar"><i class="lt-entry" style="left:${entryPos}%"></i>${pos == null ? '' : `<i class="lt-now ${up ? 'up' : 'down'}" style="left:${pos}%"></i>`}</div>
+        <div class="lt-ends"><span class="down">SL ${f(j.sl)} · -${money(riskSL)}</span><span class="up">TP ${f(j.tp2)} · +${money(rewTP)}</span></div>
+        <div class="btn-row"><button class="ghost lt-close" data-key="${j.key}" type="button"${p == null || j.status === 'pending' ? ' disabled' : ''}>Trade band kar di</button><button class="ghost lt-del" data-key="${j.key}" type="button">Delete</button></div>
+      </div>`;
+    }).join('');
+  }
+  function tradeClosedNotice(j) {
+    if (j.noticed) return;
+    j.noticed = true;
+    const won = j.r > 0, usd = j.r * j.riskUsd;
+    const msg = `${j.market} ${j.side} trade ${j.status === 'tp' ? 'Take Profit' : j.status === 'sl' ? 'Stop Loss' : ''} par band: ${usd >= 0 ? '+' : ''}${money(usd)}`;
+    toast(msg); beep();
+    if ('Notification' in window && Notification.permission === 'granted') showNotification(won ? 'Trade munafe mein band ✅' : 'Trade SL par band', msg);
+  }
+  function openTradeForm() {
+    const f = $('tradeForm'), t = shown && shown.market === inst.id ? shown.t : null;
+    $('tfMarket').textContent = `Market: ${inst.id} (${inst.name}). Dusri market ke liye pehle Settings mein market badlein.`;
+    const p = parseFloat($('price').textContent);
+    document.querySelector(`input[name=tfSide][value=${t ? t.side : 'SELL'}]`).checked = true;
+    $('tfEntry').value = isFinite(p) ? p.toFixed(inst.digits) : '';
+    $('tfSL').value = t ? Number(t.sl).toFixed(inst.digits) : '';
+    $('tfTP').value = t ? Number(t.tp2).toFixed(inst.digits) : '';
+    $('tfLot').value = shown && shown.lotText ? parseFloat(shown.lotText) || 0.01 : 0.01;
+    $('tfBal').value = settings.balance;
+    f.hidden = false; $('btnAddTrade').hidden = true;
+    tradePreview();
+  }
+  function tradeVals() {
+    const side = document.querySelector('input[name=tfSide]:checked').value;
+    return { side, e: parseFloat($('tfEntry').value), sl: parseFloat($('tfSL').value), tp: parseFloat($('tfTP').value), lot: parseFloat($('tfLot').value), bal: parseFloat($('tfBal').value) };
+  }
+  function tradePreview() {
+    const v = tradeVals(), dir = v.side === 'BUY' ? 1 : -1, per = usdPerPoint(v.e || 1);
+    if (![v.e, v.sl, v.tp, v.lot, v.bal].every(x => x > 0)) { $('tfPreview').textContent = ''; return; }
+    const bad = (v.sl - v.e) * dir >= 0 ? `${v.side} mein Stop Loss entry se ${dir > 0 ? 'neeche' : 'upar'} hona chahiye.` : (v.tp - v.e) * dir <= 0 ? `${v.side} mein Take Profit entry se ${dir > 0 ? 'upar' : 'neeche'} hona chahiye.` : '';
+    const risk = Math.abs(v.e - v.sl) * v.lot * per, rew = Math.abs(v.tp - v.e) * v.lot * per;
+    $('tfPreview').innerHTML = bad ? `<span class="bad">${bad}</span>` : `SL par nuqsan: <b class="down">-${money(risk)}</b> (${fmt(risk / v.bal * 100, 1)}% balance) · TP par munafa: <b class="up">+${money(rew)}</b> (${fmt(rew / v.bal * 100, 1)}%)`;
+    return !bad;
+  }
+  function saveTrade(ev) {
+    ev.preventDefault();
+    const v = tradeVals();
+    if (![v.e, v.sl, v.tp, v.lot, v.bal].every(x => x > 0) || !tradePreview()) { toast('Values check karein'); return; }
+    const dir = v.side === 'BUY' ? 1 : -1, slDist = Math.abs(v.e - v.sl), per = usdPerPoint(v.e);
+    const a = jGet();
+    a.push({ key: 'm' + Date.now(), at: Date.now(), market: inst.id, side: v.side, kind: 'manual', entry: v.e, sl: v.sl,
+      tp1: v.e + (v.tp - v.e) / 2, tp2: v.tp, slDist, lot: v.lot.toFixed(2) + ' lot', lotNum: v.lot, perLot: per,
+      riskUsd: slDist * v.lot * per, balance: v.bal, iv: MODE().iv, status: 'open' });
+    jSet(a);
+    $('tradeForm').hidden = true; $('btnAddTrade').hidden = false;
+    toast('Trade save: ab live profit/loss dikhega');
+    renderMyTrades(); renderJournal(lastView && lastView.candles);
+  }
+  function closeTrade(key) {
+    const a = jGet(), j = a.find(x => x.key === key), p = parseFloat($('price').textContent);
+    if (!j || !isFinite(p)) return;
+    j.status = 'closed'; j.exit = p; j.r = (p - j.entry) * (j.side === 'BUY' ? 1 : -1) / j.slDist; j.noticed = true; j.closedAt = Date.now();
+    jSet(a); toast(`Band: ${j.r * j.riskUsd >= 0 ? '+' : ''}${money(j.r * j.riskUsd)}`);
+    renderMyTrades(); renderJournal(lastView && lastView.candles);
   }
 
   // ---------- monthly performance of the app's own signals ----------
@@ -1016,6 +1122,7 @@
         const onBinance = PLATFORMS.byId(settings.platform).kind.startsWith('binance');
         if (!onBinance) { if (lastData.offset != null) p += lastData.offset; p += brokerAdj(); }
         $('price').textContent = fmtP(p);
+        renderMyTrades(p); // live P/L of the user's own trades every 5s
       } catch { /* next tick */ }
     }, 5000);
   }
@@ -1120,6 +1227,15 @@
     if (lastData) render(lastData.candles, lastData.source, lastData.offset);
   });
   $('btnTook').addEventListener('click', takeTrade);
+  $('btnAddTrade').addEventListener('click', openTradeForm);
+  $('btnCancelTrade').addEventListener('click', () => { $('tradeForm').hidden = true; $('btnAddTrade').hidden = false; });
+  $('tradeForm').addEventListener('submit', saveTrade);
+  $('tradeForm').addEventListener('input', tradePreview);
+  $('myTrades').addEventListener('click', e => {
+    const c = e.target.closest('.lt-close'), d = e.target.closest('.lt-del');
+    if (c) closeTrade(c.dataset.key);
+    if (d && confirm('Ye trade list se hata dein?')) { jSet(jGet().filter(x => x.key !== d.dataset.key)); renderMyTrades(); renderJournal(lastView && lastView.candles); }
+  });
   $('btnShare').addEventListener('click', async () => {
     const txt = signalText();
     if (!txt) return;
@@ -1167,7 +1283,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 22;
+  const APP_VERSION = 23;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

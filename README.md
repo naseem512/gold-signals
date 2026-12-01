@@ -119,3 +119,12 @@ Common features from a scan of signal apps and Telegram gold bots, and what the 
 ## v5.0: Home / Analysis layout
 - **Home** answers everything at a glance: price and sessions, the trade card (action, taqat meter, Entry/Lot/SL/TP), and **Abhi ka haal**. That block has a one-line outlook (direction, 4H/Daily summary, the app's verdict), your open trade with live R/$, the next big news, the nearest support and resistance, and the app's 30-day record. The MT5 order and recent signals follow.
 - **Analysis** (new tab): an Investing.com-style **technical summary** for 15m, 1H, 4H and Daily (votes from EMA 9/21/50/100/200, RSI and EMA9/21 → Strong Buy … Strong Sell), **classic daily pivots** (R3…S3, the last full trading day, with live price slotted in), the 7-check analysis, chart, news list and all-markets scanner.
+
+## v5.1: track your own trade live
+Home → **Meri trades (live)** → "+ Apni trade add karein". Enter BUY/SELL, the entry price you actually got, lot, SL, TP and balance. A preview shows the $ and % you lose at SL and win at TP before you save. After saving, the card updates with every 5s price tick and shows:
+- the current profit or loss in $, % of balance and pips;
+- "PROFIT mein / LOSS mein";
+- a bar from SL to TP with the current price on it;
+- the $ result at SL and at TP.
+
+When the live price touches SL or TP, the trade closes by itself with a toast and an in-app notification. "Trade band kar di" closes it at the current price. Closed trades go to Report → Meri trades with the $ result. Data stays on the phone (`nt_journal`).
