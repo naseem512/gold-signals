@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=27">
+  <link rel="stylesheet" href="style.css?v=28">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=27" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=28" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -316,13 +316,21 @@
       </div>
 
       <div class="card">
+        <div class="label">MT5 auto-trading (EA robot)</div>
+        <p class="fine" style="margin-top:0">Ye robot app ke ⭐⭐⭐ signal khud MT5 mein lagata hai: aapke risk % ke hisaab se lot, SL, TP, aur +1R par aadha band. Pehle <b>demo account</b> par chalayein. Robot khud real account par trade nahi karta jab tak aap ijazat na dein.</p>
+        <a class="link-btn" href="mt5/NaseemTraderEA.ex5" download>⬇ EA download karein (NaseemTraderEA.ex5)</a><br>
+        <a class="link-btn" href="https://github.com/naseem512/gold-signals/blob/main/mt5/SETUP.md" target="_blank" rel="noopener">📘 Setup guide (step by step)</a>
+        <p class="fine">MT5 → Tools → Options → Expert Advisors → "Allow WebRequest" mein <code>https://naseem512.github.io</code> add karna zaroori hai. MT5 on rehna chahiye (24 ghante ke liye VPS).</p>
+      </div>
+
+      <div class="card">
         <div class="label">App ke andar alerts</div>
         <button class="ghost" id="btnNotify" type="button">Notifications ON karein</button>
         <button class="ghost" id="btnTestNotify" type="button">Test alert</button>
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v5.5</p>
+      <p class="version">Naseem Trader v6.0</p>
     </section>
   </main>
 
@@ -335,9 +343,9 @@
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=27"></script>
-  <script src="indicators.js?v=27"></script>
-  <script src="platforms.js?v=27"></script>
-  <script src="app.js?v=27"></script>
+  <script src="instruments.js?v=28"></script>
+  <script src="indicators.js?v=28"></script>
+  <script src="platforms.js?v=28"></script>
+  <script src="app.js?v=28"></script>
 </body>
 </html>

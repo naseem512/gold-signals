@@ -166,11 +166,12 @@ function setupAlert(inst, st, now, candles) {
   const key = dir ? (td ? 'trend' : 'pending') + (dir > 0 ? 'BUY' : 'SELL') : '';
   const day = new Date(now).toISOString().slice(0, 10);
   if (st.day !== day) { st.day = day; st.count = 0; }
-  if (!dir || key === st.key) { if (!dir) st.key = ''; return null; }
+  if (!dir || key === st.key) { if (!dir) { st.key = ''; delete st.setup; } return null; }
   if (st.count >= 2) return null;
   st.key = key; st.count++;
   const side = dir > 0 ? 'BUY' : 'SELL', d = ind.atr[i] * GS.CONFIG.SL_ATR;
   const e = td ? price : ind.e21[i], sl = e - dir * d, tp = e + dir * d * GS.CONFIG.TARGET_R;
+  st.setup = { kind: td ? 'trend' : 'pending', side, at: now, entry: e, sl, tp, slDist: d }; // for the MT5 EA
   return {
     title: td ? `${inst.id}: ${side} trend trade` : `${inst.id}: ${side} STOP order setup`,
     meta: { type: td ? 'trend' : 'pending', side, entry: e, sl, tp },
@@ -212,6 +213,7 @@ async function checkMarket(inst, st, now, candlesOverride, mode = 'safe') {
     const prog = (candles[last].c - t.entry) * (t.side === 'BUY' ? 1 : -1) / t.slDist;
     if (t.result === 'open' && !t.tp1Hit && ageH <= (mode === 'scalp' ? 1 : 12) && prog <= 0.3 && prog >= -0.5) {
       events.push({ ...signalMessage(inst, t, mode), meta: { type: 'open', id: t.time, side: t.side, entry: t.entry, sl: t.sl, tp1: t.tp1, tp2: t.tp2 } }); st.announced = t.time;
+      st.open = { id: t.time, at: t.time + iv, side: t.side, entry: t.entry, sl: t.sl, tp2: t.tp2, slDist: t.slDist }; // for the MT5 EA
     }
   }
   // Follow-up alerts only for trades whose signal alert was actually sent.
@@ -225,6 +227,7 @@ async function checkMarket(inst, st, now, candlesOverride, mode = 'safe') {
   }
   if (t.result !== 'open' && st.closed !== t.time) {
     st.closed = t.time;
+    delete st.open;
     if (t.tp1Hit) st.tp1 = t.time;
     const label = { tp: 'TP2 hit', sl: 'SL hit', time: '72 ghante poore, trade band' }[t.exit];
     events.push({
@@ -235,6 +238,23 @@ async function checkMarket(inst, st, now, candlesOverride, mode = 'safe') {
     });
   }
   return { events, first };
+}
+
+// live-signal.csv: the trades the MT5 EA may take right now (open strategy signals + the latest gold setup).
+// Rewritten only when it changes. Format: id;market;mode;kind;side;timeSec;entry;sl;tp;slDist
+const LIVE_FILE = path.join(__dirname, '..', 'live-signal.csv');
+function writeLive(state) {
+  const rows = [];
+  for (const [key, st] of Object.entries(state.markets || {})) {
+    const [market, suffix] = key.split('-');
+    if (st.open) rows.push([`${key}-${st.open.id}`, market, suffix || 'safe', 'signal', st.open.side, Math.floor(st.open.at / 1000), st.open.entry, st.open.sl, st.open.tp2, st.open.slDist]);
+    if (suffix === 'setup' && st.setup) rows.push([`${key}-${Math.floor(st.setup.at / 1000)}`, market, 'active', st.setup.kind, st.setup.side, Math.floor(st.setup.at / 1000), st.setup.entry, st.setup.sl, st.setup.tp, st.setup.slDist]);
+  }
+  const num = x => (typeof x === 'number' && !Number.isInteger(x) ? x.toFixed(5) : x);
+  const text = '# id;market;mode;kind;side;timeSec;entry;sl;tp;slDist  (Naseem Trader live signals for the MT5 EA)\n'
+    + rows.map(r => r.map(num).join(';')).join('\n') + (rows.length ? '\n' : '');
+  let cur = null; try { cur = fs.readFileSync(LIVE_FILE, 'utf8'); } catch { /* new */ }
+  if (cur !== text) fs.writeFileSync(LIVE_FILE, text);
 }
 
 async function main() {
@@ -281,6 +301,7 @@ async function main() {
   // Heartbeat: GitHub pauses scheduled workflows after 60 days without repo activity.
   // Updating this every ~25 days creates a small commit that keeps the schedule alive.
   if (!state.heartbeat || now - Date.parse(state.heartbeat) > 25 * 24 * H) state.heartbeat = new Date(now).toISOString();
+  writeLive(state);
   fs.writeFileSync(STATE_FILE, JSON.stringify(sortKeys(state), null, 2) + '\n');
   if (LOG_NEW.length) {
     let log = [];
