@@ -695,6 +695,32 @@
     renderMyTrades(); renderJournal(lastView && lastView.candles);
   }
 
+  // ---------- live forward record (signals-log.json written by the cloud job) ----------
+  async function loadLiveRecord() {
+    let log = [];
+    try { log = await (await fetch('signals-log.json?t=' + Date.now(), { cache: 'no-store' })).json(); } catch { /* none yet */ }
+    if (!Array.isArray(log) || !log.length) {
+      $('lrSince').textContent = ''; $('lrSum').textContent = 'Abhi tak koi alert record nahi hua. Pehla alert jaate hi yahan likha jayega.';
+      $('lrList').innerHTML = ''; return;
+    }
+    $('lrSince').textContent = 'Shuru: ' + fmtTime(log[0].t);
+    const opens = log.filter(x => x.type === 'open'), closes = log.filter(x => x.type === 'close');
+    const res = id => closes.find(c => c.id === id);
+    const done = opens.map(o => ({ o, c: res(o.id) })).filter(x => x.c);
+    const wins = done.filter(x => x.c.r > 0).length, sumR = done.reduce((s, x) => s + x.c.r, 0);
+    const setups = log.filter(x => x.type === 'trend' || x.type === 'pending').length;
+    $('lrSum').innerHTML = `<b>${opens.length}</b> signal alerts · <b class="up">${wins} jeete</b> · <b class="down">${done.length - wins} haare</b> · ${opens.length - done.length} chal rahe`
+      + (done.length ? ` · kul <b class="${sumR >= 0 ? 'up' : 'down'}">${sumR >= 0 ? '+' : ''}${fmt(sumR, 1)}R</b>` : '') + `<small> · ${setups} trend/pending alerts</small>`;
+    $('lrList').innerHTML = log.slice(-25).reverse().map(x => {
+      const m = MARKETS.byId(x.market), f = n => n == null ? '' : Number(n).toFixed(m.digits);
+      const r = x.type === 'close' ? `<span class="res ${x.r > 0 ? 'win' : 'loss'}">${{ tp: 'TP', sl: 'SL', time: 'Time' }[x.exit] || x.exit} ${x.r >= 0 ? '+' : ''}${fmt(x.r, 2)}R</span>`
+        : x.type === 'tp1' ? '<span class="res open">TP1</span>'
+        : `<span class="res plan">${x.type === 'open' ? 'Signal' : x.type === 'trend' ? 'Trend' : 'Pending'}</span>`;
+      const what = x.side ? `<span class="tag ${x.side.toLowerCase()}">${x.side}</span> ${x.market} ${f(x.entry)}` : esc(x.title);
+      return `<li><span>${what} <small>${fmtTime(x.t)}${x.sl != null ? ` · SL ${f(x.sl)} · TP ${f(x.tp2 != null ? x.tp2 : x.tp)}` : ''}</small></span>${r}</li>`;
+    }).join('');
+  }
+
   // ---------- scorecard: every call the Home card would have shown, and what happened ----------
   function renderCalls(candles, ind, lc) {
     if (inst.id !== 'XAUUSD' || MODE().tf !== '1H') {
@@ -1311,6 +1337,7 @@
     renderJournal(lastView && lastView.candles);
   });
   loadNews(); setInterval(loadNews, 30 * 60 * 1000);
+  loadLiveRecord(); setInterval(loadLiveRecord, 10 * 60 * 1000);
   $('quick').addEventListener('click', e => {
     const btn = e.target.closest('.copy[data-copy]');
     if (btn) copyText($(btn.dataset.copy).textContent);
@@ -1344,7 +1371,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 26;
+  const APP_VERSION = 27;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

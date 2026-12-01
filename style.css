@@ -353,3 +353,6 @@ details.more .checks { margin-top: 8px; }
 
 .calls-sum { font-size: 15px; margin: 4px 0 10px; } .calls-sum small { color: var(--muted); }
 #callsList li small { display: block; color: var(--muted); font-size: 11px; }
+
+#lrList li small { display: block; color: var(--muted); font-size: 11px; }
+.live-rec { border-color: rgba(242,193,78,.35); }

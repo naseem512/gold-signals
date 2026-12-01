@@ -18,6 +18,10 @@ const H = GS.HOUR;
 const STATE_FILE = path.join(__dirname, 'state.json');
 const NEWS_FILE = path.join(__dirname, '..', 'news.json'); // served by GitHub Pages, read by the app
 let NEWS_NOTE = '';
+// Live (forward) record: every alert actually sent, appended at send time. The file lives in the repo,
+// so git history timestamps every line - it can't be quietly edited later like a backtest.
+const LOG_FILE = path.join(__dirname, '..', 'signals-log.json');
+const LOG_NEW = [];
 const NTFY = (process.env.NTFY_SERVER || 'https://ntfy.sh').replace(/\/$/, '');
 const KEY = (process.env.TWELVEDATA_KEY || '').trim();
 const DRY = process.env.DRY_RUN === '1';
@@ -101,6 +105,7 @@ function newsNote(news, now) {
 
 async function notify(inst, ev, mode = 'active') {
   if (NEWS_NOTE && /karein|trade|STOP/.test(ev.title)) ev = { ...ev, body: ev.body + NEWS_NOTE };
+  if (ev.meta && !DRY) LOG_NEW.push({ t: Date.now(), market: inst.id, mode, title: ev.title, ...ev.meta });
   // "App kholein" opens the app on the same market and mode, so the card shows this trade with its lot size.
   const url = `${M.APP_URL}?m=${inst.id}&mode=${mode}`;
   await post(M.topicFor(inst.id, mode), ev, url);
@@ -168,6 +173,7 @@ function setupAlert(inst, st, now, candles) {
   const e = td ? price : ind.e21[i], sl = e - dir * d, tp = e + dir * d * GS.CONFIG.TARGET_R;
   return {
     title: td ? `${inst.id}: ${side} trend trade` : `${inst.id}: ${side} STOP order setup`,
+    meta: { type: td ? 'trend' : 'pending', side, entry: e, sl, tp },
     tags: 'bell', priority: 4,
     body: (td ? `Abhi ${side} kar sakte hain (price ${fmt(inst, e)}).` : `Pending ${side} STOP lagayein: ${fmt(inst, e)} (12 ghante valid).`) +
       `
@@ -205,7 +211,7 @@ async function checkMarket(inst, st, now, candlesOverride, mode = 'safe') {
     const ageH = (now - (t.time + iv)) / H;
     const prog = (candles[last].c - t.entry) * (t.side === 'BUY' ? 1 : -1) / t.slDist;
     if (t.result === 'open' && !t.tp1Hit && ageH <= (mode === 'scalp' ? 1 : 12) && prog <= 0.3 && prog >= -0.5) {
-      events.push(signalMessage(inst, t, mode)); st.announced = t.time;
+      events.push({ ...signalMessage(inst, t, mode), meta: { type: 'open', id: t.time, side: t.side, entry: t.entry, sl: t.sl, tp1: t.tp1, tp2: t.tp2 } }); st.announced = t.time;
     }
   }
   // Follow-up alerts only for trades whose signal alert was actually sent.
@@ -213,7 +219,7 @@ async function checkMarket(inst, st, now, candlesOverride, mode = 'safe') {
   if (t.tp1Hit && st.tp1 !== t.time && t.result === 'open') {
     st.tp1 = t.time;
     events.push({
-      title: `${inst.id} TP1 hit${tag(mode)}`, tags: 'dart', priority: 4,
+      title: `${inst.id} TP1 hit${tag(mode)}`, tags: 'dart', priority: 4, meta: { type: 'tp1', id: t.time },
       body: `${t.side} @ ${fmt(inst, t.entry)}: TP1 ${fmt(inst, t.tp1)} aa gaya.\nAadha lot band karein aur SL entry (${fmt(inst, t.entry)}) par le aayein.`,
     });
   }
@@ -223,6 +229,7 @@ async function checkMarket(inst, st, now, candlesOverride, mode = 'safe') {
     const label = { tp: 'TP2 hit', sl: 'SL hit', time: '72 ghante poore, trade band' }[t.exit];
     events.push({
       title: `${inst.id} ${label}${tag(mode)}`, tags: t.exit === 'tp' ? 'white_check_mark,moneybag' : t.exit === 'sl' ? 'x' : 'hourglass', priority: 4,
+      meta: { type: 'close', id: t.time, exit: t.exit, r: +t.r.toFixed(3) },
       body: `${t.side} @ ${fmt(inst, t.entry)} ka nateeja: ${t.r >= 0 ? '+' : ''}${t.r.toFixed(2)}R` +
         (t.exit === 'sl' && t.tp1Hit ? '\nTP1 pehle ho chuka tha: agar SL entry par kiya tha to ye trade barabar par band hui.' : ''),
     });
@@ -275,6 +282,12 @@ async function main() {
   // Updating this every ~25 days creates a small commit that keeps the schedule alive.
   if (!state.heartbeat || now - Date.parse(state.heartbeat) > 25 * 24 * H) state.heartbeat = new Date(now).toISOString();
   fs.writeFileSync(STATE_FILE, JSON.stringify(sortKeys(state), null, 2) + '\n');
+  if (LOG_NEW.length) {
+    let log = [];
+    try { log = JSON.parse(fs.readFileSync(LOG_FILE, 'utf8')); } catch { /* first entry */ }
+    log = log.concat(LOG_NEW).slice(-1000);
+    fs.writeFileSync(LOG_FILE, JSON.stringify(log, null, 1) + '\n');
+  }
   if (failures === M.INSTRUMENTS.length) process.exit(1);
 }
 

@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=26">
+  <link rel="stylesheet" href="style.css?v=27">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=26" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=27" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -186,6 +186,13 @@
         <div class="note" id="verdictNote"></div>
       </div>
 
+      <div class="card live-rec">
+        <div class="row-between"><span class="label">Live record (asal alerts, backtest nahi)</span><span class="muted small-txt" id="lrSince"></span></div>
+        <div class="calls-sum" id="lrSum">—</div>
+        <ul class="history" id="lrList"><li class="muted">Loading…</li></ul>
+        <p class="fine">Har alert jo phone par gaya, usi waqt cloud ne <b>signals-log.json</b> mein likha aur GitHub par save kiya (har line ka waqt GitHub history mein mehfooz hai, baad mein badla nahi ja sakta). Bade signal sellers ka "verified record" isi tarah ka hota hai. Ye record aaj se barhta jayega.</p>
+      </div>
+
       <div class="card">
         <div class="row-between"><span class="label">App ki har call ka nateeja</span><span class="muted small-txt">Pichle 30 din</span></div>
         <div class="calls-sum" id="callsSum">—</div>
@@ -315,7 +322,7 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v5.4</p>
+      <p class="version">Naseem Trader v5.5</p>
     </section>
   </main>
 
@@ -328,9 +335,9 @@
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=26"></script>
-  <script src="indicators.js?v=26"></script>
-  <script src="platforms.js?v=26"></script>
-  <script src="app.js?v=26"></script>
+  <script src="instruments.js?v=27"></script>
+  <script src="indicators.js?v=27"></script>
+  <script src="platforms.js?v=27"></script>
+  <script src="app.js?v=27"></script>
 </body>
 </html>

@@ -39,7 +39,8 @@ jobs:
         run: |
           git config user.name "naseem-trader-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add alerts/state.json news.json 2>/dev/null || git add alerts/state.json
+          git add alerts/state.json
+          for f in news.json signals-log.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "No state change"
           else
