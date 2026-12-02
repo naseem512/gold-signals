@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '15 */2 * * *'   # every 2 hours (GitHub may delay scheduled runs)
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['skills/*.py', 'skills/run.sh', '.github/workflows/skills.yml']
 
 permissions:
   contents: write
