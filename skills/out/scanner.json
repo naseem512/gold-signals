@@ -1,0 +1,76 @@
+{
+  "created_by": "trader-scanner",
+  "created_at": "2026-12-02T15:57:49Z",
+  "mode": "daily",
+  "as_of": "2026-12-01 close",
+  "universe": 17,
+  "scanned": 17,
+  "failed": 0,
+  "source": "yahoo",
+  "filters": {
+    "min_price": 0.0,
+    "min_volume": 0
+  },
+  "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
+  "hits": [
+    {
+      "symbol": "QQQ",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 670.01,
+      "close_date": "2026-12-01",
+      "rsi": 49.7,
+      "volume": 13232012
+    },
+    {
+      "symbol": "SPY",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 739.05,
+      "close_date": "2026-12-01",
+      "rsi": 49.6,
+      "volume": 8612504
+    },
+    {
+      "symbol": "TSLA",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 424.46,
+      "close_date": "2026-12-01",
+      "rsi": 62.6,
+      "volume": 8911401
+    },
+    {
+      "symbol": "GOOGL",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 299.98,
+      "close_date": "2026-12-01",
+      "rsi": 53.7,
+      "volume": 8449716
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 647.97,
+      "close_date": "2026-12-01",
+      "rsi": 55.0,
+      "volume": 2987440
+    }
+  ],
+  "counts": {
+    "requested": 17,
+    "fetched": 17,
+    "illiquid": 0,
+    "short": 0,
+    "scanned": 17,
+    "hits": 5
+  },
+  "seconds": 1.8
+}

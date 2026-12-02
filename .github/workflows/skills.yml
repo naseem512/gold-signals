@@ -1,0 +1,38 @@
+name: Skills data
+
+on:
+  schedule:
+    - cron: '15 */2 * * *'   # every 2 hours (GitHub may delay scheduled runs)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skills-data
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run trader skills (scanner, news, pelosi, analyst)
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: bash skills/run.sh
+      - name: Save results
+        run: |
+          git config user.name "naseem-trader-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills/out
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "skills: update data"
+            for i in 1 2 3; do git pull --rebase --quiet && git push && break; sleep 5; done
+          fi

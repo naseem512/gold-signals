@@ -227,7 +227,7 @@
     renderSignal(candles, ind, bt, lastClosed, price, trend);
     renderAnalysis(candles, ind, lastClosed, price, trend);
     renderScanner(candles, ind, lastClosed);
-    renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt); renderMyTrades(price); checkPriceAlerts(price);
+    renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt); renderMyTrades(price); checkPriceAlerts(price); renderSkillLive();
     renderCalls(candles, ind, lastClosed);
     loadTech();
     drawChart();
@@ -536,6 +536,44 @@
     else verdict = `<b class="${st.dir > 0 ? 'up' : 'down'}">Andaza (agle ~24 ghante): ${st.dir > 0 ? 'UPAR ↑' : 'NEECHE ↓'}</b><small>Trend ${st.score}/7 is taraf hai. Imaandari se: purane data mein aisa andaza ~52% dafa sahi nikla, lekin jab sahi nikla to chaal bari thi (avg ~0.6 ATR). Isi liye app SL ke saath, jeet 3 guna rakh kar trade deti hai.${bulls + bears ? ` Patterns: ${bulls} upar, ${bears} neeche.` : ''}</small>`;
     $('scanVerdict').innerHTML = verdict;
     scanSummary = !st ? '' : st.score < 4 ? 'koi saaf rukh nahi' : `${st.dir > 0 ? 'upar' : 'neeche'} ka andaza (kamzor yaqeen ~52%)${found.length ? ', ' + found.length + ' pattern' : ''}`;
+  }
+
+  // ================= SKILLS TAB (11 trader skills) =================
+  const SK_SETUP = { breakout_20d: 'Breakout (20 din ka high)', bull_flag: 'Bull flag', reclaim_ma20: '20-din average ke upar wapas', oversold: 'Oversold (RSI < 30)', oversold_bounce: 'Oversold se uchhal', orb: 'Opening range breakout' };
+  async function loadSkills() {
+    const get = async f => { try { const r = await fetch('skills/out/' + f + '?t=' + Date.now(), { cache: 'no-store' }); return r.ok ? (f.endsWith('.json') ? r.json() : r.text()) : null; } catch { return null; } };
+    const [sc, nw, pe, an, up] = await Promise.all([get('scanner.json'), get('news.json'), get('pelosi.json'), get('analyst.json'), get('updated.txt')]);
+    if (up) $('skUpdated').textContent = 'Cloud update: ' + fmtTime(Date.parse(up.trim()));
+    $('skIndex').innerHTML = ['scanner', 'news', 'entry', 'exit', 'budget', 'timemachine', 'risk', 'broker', 'alerts', 'analyst', 'pelosi']
+      .map((n, k) => `<button class="sk-chip" data-sk="${n}" type="button">${k + 1}. ${n}</button>`).join('');
+    // 1 scanner
+    if (sc && sc.hits) {
+      const gold = ['GC=F', 'GLD', 'IAU', 'NEM', 'GDX', 'AEM', 'GOLD'];
+      $('skScanner').innerHTML = (sc.hits.length ? sc.hits.map(h => `<li><span><b>${esc(h.symbol)}</b>${gold.includes(h.symbol) ? ' <small class="gold-tag">gold</small>' : ''} <small>${h.setups.map(x => esc(SK_SETUP[x] || x)).join(', ')}</small></span><span class="res plan">${fmt(h.price, 2)}<small>RSI ${fmt(h.rsi, 0)}</small></span></li>`).join('')
+        : '<li class="muted">Is scan mein koi setup nahi mila.</li>')
+        + `<li class="muted">${sc.scanned} charts scan hue · ${esc(sc.as_of || '')}</li>`;
+    } else $('skScanner').innerHTML = '<li class="muted">Scanner ka data abhi nahi aaya.</li>';
+    // 2 news
+    if (nw && nw.items) {
+      $('skMoves').innerHTML = (nw.moves || []).map(m => `<span class="${m.pct >= 0 ? 'up' : 'down'}">${esc(m.ticker)} ${m.pct >= 0 ? '+' : ''}${fmt(m.pct, 2)}%</span>`).join('');
+      const goldFirst = nw.items.slice().sort((x, y) => ((y.touches || []).some(t => /GC=F|GLD|IAU|GDX|NEM|AEM|GOLD/.test(t)) - (x.touches || []).some(t => /GC=F|GLD|IAU|GDX|NEM|AEM|GOLD/.test(t))) || (Date.parse(y.time) - Date.parse(x.time)));
+      $('skNews').innerHTML = goldFirst.slice(0, 12).map(i => `<li><span><a href="${esc(i.link)}" target="_blank" rel="noopener"><b>${esc(i.title)}</b></a><small>${esc((i.touches || [i.ticker]).join(', '))} · ${fmtTime(Date.parse(i.time))} · ${esc(i.source || '')}</small></span></li>`).join('') || '<li class="muted">Koi khabar nahi.</li>';
+    } else $('skNews').innerHTML = '<li class="muted">News ka data abhi nahi aaya.</li>';
+    // 10 analyst
+    $('skAnalyst').innerHTML = !an ? 'Data abhi nahi aaya.' : an.needs_user_agent
+      ? 'SEC ka qanoon: company reports lene ke liye asal naam aur email ke saath request bhejni hoti hai. Ijazat milne par GitHub secret <code>SEC_USER_AGENT</code> ("Naam email") daala jayega, phir yahan Newmont, Barrick, Agnico (gold companies) aur TSLA/NVDA/AAPL ke nateeje aayenge.'
+      : `<pre class="sk-pre">${esc(JSON.stringify(an, null, 1).slice(0, 3000))}</pre>`;
+    // 11 pelosi
+    if (Array.isArray(pe)) {
+      $('skPelosi').innerHTML = pe.slice(0, 15).map(f => `<li><span><b>${esc(f.name)}</b> <small>${esc(f.district || '')} · filed ${esc(f.filed)}</small></span><a class="res plan" href="${esc(f.url)}" target="_blank" rel="noopener">PDF</a></li>`).join('') || '<li class="muted">Koi nayi filing nahi.</li>';
+    } else $('skPelosi').innerHTML = '<li class="muted">Pelosi ka data abhi nahi aaya.</li>';
+  }
+  // 3-5 entry / exit / budget follow the gold trade on the Home card
+  function renderSkillLive() {
+    const t = shown && shown.market === inst.id ? shown.t : null;
+    $('skEntry').innerHTML = t ? `<b class="${t.side === 'BUY' ? 'up' : 'down'}">${t.pending ? t.side + ' STOP @ ' + fmtP(t.entry) : t.side + ' @ ' + fmtP(t.entry)}</b> <small>${t.pending ? 'pending order' : shown.isTrend ? 'trend trade' : 'signal'} · ${inst.id}</small>` : `<b>Abhi entry nahi</b> <small>${esc($('signalNote').textContent || '')}</small>`;
+    $('skExit').innerHTML = t ? `SL <b class="down">${fmtP(t.sl)}</b> · TP1 <b>${fmtP(t.tp1)}</b> · TP2 <b class="up">${fmtP(t.tp2)}</b> <small>R = ${fmtP(t.slDist)} · target 3R</small>` : '<small>Trade aane par SL/TP yahan aayenge.</small>';
+    $('skBudget').innerHTML = t && shown.lotText ? `Lot <b>${esc(shown.lotText)}</b> · risk <b>${money(shown.riskUsd || 0)}</b> <small>balance ${money(settings.balance)} × ${fmt(settings.risk, 1)}%</small>` : `<small>Balance ${money(settings.balance)}, risk ${fmt(settings.risk, 1)}% (Settings mein badlein).</small>`;
   }
 
   // ================= TOOLS TAB =================
@@ -1494,6 +1532,9 @@
   });
   $('paList').addEventListener('click', e => { const b = e.target.closest('.jdel'); if (!b) return; const a = paGet(); a.splice(+b.dataset.i, 1); paSet(a); renderPriceAlerts(); });
   $('btnRkFill').addEventListener('click', fillRiskForm);
+  loadSkills(); setInterval(loadSkills, 30 * 60 * 1000);
+  $('skIndex').addEventListener('click', e => { const b = e.target.closest('[data-sk]'); if (b) $('sk-' + b.dataset.sk).scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  document.querySelectorAll('.sk-go').forEach(b => b.addEventListener('click', () => showTab(b.dataset.go)));
   $('btnRkCheck').addEventListener('click', runRiskCheck);
   $('btnTmFill').addEventListener('click', fillRiskForm);
   $('btnTmRun').addEventListener('click', runTimeMachine);
@@ -1554,7 +1595,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 34;
+  const APP_VERSION = 35;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

@@ -375,3 +375,22 @@ details.more .checks { margin-top: 8px; }
 #paList li small { display: block; color: var(--muted); font-size: 11px; }
 #paList li { position: relative; padding-right: 30px; }
 .tab-btn { font-size: 10px; }
+
+/* ---------- v7.1: 11 skills ---------- */
+.sk-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.sk-head b { display: block; font-size: 15px; font-family: ui-monospace, Consolas, monospace; color: var(--gold); }
+.sk-head small { display: block; font-size: 12px; color: var(--muted); }
+.sk-n { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 13px; background: rgba(242,193,78,.15); color: var(--gold); }
+.sk-index { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.sk-chip { border: 1px solid var(--line); background: var(--surface-2); border-radius: 999px; padding: 5px 10px; font-size: 12px; }
+.sk-moves { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; font-size: 12px; font-weight: 700; }
+.sk-moves span { padding: 3px 8px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); }
+.sk-moves .up { color: var(--buy); } .sk-moves .down { color: var(--sell); }
+#skNews a { color: var(--text); text-decoration: none; }
+#skNews li small, #skScanner li small, #skPelosi li small { display: block; color: var(--muted); font-size: 11px; }
+.res small { display: block; font-size: 10px; color: var(--muted); font-weight: 500; }
+.gold-tag { display: inline !important; color: var(--gold) !important; font-weight: 700; }
+.sk-live { font-size: 14px; } .sk-live small { color: var(--muted); }
+.sk-go { margin-top: 8px; }
+.sk-pre { white-space: pre-wrap; font-size: 11px; max-height: 260px; overflow: auto; }
+a.res { text-decoration: none; }

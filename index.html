@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=34">
+  <link rel="stylesheet" href="style.css?v=35">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=34" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=35" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -188,18 +188,48 @@
     <!-- ============ TOOLS TAB ============ -->
     <section class="tab" id="tab-tools" hidden>
       <div class="card">
-        <div class="label">⏰ Price alerts</div>
-        <p class="fine" style="margin-top:0">Apni pasand ki price par alarm. App khuli ho (ya background mein) to price wahan pohanchte hi awaaz aur notification. Har alert sirf ek dafa bajta hai.</p>
-        <div class="form-grid">
-          <label>Jab price<select id="paDir"><option value="above">is se UPAR jaye</option><option value="below">is se NEECHE aaye</option></select></label>
-          <label>Price<input type="number" id="paPrice" step="any" inputmode="decimal"></label>
-        </div>
-        <div class="btn-row"><button class="ghost" id="btnPaAdd" type="button">+ Alert lagayein</button><button class="ghost" id="btnPaTrade" type="button">Meri trade ke SL/TP par</button></div>
-        <ul class="history" id="paList"><li class="muted">Koi alert nahi.</li></ul>
+        <div class="label">11 trader skills</div>
+        <p class="fine" style="margin-top:0">day-trader-skill ki 11 skills. Scanner, News, Analyst aur Pelosi asal skill code se cloud par chalti hain (har 2 ghante). Baqi gold ke liye app ke andar hi chalti hain. <span id="skUpdated"></span></p>
+        <div class="sk-index" id="skIndex"></div>
       </div>
 
-      <div class="card">
-        <div class="label">🛡 Risk manager (trade se pehle check)</div>
+      <div class="card sk-card" id="sk-scanner">
+        <div class="sk-head"><span class="sk-n">1</span><div><b>trader-scanner</b><small>Chart Scanner · gold + US stocks (daily setups)</small></div></div>
+        <ul class="history" id="skScanner"><li class="muted">Loading…</li></ul>
+        <p class="fine">Breakout = 20 din ka sab se ooncha close · Reclaim = 20-din average ke upar wapas · Oversold = RSI 30 se neeche. Scan sirf charts ki list hai, khareedne ka mashwara nahi.</p>
+      </div>
+
+      <div class="card sk-card" id="sk-news">
+        <div class="sk-head"><span class="sk-n">2</span><div><b>trader-news</b><small>News Monitor · gold (GC=F, GLD, miners) aur stocks</small></div></div>
+        <div class="sk-moves" id="skMoves"></div>
+        <ul class="history" id="skNews"><li class="muted">Loading…</li></ul>
+      </div>
+
+      <div class="card sk-card" id="sk-entry">
+        <div class="sk-head"><span class="sk-n">3</span><div><b>trader-entry</b><small>Entry Timer · gold ke liye: Home card ka signal</small></div></div>
+        <div class="sk-live" id="skEntry">—</div>
+        <button class="ghost sk-go" data-go="signal" type="button">Home par dekhein</button>
+      </div>
+
+      <div class="card sk-card" id="sk-exit">
+        <div class="sk-head"><span class="sk-n">4</span><div><b>trader-exit</b><small>Exit Planner · SL aur TP</small></div></div>
+        <div class="sk-live" id="skExit">—</div>
+      </div>
+
+      <div class="card sk-card" id="sk-budget">
+        <div class="sk-head"><span class="sk-n">5</span><div><b>trader-budget</b><small>Budget Manager · lot size aapke balance aur risk se</small></div></div>
+        <div class="sk-live" id="skBudget">—</div>
+      </div>
+
+      <div class="card sk-card" id="sk-timemachine">
+        <div class="sk-head"><span class="sk-n">6</span><div><b>trader-timemachine</b><small>Time Machine · trade ko purane har ghante par replay</small></div></div>
+        <p class="fine" style="margin-top:0">Aapki trade (SL aur TP ke faasle ke saath) ko pichle ~5 mahine ke <b>har ghante</b> par chala kar dekhta hai ke pehle TP laga ya SL. Faasle aaj ki raftaar (ATR) ke hisaab se adjust hote hain.</p>
+        <div class="btn-row"><button class="ghost" id="btnTmFill" type="button">Card / risk form wali trade lein</button><button class="primary" id="btnTmRun" type="button">Replay chalayein</button></div>
+        <div id="tmOut"></div>
+      </div>
+
+      <div class="card sk-card" id="sk-risk">
+        <div class="sk-head"><span class="sk-n">7</span><div><b>trader-risk</b><small>Risk Manager · trade se pehle PASS / BLOCK</small></div></div>
         <p class="fine" style="margin-top:0">Trade lagane se pehle apne rules par check karein. App PASS ya BLOCK batayegi aur wajah bhi.</p>
         <div class="side-toggle">
           <label><input type="radio" name="rkSide" value="BUY"> BUY</label>
@@ -223,23 +253,34 @@
         <div id="rkOut"></div>
       </div>
 
-      <div class="card">
-        <div class="label">🕰 Time machine (trade lagane se pehle replay)</div>
-        <p class="fine" style="margin-top:0">Aapki trade (SL aur TP ke faasle ke saath) ko pichle ~5 mahine ke <b>har ghante</b> par chala kar dekhta hai ke pehle TP laga ya SL. Faasle aaj ki raftaar (ATR) ke hisaab se adjust hote hain.</p>
-        <div class="btn-row"><button class="ghost" id="btnTmFill" type="button">Card / risk form wali trade lein</button><button class="primary" id="btnTmRun" type="button">Replay chalayein</button></div>
-        <div id="tmOut"></div>
+      <div class="card sk-card" id="sk-broker">
+        <div class="sk-head"><span class="sk-n">8</span><div><b>trader-broker</b><small>Order Executor · MT5 mein auto order (EA robot)</small></div></div>
+        <p class="fine" style="margin-top:0">Gold ke liye broker skill ka kaam MT5 EA robot karta hai: aapke risk % se lot, SL/TP, +1R par aadha band. Pehle demo par.</p>
+        <a class="link-btn" href="mt5/NaseemTraderEA.ex5" download>⬇ EA download</a> · <a class="link-btn" href="https://github.com/naseem512/gold-signals/blob/main/mt5/SETUP.md" target="_blank" rel="noopener">Setup guide</a>
       </div>
 
-      <div class="card">
-        <div class="label">Baqi tools kahan hain</div>
-        <ul class="tools-map">
-          <li><b>Chart scanner, technical summary, pivots, news:</b> Analysis tab</li>
-          <li><b>Entry / exit timing (signal, SL, TP):</b> Home card</li>
-          <li><b>Lot / budget:</b> Home card → "Lot kitna rakhein?"</li>
-          <li><b>Broker (auto order):</b> Settings → MT5 EA robot</li>
-          <li><b>Apni trade ka live P/L, journal:</b> Home (upar) aur Report</li>
-        </ul>
+      <div class="card sk-card" id="sk-alerts">
+        <div class="sk-head"><span class="sk-n">9</span><div><b>trader-alerts</b><small>Price Alerts</small></div></div>
+        <p class="fine" style="margin-top:0">Apni pasand ki price par alarm. App khuli ho (ya background mein) to price wahan pohanchte hi awaaz aur notification. Har alert sirf ek dafa bajta hai.</p>
+        <div class="form-grid">
+          <label>Jab price<select id="paDir"><option value="above">is se UPAR jaye</option><option value="below">is se NEECHE aaye</option></select></label>
+          <label>Price<input type="number" id="paPrice" step="any" inputmode="decimal"></label>
+        </div>
+        <div class="btn-row"><button class="ghost" id="btnPaAdd" type="button">+ Alert lagayein</button><button class="ghost" id="btnPaTrade" type="button">Meri trade ke SL/TP par</button></div>
+        <ul class="history" id="paList"><li class="muted">Koi alert nahi.</li></ul>
       </div>
+
+      <div class="card sk-card" id="sk-analyst">
+        <div class="sk-head"><span class="sk-n">10</span><div><b>trader-analyst</b><small>Earnings Analyst · company results (SEC)</small></div></div>
+        <div id="skAnalyst" class="fine">Loading…</div>
+      </div>
+
+      <div class="card sk-card" id="sk-pelosi">
+        <div class="sk-head"><span class="sk-n">11</span><div><b>trader-pelosi</b><small>Pelosi Tracker · US Congress walon ki stock trades</small></div></div>
+        <ul class="history" id="skPelosi"><li class="muted">Loading…</li></ul>
+        <p class="fine">House Clerk ki public filings (STOCK Act). Har report ka PDF link. Ye US stocks ke liye hai.</p>
+      </div>
+
     </section>
 
     <!-- ============ REPORT TAB ============ -->
@@ -394,23 +435,23 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v7.0</p>
+      <p class="version">Naseem Trader v7.1</p>
     </section>
   </main>
 
   <nav class="tabs">
     <button class="tab-btn active" data-tab="signal" type="button"><span>⌂</span>Home</button>
     <button class="tab-btn" data-tab="analysis" type="button"><span>📊</span>Analysis</button>
-    <button class="tab-btn" data-tab="tools" type="button"><span>🧰</span>Tools</button>
+    <button class="tab-btn" data-tab="tools" type="button"><span>🧠</span>Skills</button>
     <button class="tab-btn" data-tab="report" type="button"><span>▤</span>Report</button>
     <button class="tab-btn" data-tab="settings" type="button"><span>⚙</span>Settings</button>
   </nav>
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=34"></script>
-  <script src="indicators.js?v=34"></script>
-  <script src="platforms.js?v=34"></script>
-  <script src="app.js?v=34"></script>
+  <script src="instruments.js?v=35"></script>
+  <script src="indicators.js?v=35"></script>
+  <script src="platforms.js?v=35"></script>
+  <script src="app.js?v=35"></script>
 </body>
 </html>
