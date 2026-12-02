@@ -51,5 +51,31 @@
   "id": 1796157900000,
   "exit": "sl",
   "r": -1.029
+ },
+ {
+  "t": 1796205637930,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD: abhi SELL karein",
+  "type": "open",
+  "id": 1796202000000,
+  "side": "SELL",
+  "entry": 59709.73,
+  "sl": 60919.58471807567,
+  "tp1": 58499.87528192434,
+  "tp2": 56080.165845773
+ },
+ {
+  "t": 1796205638853,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD: abhi SELL karein",
+  "type": "open",
+  "id": 1796202000000,
+  "side": "SELL",
+  "entry": 1668.27,
+  "sl": 1705.8948368714216,
+  "tp1": 1630.6451631285784,
+  "tp2": 1555.395489385735
  }
 ]
