@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-02T16:16:12.781927+00:00",
+  "checked": "2026-12-02T16:17:33.852504+00:00",
   "moves": [
     {
       "ticker": "AAPL",
-      "price": 351.68,
+      "price": 351.64,
       "prev_close": 351.19,
-      "pct": 0.14,
-      "time": "2026-12-02T16:16:13+00:00",
+      "pct": 0.13,
+      "time": "2026-12-02T16:17:34+00:00",
       "moving": false
     },
     {
       "ticker": "AEM",
-      "price": 171.46,
+      "price": 171.57,
       "prev_close": 169.61,
-      "pct": 1.09,
-      "time": "2026-12-02T16:16:13+00:00",
+      "pct": 1.16,
+      "time": "2026-12-02T16:16:58+00:00",
       "moving": false
     },
     {
@@ -22,23 +22,23 @@
       "price": 3675.0,
       "prev_close": 3627.7,
       "pct": 1.3,
-      "time": "2026-12-02T16:06:04+00:00",
+      "time": "2026-12-02T16:07:31+00:00",
       "moving": false
     },
     {
       "ticker": "GDX",
-      "price": 79.07,
+      "price": 79.06,
       "prev_close": 78.14,
-      "pct": 1.19,
-      "time": "2026-12-02T16:16:12+00:00",
+      "pct": 1.18,
+      "time": "2026-12-02T16:17:34+00:00",
       "moving": false
     },
     {
       "ticker": "GLD",
-      "price": 334.03,
+      "price": 334.0,
       "prev_close": 330.62,
-      "pct": 1.03,
-      "time": "2026-12-02T16:16:11+00:00",
+      "pct": 1.02,
+      "time": "2026-12-02T16:17:36+00:00",
       "moving": false
     },
     {
@@ -51,38 +51,53 @@
     },
     {
       "ticker": "IAU",
-      "price": 68.48,
+      "price": 68.5,
       "prev_close": 67.8,
-      "pct": 1.01,
-      "time": "2026-12-02T16:15:58+00:00",
+      "pct": 1.03,
+      "time": "2026-12-02T16:17:26+00:00",
       "moving": false
     },
     {
       "ticker": "NEM",
-      "price": 107.73,
+      "price": 107.77,
       "prev_close": 106.07,
-      "pct": 1.57,
-      "time": "2026-12-02T16:16:05+00:00",
+      "pct": 1.6,
+      "time": "2026-12-02T16:17:15+00:00",
       "moving": false
     },
     {
       "ticker": "NVDA",
-      "price": 152.2,
+      "price": 152.0,
       "prev_close": 156.42,
-      "pct": -2.7,
-      "time": "2026-12-02T16:16:14+00:00",
+      "pct": -2.83,
+      "time": "2026-12-02T16:17:29+00:00",
       "moving": false
     },
     {
       "ticker": "TSLA",
-      "price": 423.16,
+      "price": 423.11,
       "prev_close": 424.46,
-      "pct": -0.31,
-      "time": "2026-12-02T16:16:13+00:00",
+      "pct": -0.32,
+      "time": "2026-12-02T16:17:34+00:00",
       "moving": false
     }
   ],
   "items": [
+    {
+      "id": "rss:26ef1eb0-f963-3ccf-8929-e8aaaa787b96",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Why Macy's Stock Crashed Today",
+      "summary": "Macy's delivers a beat-and-raise quarter, so why are investors selling?",
+      "link": "https://www.fool.com/investing/2026/12/02/why-macy-s-stock-crashed-today/?.tsrc=rss",
+      "time": "2026-12-02T16:11:06+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
     {
       "id": "rss:0639dd90-c9c6-4445-b515-5d59e6527c2b",
       "source": "Yahoo Finance",
@@ -103,7 +118,7 @@
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "TSLA",
-      "title": "Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials",
+      "title": "Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After Uber's San Francisco Bay Area Trials",
       "summary": "Uber riders will be able to travel in Motional\u2019s IONIQ 5 robotaxis across \u2018hundreds of destinations\u2019 in Las Vegas.",
       "link": "https://stocktwits.com/news-articles/markets/equity/uber-backed-motional-goes-fully-driverless-in-las-vegas-weeks-after-san-francisco-bay-area-trials/cN5TFTJR9pY?.tsrc=rss",
       "time": "2026-12-02T16:04:17+00:00",
@@ -447,21 +462,6 @@
       "summary": "The remodeled stores went backward, and the raise only lifted the floor",
       "link": "https://app.moby.co/home/news/news-macys-fixed-stores-did-worse-than-the-ones-it-didnt-fix?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "time": "2026-12-02T15:37:57+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7791f04a-cac9-3db2-9c47-d1d45d0aec1e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "If the S&P 500 Falls Another 10%, History Says This Is the Smartest Investing Move",
-      "summary": "The market fell into a correction last week, and the Nasdaq Composite is still in one.",
-      "link": "https://www.fool.com/investing/2026/12/02/if-the-sp-500-falls-another-10-history-says-this-is-the-smartest-investing-move/?.tsrc=rss",
-      "time": "2026-12-02T15:35:01+00:00",
       "touches": [
         "NVDA"
       ],
