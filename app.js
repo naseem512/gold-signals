@@ -44,6 +44,15 @@
   const fmtTime = t => new Date(t).toLocaleString([], { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   // A contract size far from the market's normal one (gold 100) makes lots wrong by the same factor.
+  // An impossible contract size (e.g. 0.31 for gold, normal 100) is cleared so lots can't be 300x too big.
+  function fixContract(onStart) {
+    if (!contractOdd()) return;
+    const bad = settings.contract;
+    settings.contract = ''; store.set('nt_contract', '');
+    if ($('setContract')) $('setContract').value = '';
+    setTimeout(() => toast(`Contract size ${bad} ghalat tha, ${inst.id} ka sahi ${inst.contract} laga diya`), onStart ? 1500 : 300);
+    if (!onStart && lastData) render(lastData.candles, lastData.source, lastData.offset);
+  }
   const contractOdd = () => { const c = parseFloat(settings.contract); return c > 0 && (c < inst.contract / 10 || c > inst.contract * 10); };
   const usdPerPoint = price => {
     const c = parseFloat(settings.contract);
@@ -345,7 +354,7 @@
     // At a glance: the four numbers needed to place the trade, each with Copy.
     const cell = (cls, label, id, v, sub) => `<div class="${cls}"><span>${label}</span><b id="${id}">${v}</b>${sub ? `<small>${sub}</small>` : ''}<button class="copy" data-copy="${id}" type="button">Copy</button></div>`;
     $('quick').innerHTML =
-      cell('', active.pending ? 'Stop price' : 'Entry', 'qE', fmtP(active.entry), active.pending ? `Abhi ${fmtP(price)}` : 'Market price') +
+      cell('', active.pending ? 'Stop price' : 'Entry', 'qE', fmtP(active.entry), active.pending ? `Abhi ${fmtP(price)}` : isTrend ? 'Market price' : `Signal ki entry · abhi ${fmtP(price)}`) +
       cell('', 'Lot', 'qL', esc(sized.sizeText).replace(' lot', ''), `Risk ${money(riskUsd)}`) +
       cell('sl', 'Stop Loss', 'qS', fmtP(active.sl), `${pips(active.slDist)} pips · -${money(riskUsd)}`) +
       cell('tp', 'Take Profit', 'qT', fmtP(active.tp2), `${pips(active.slDist * GS.CONFIG.TARGET_R)} pips · +${money(riskUsd * GS.CONFIG.TARGET_R)}`);
@@ -1286,7 +1295,7 @@
     settings.balance = b > 0 ? b : 1000;
     settings.risk = r > 0 && r <= 5 ? r : 1;
     settings.contract = parseFloat(c) > 0 ? c : '';
-    if (contractOdd()) setTimeout(() => toast(`Contract size ${settings.contract} ajeeb hai (${inst.id} ka aam ${inst.contract}). Lot ghalat aa sakta hai.`), 1200);
+    fixContract(false);
     settings.key = $('setKey').value.trim();
     settings.filter = $('setFilter').checked;
     store.set('nt_market', settings.market); store.set('nt_balance', settings.balance); store.set('nt_risk', settings.risk);
@@ -1387,7 +1396,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 30;
+  const APP_VERSION = 31;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
@@ -1408,5 +1417,6 @@
   schedule();
   refresh();
   if (migratedToActive) setTimeout(() => toast('Active mode ON: ab zyada signal milenge'), 800);
+  fixContract(true);
   if (fromAlert) setTimeout(() => toast('Alert wali trade: ' + fromAlert), 900);
 })();
