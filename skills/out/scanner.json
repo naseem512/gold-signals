@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-02T16:17:33Z",
+  "created_at": "2026-12-02T16:21:16Z",
   "mode": "daily",
   "as_of": "2026-12-01 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 670.01,
       "close_date": "2026-12-01",
       "rsi": 49.7,
-      "volume": 14558289
+      "volume": 14839916
     },
     {
       "symbol": "SPY",
@@ -31,7 +31,7 @@
       "price": 739.05,
       "close_date": "2026-12-01",
       "rsi": 49.6,
-      "volume": 10160143
+      "volume": 10341467
     },
     {
       "symbol": "TSLA",
@@ -41,7 +41,7 @@
       "price": 424.46,
       "close_date": "2026-12-01",
       "rsi": 62.6,
-      "volume": 9543740
+      "volume": 9679262
     },
     {
       "symbol": "GOOGL",
@@ -51,7 +51,7 @@
       "price": 299.98,
       "close_date": "2026-12-01",
       "rsi": 53.7,
-      "volume": 9381047
+      "volume": 9613944
     },
     {
       "symbol": "META",
@@ -61,7 +61,7 @@
       "price": 647.97,
       "close_date": "2026-12-01",
       "rsi": 55.0,
-      "volume": 3447029
+      "volume": 3509428
     }
   ],
   "counts": {
