@@ -26,8 +26,10 @@ jobs:
           python-version: '3.12'
       - name: Run trader skills (scanner, news, pelosi, analyst)
         env:
-          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
-        run: bash skills/run.sh
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
+        run: |
+          if [ -n "$SEC_USER_AGENT" ]; then echo "SEC_USER_AGENT is set (${#SEC_USER_AGENT} chars)"; else echo "SEC_USER_AGENT is EMPTY: add an Actions secret or variable named SEC_USER_AGENT"; fi
+          bash skills/run.sh
       - name: Save results
         run: |
           git config user.name "naseem-trader-bot"
