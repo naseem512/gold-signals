@@ -560,7 +560,7 @@
       $('skNews').innerHTML = goldFirst.slice(0, 12).map(i => `<li><span><a href="${esc(i.link)}" target="_blank" rel="noopener"><b>${esc(i.title)}</b></a><small>${esc((i.touches || [i.ticker]).join(', '))} · ${fmtTime(Date.parse(i.time))} · ${esc(i.source || '')}</small></span></li>`).join('') || '<li class="muted">Koi khabar nahi.</li>';
     } else $('skNews').innerHTML = '<li class="muted">News ka data abhi nahi aaya.</li>';
     // 10 analyst
-    $('skAnalyst').innerHTML = !an ? 'Data abhi nahi aaya.' : an.needs_user_agent
+    $('skAnalyst').innerHTML = !an ? 'Data abhi nahi aaya.' : an.error ? `<span class="bad">Analyst nahi chal saka:</span> <small>${esc(String(an.error).slice(-200))}</small>` : an.needs_user_agent
       ? 'SEC (US government) har request ke saath naam aur email maangta hai. GitHub → repo Settings → Secrets and variables → Actions → New repository secret: Name <code>SEC_USER_AGENT</code>, Value: <code>Aapka Naam aapka@email.com</code>. Agle cloud run (2 ghante ke andar) ke baad yahan Newmont, Barrick, Agnico (gold companies) aur TSLA/NVDA/AAPL ke nateeje aayenge.'
       : Array.isArray(an) ? an.map(x => {
         const r = x.result && x.result.rows && x.result.rows[0];
