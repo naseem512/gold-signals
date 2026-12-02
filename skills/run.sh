@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Runs the stock skills and writes their JSON for the app. Each step may fail on its own
+# SEC_USER_AGENT (name + email) comes from the repo secret; without it the analyst step is skipped.
 # (Yahoo/House rate limits); a failure keeps the previous output.
 set -u
 cd "$(dirname "$0")"
