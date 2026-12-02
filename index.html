@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=33">
+  <link rel="stylesheet" href="style.css?v=34">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=33" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=34" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -185,6 +185,63 @@
 
     </section>
 
+    <!-- ============ TOOLS TAB ============ -->
+    <section class="tab" id="tab-tools" hidden>
+      <div class="card">
+        <div class="label">⏰ Price alerts</div>
+        <p class="fine" style="margin-top:0">Apni pasand ki price par alarm. App khuli ho (ya background mein) to price wahan pohanchte hi awaaz aur notification. Har alert sirf ek dafa bajta hai.</p>
+        <div class="form-grid">
+          <label>Jab price<select id="paDir"><option value="above">is se UPAR jaye</option><option value="below">is se NEECHE aaye</option></select></label>
+          <label>Price<input type="number" id="paPrice" step="any" inputmode="decimal"></label>
+        </div>
+        <div class="btn-row"><button class="ghost" id="btnPaAdd" type="button">+ Alert lagayein</button><button class="ghost" id="btnPaTrade" type="button">Meri trade ke SL/TP par</button></div>
+        <ul class="history" id="paList"><li class="muted">Koi alert nahi.</li></ul>
+      </div>
+
+      <div class="card">
+        <div class="label">🛡 Risk manager (trade se pehle check)</div>
+        <p class="fine" style="margin-top:0">Trade lagane se pehle apne rules par check karein. App PASS ya BLOCK batayegi aur wajah bhi.</p>
+        <div class="side-toggle">
+          <label><input type="radio" name="rkSide" value="BUY"> BUY</label>
+          <label><input type="radio" name="rkSide" value="SELL" checked> SELL</label>
+        </div>
+        <div class="form-grid">
+          <label>Entry<input type="number" id="rkEntry" step="any" inputmode="decimal"></label>
+          <label>Lot<input type="number" id="rkLot" step="0.01" min="0.01" inputmode="decimal"></label>
+          <label>Stop Loss<input type="number" id="rkSL" step="any" inputmode="decimal"></label>
+          <label>Take Profit<input type="number" id="rkTP" step="any" inputmode="decimal"></label>
+        </div>
+        <details class="more"><summary>Mere rules</summary>
+          <div class="form-grid" style="margin-top:8px">
+            <label>Ek trade par max nuqsan (%)<input type="number" id="rkMaxLoss" step="0.1" min="0.1" inputmode="decimal"></label>
+            <label>Din bhar ka max nuqsan (%)<input type="number" id="rkDayLoss" step="0.1" min="0.1" inputmode="decimal"></label>
+            <label>Din mein max trades<input type="number" id="rkMaxTrades" step="1" min="1" inputmode="numeric"></label>
+            <label>Kam se kam reward:risk<input type="number" id="rkMinRR" step="0.1" min="0.5" inputmode="decimal"></label>
+          </div>
+        </details>
+        <div class="btn-row"><button class="ghost" id="btnRkFill" type="button">Card wali trade bharein</button><button class="primary" id="btnRkCheck" type="button">Check karein</button></div>
+        <div id="rkOut"></div>
+      </div>
+
+      <div class="card">
+        <div class="label">🕰 Time machine (trade lagane se pehle replay)</div>
+        <p class="fine" style="margin-top:0">Aapki trade (SL aur TP ke faasle ke saath) ko pichle ~5 mahine ke <b>har ghante</b> par chala kar dekhta hai ke pehle TP laga ya SL. Faasle aaj ki raftaar (ATR) ke hisaab se adjust hote hain.</p>
+        <div class="btn-row"><button class="ghost" id="btnTmFill" type="button">Card / risk form wali trade lein</button><button class="primary" id="btnTmRun" type="button">Replay chalayein</button></div>
+        <div id="tmOut"></div>
+      </div>
+
+      <div class="card">
+        <div class="label">Baqi tools kahan hain</div>
+        <ul class="tools-map">
+          <li><b>Chart scanner, technical summary, pivots, news:</b> Analysis tab</li>
+          <li><b>Entry / exit timing (signal, SL, TP):</b> Home card</li>
+          <li><b>Lot / budget:</b> Home card → "Lot kitna rakhein?"</li>
+          <li><b>Broker (auto order):</b> Settings → MT5 EA robot</li>
+          <li><b>Apni trade ka live P/L, journal:</b> Home (upar) aur Report</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- ============ REPORT TAB ============ -->
     <section class="tab" id="tab-report" hidden>
       <div class="card verdict" id="verdictCard">
@@ -337,22 +394,23 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v6.5</p>
+      <p class="version">Naseem Trader v7.0</p>
     </section>
   </main>
 
   <nav class="tabs">
     <button class="tab-btn active" data-tab="signal" type="button"><span>⌂</span>Home</button>
     <button class="tab-btn" data-tab="analysis" type="button"><span>📊</span>Analysis</button>
+    <button class="tab-btn" data-tab="tools" type="button"><span>🧰</span>Tools</button>
     <button class="tab-btn" data-tab="report" type="button"><span>▤</span>Report</button>
     <button class="tab-btn" data-tab="settings" type="button"><span>⚙</span>Settings</button>
   </nav>
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=33"></script>
-  <script src="indicators.js?v=33"></script>
-  <script src="platforms.js?v=33"></script>
-  <script src="app.js?v=33"></script>
+  <script src="instruments.js?v=34"></script>
+  <script src="indicators.js?v=34"></script>
+  <script src="platforms.js?v=34"></script>
+  <script src="app.js?v=34"></script>
 </body>
 </html>

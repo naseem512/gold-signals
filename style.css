@@ -304,7 +304,7 @@ details.more .checks { margin-top: 8px; }
 .btn-row .ghost { font-size: 13px; padding: 9px 8px; }
 
 /* ---------- v5: Home + Analysis ---------- */
-.tabs { grid-template-columns: repeat(4, 1fr); }
+.tabs { grid-template-columns: repeat(5, 1fr); }
 .outlook { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
 .home-info { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
 .home-info li { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 9px 11px; }
@@ -360,3 +360,18 @@ details.more .checks { margin-top: 8px; }
 .scan-verdict b { display: block; font-size: 16px; } .scan-verdict small { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; }
 #patternList li small { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
 .scanner-card { border-color: rgba(120,160,255,.3); }
+
+/* ---------- v7: Tools tab ---------- */
+.rk-verdict { margin-top: 12px; padding: 10px 12px; border-radius: 10px; font-weight: 800; }
+.rk-verdict.pass { background: var(--buy-bg); color: var(--buy); border: 1px solid rgba(32,197,107,.4); }
+.rk-verdict.block { background: var(--sell-bg); color: var(--sell); border: 1px solid rgba(240,71,90,.4); }
+.tm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+.tm-grid > div { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 9px 11px; }
+.tm-grid span { display: block; font-size: 11px; color: var(--muted); }
+.tm-grid b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+.tm-verdict { margin: 10px 0 0; font-weight: 700; }
+.tools-map { margin: 6px 0 0; padding-left: 18px; font-size: 13px; color: var(--muted); }
+.tools-map b { color: var(--text); }
+#paList li small { display: block; color: var(--muted); font-size: 11px; }
+#paList li { position: relative; padding-right: 30px; }
+.tab-btn { font-size: 10px; }

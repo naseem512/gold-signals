@@ -227,7 +227,7 @@
     renderSignal(candles, ind, bt, lastClosed, price, trend);
     renderAnalysis(candles, ind, lastClosed, price, trend);
     renderScanner(candles, ind, lastClosed);
-    renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt); renderMyTrades(price);
+    renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt); renderMyTrades(price); checkPriceAlerts(price);
     renderCalls(candles, ind, lastClosed);
     loadTech();
     drawChart();
@@ -536,6 +536,121 @@
     else verdict = `<b class="${st.dir > 0 ? 'up' : 'down'}">Andaza (agle ~24 ghante): ${st.dir > 0 ? 'UPAR ↑' : 'NEECHE ↓'}</b><small>Trend ${st.score}/7 is taraf hai. Imaandari se: purane data mein aisa andaza ~52% dafa sahi nikla, lekin jab sahi nikla to chaal bari thi (avg ~0.6 ATR). Isi liye app SL ke saath, jeet 3 guna rakh kar trade deti hai.${bulls + bears ? ` Patterns: ${bulls} upar, ${bears} neeche.` : ''}</small>`;
     $('scanVerdict').innerHTML = verdict;
     scanSummary = !st ? '' : st.score < 4 ? 'koi saaf rukh nahi' : `${st.dir > 0 ? 'upar' : 'neeche'} ka andaza (kamzor yaqeen ~52%)${found.length ? ', ' + found.length + ' pattern' : ''}`;
+  }
+
+  // ================= TOOLS TAB =================
+  // ---------- price alerts (one-shot, stored on this phone) ----------
+  const paGet = () => { try { return JSON.parse(store.get('nt_palerts', '[]')) || []; } catch { return []; } };
+  const paSet = a => store.set('nt_palerts', JSON.stringify(a.slice(-50)));
+  function renderPriceAlerts() {
+    const a = paGet();
+    $('paList').innerHTML = a.length ? a.slice().reverse().map((x, k) => {
+      const m = MARKETS.byId(x.market);
+      return `<li><span><b>${m.id}</b> ${x.dir === 'above' ? '≥' : '≤'} ${Number(x.price).toFixed(m.digits)} <small>${x.note ? esc(x.note) + ' · ' : ''}${x.hit ? 'Baj chuka: ' + fmtTime(x.hit) : 'Intezar mein'}</small></span><span class="res ${x.hit ? 'win' : 'open'}">${x.hit ? '✓' : '⏰'}</span><button class="jdel" data-i="${a.length - 1 - k}" type="button" aria-label="Delete">×</button></li>`;
+    }).join('') : '<li class="muted">Koi alert nahi.</li>';
+  }
+  function addPriceAlert(dir, price, note) {
+    if (!(price > 0)) { toast('Price likhein'); return; }
+    const a = paGet(); a.push({ market: inst.id, dir, price, note: note || '', at: Date.now(), hit: 0 }); paSet(a);
+    renderPriceAlerts(); toast(`Alert: ${inst.id} ${dir === 'above' ? '≥' : '≤'} ${fmtP(price)}`);
+  }
+  function checkPriceAlerts(price) {
+    if (!isFinite(price)) return;
+    const a = paGet(); let changed = false;
+    for (const x of a) {
+      if (x.hit || x.market !== inst.id) continue;
+      if (x.dir === 'above' ? price >= x.price : price <= x.price) {
+        x.hit = Date.now(); changed = true;
+        const msg = `${x.market} ${x.dir === 'above' ? 'upar' : 'neeche'} ${fmtP(x.price)} tak pohanch gaya (abhi ${fmtP(price)})${x.note ? ' · ' + x.note : ''}`;
+        toast('⏰ ' + msg); beep();
+        if ('Notification' in window && Notification.permission === 'granted') showNotification('⏰ Price alert', msg);
+      }
+    }
+    if (changed) { paSet(a); renderPriceAlerts(); }
+  }
+
+  // ---------- risk manager ----------
+  const rkRules = () => ({
+    maxLoss: parseFloat(store.get('nt_rk_maxloss', '2')), dayLoss: parseFloat(store.get('nt_rk_dayloss', '5')),
+    maxTrades: parseInt(store.get('nt_rk_maxtrades', '3'), 10), minRR: parseFloat(store.get('nt_rk_minrr', '1.5')),
+  });
+  function fillRiskForm() {
+    const t = shown && shown.market === inst.id ? shown.t : null, p = parseFloat($('price').textContent);
+    document.querySelector(`input[name=rkSide][value=${t ? t.side : 'SELL'}]`).checked = true;
+    $('rkEntry').value = (t ? t.entry : p).toFixed(inst.digits);
+    $('rkSL').value = t ? Number(t.sl).toFixed(inst.digits) : '';
+    $('rkTP').value = t ? Number(t.tp2).toFixed(inst.digits) : '';
+    $('rkLot').value = shown && shown.lotText ? parseFloat(shown.lotText) || 0.01 : 0.01;
+  }
+  function runRiskCheck() {
+    const R = { maxLoss: parseFloat($('rkMaxLoss').value), dayLoss: parseFloat($('rkDayLoss').value), maxTrades: parseInt($('rkMaxTrades').value, 10), minRR: parseFloat($('rkMinRR').value) };
+    store.set('nt_rk_maxloss', R.maxLoss); store.set('nt_rk_dayloss', R.dayLoss); store.set('nt_rk_maxtrades', R.maxTrades); store.set('nt_rk_minrr', R.minRR);
+    const side = document.querySelector('input[name=rkSide]:checked').value, dir = side === 'BUY' ? 1 : -1;
+    const e = parseFloat($('rkEntry').value), sl = parseFloat($('rkSL').value), tp = parseFloat($('rkTP').value), lot = parseFloat($('rkLot').value);
+    const bal = settings.balance, per = usdPerPoint(e || 1), checks = [];
+    const add = (ok, txt) => checks.push({ ok, txt });
+    add(sl > 0 && (sl - e) * dir < 0, sl > 0 ? `Stop Loss ${side === 'BUY' ? 'entry se neeche' : 'entry se upar'} hai` : 'Stop Loss zaroori hai');
+    if (tp > 0) add((tp - e) * dir > 0, `Take Profit ${side === 'BUY' ? 'entry se upar' : 'entry se neeche'} hai`);
+    if (!(e > 0) || !(lot > 0)) { $('rkOut').innerHTML = '<div class="rk-verdict block">Entry aur lot likhein</div>'; return; }
+    const hasSL = sl > 0 && (sl - e) * dir < 0;
+    const loss = hasSL ? Math.abs(e - sl) * lot * per : 0, lossPct = loss / bal * 100;
+    add(hasSL && lossPct <= R.maxLoss + 1e-9, hasSL ? `SL par nuqsan ${money(loss)} = ${fmt(lossPct, 2)}% (had ${fmt(R.maxLoss, 1)}%)` : 'SL ke bina nuqsan ki koi had nahi');
+    const rr = tp > 0 && sl > 0 ? Math.abs(tp - e) / Math.abs(e - sl) : 0;
+    add(rr >= R.minRR - 1e-9, `Reward:risk 1:${fmt(rr, 2)} (kam se kam 1:${fmt(R.minRR, 1)})`);
+    const day = new Date().toDateString(), j = jGet().filter(x => new Date(x.at).toDateString() === day);
+    const lostToday = j.filter(x => x.r != null && x.r < 0).reduce((s, x) => s - x.r * x.riskUsd, 0);
+    const openRisk = j.filter(x => x.status === 'open' || x.status === 'pending').reduce((s, x) => s + x.riskUsd, 0);
+    const dayPct = (lostToday + openRisk + loss) / bal * 100;
+    add(dayPct <= R.dayLoss + 1e-9, `Aaj ka kul risk ${fmt(dayPct, 1)}% (nuqsan ${money(lostToday)} + khuli trades ${money(openRisk)} + ye trade) · had ${fmt(R.dayLoss, 1)}%`);
+    add(j.length < R.maxTrades, `Aaj ki trades: ${j.length} (had ${R.maxTrades})`);
+    add(!mkt.closed, mkt.closed ? 'Market band hai' : 'Market khula hai');
+    const now = Date.now(), hot = newsEvents.find(x => x.t > now - 30 * 60000 && x.t < now + 60 * 60000);
+    add(!hot, hot ? `Bari khabar qareeb: ${hot.title} (${pkt(hot.t)})` : 'Agle 1 ghante mein koi bari khabar nahi');
+    const st = lastStrength;
+    if (st) add(st.dir === dir || st.score < 4, st.score < 4 ? `Trend kamzor (${st.score}/7): rukh saaf nahi, ehtiyat karein` : st.dir === dir ? `Trade trend ke saath hai (${st.score}/7)` : `Trade trend ke ULAT hai (trend ${st.dir > 0 ? 'upar' : 'neeche'}, ${st.score}/7)`);
+    const pass = checks.every(c => c.ok);
+    $('rkOut').innerHTML = `<div class="rk-verdict ${pass ? 'pass' : 'block'}">${pass ? '✅ PASS: trade aapke rules ke andar hai' : '⛔ BLOCK: ye trade aapke rules todti hai'}</div>`
+      + `<ul class="checks">${checks.map(c => `<li class="${c.ok ? '' : 'bad'}">${esc(c.txt)}</li>`).join('')}</ul>`;
+  }
+
+  // ---------- time machine: replay the plan on every past hour ----------
+  function runTimeMachine() {
+    if (!lastView) { toast('Pehle data load hone dein'); return; }
+    const side = document.querySelector('input[name=rkSide]:checked').value, dir = side === 'BUY' ? 1 : -1;
+    let e = parseFloat($('rkEntry').value), sl = parseFloat($('rkSL').value), tp = parseFloat($('rkTP').value);
+    if (!(e > 0 && sl > 0 && tp > 0) && shown && shown.market === inst.id) { fillRiskForm(); e = parseFloat($('rkEntry').value); sl = parseFloat($('rkSL').value); tp = parseFloat($('rkTP').value); }
+    if (!(e > 0 && sl > 0 && tp > 0) || (sl - e) * dir >= 0 || (tp - e) * dir <= 0) { toast('Risk form mein sahi Entry / SL / TP bharein'); return; }
+    const { candles, ind, lastClosed } = lastView, atrNow = ind.atr[lastClosed];
+    const slA = Math.abs(e - sl) / atrNow, tpA = Math.abs(tp - e) / atrNow;   // distances in today's ATRs
+    const hold = Math.round(72 * H / MODE().iv);
+    const res = { tp: 0, sl: 0, none: 0, r: 0, n: 0, hrs: 0 }, trend = { tp: 0, sl: 0, n: 0 };
+    for (let i = 250; i < lastClosed - 1; i++) {
+      const a = ind.atr[i]; if (!a) continue;
+      const en = candles[i].c, s = en - dir * slA * a, t = en + dir * tpA * a;
+      let out = 'none', r = 0, k = 0;
+      for (let j = i + 1; j <= Math.min(i + hold, lastClosed); j++) {
+        const c = candles[j]; k = j - i;
+        const hitSL = dir > 0 ? c.l <= s : c.h >= s, hitTP = dir > 0 ? c.h >= t : c.l <= t;
+        if (hitSL) { out = 'sl'; r = -1; break; }           // both in one candle: SL first (conservative)
+        if (hitTP) { out = 'tp'; r = tpA / slA; break; }
+        if (j === Math.min(i + hold, lastClosed)) r = (c.c - en) * dir / (slA * a);
+      }
+      if (out === 'none' && i + hold > lastClosed) continue; // not finished yet
+      res[out]++; res.r += r; res.n++; res.hrs += k;
+      const stI = GS.strengthAt(ind, candles, i, en);
+      if (stI && stI.dir === dir && stI.score >= 6) { trend.n++; if (out === 'tp') trend.tp++; if (out === 'sl') trend.sl++; }
+    }
+    if (!res.n) { toast('Data kam hai'); return; }
+    const p = x => fmt(x / res.n * 100, 0) + '%', avgR = res.r / res.n;
+    const verdict = avgR > 0.15 ? '🟢 Purane data mein ye plan munafe mein raha' : avgR < -0.05 ? '🔴 Purane data mein ye plan ghaate mein raha' : '🟡 Purane data mein ye plan barabar ke qareeb (sikka uchhalne jaisa)';
+    $('tmOut').innerHTML = `<div class="tm-grid">
+        <div><span>TP pehle</span><b class="up">${p(res.tp)}</b></div>
+        <div><span>SL pehle</span><b class="down">${p(res.sl)}</b></div>
+        <div><span>72h mein dono nahi</span><b>${p(res.none)}</b></div>
+        <div><span>Average nateeja</span><b class="${avgR >= 0 ? 'up' : 'down'}">${avgR >= 0 ? '+' : ''}${fmt(avgR, 2)}R</b></div>
+      </div>
+      <p class="tm-verdict">${verdict}</p>
+      <p class="fine">${res.n.toLocaleString('en-US')} purane ghante replay kiye (${side}, SL ${fmt(slA, 1)} ATR, TP ${fmt(tpA, 1)} ATR = 1:${fmt(tpA / slA, 1)}).${trend.n ? ` Sirf jab trend bhi ${side} ki taraf mazboot tha (${trend.n} dafa): TP pehle ${fmt(trend.tp / trend.n * 100, 0)}%, SL pehle ${fmt(trend.sl / trend.n * 100, 0)}%.` : ''} Average 1R = SL ka nuqsan. Purana nateeja aage ki guarantee nahi.</p>`;
   }
 
   // ---------- market sessions (Pakistan time) ----------
@@ -1260,6 +1375,7 @@
         if (!onBinance) { if (lastData.offset != null) p += lastData.offset; p += brokerAdj(); }
         $('price').textContent = fmtP(p);
         renderMyTrades(p); // live P/L of the user's own trades every 5s
+        checkPriceAlerts(p);
       } catch { /* next tick */ }
     }, 5000);
   }
@@ -1365,6 +1481,22 @@
     if (lastData) render(lastData.candles, lastData.source, lastData.offset);
   });
   $('btnTook').addEventListener('click', takeTrade);
+  // Tools tab
+  { const R = rkRules(); $('rkMaxLoss').value = R.maxLoss; $('rkDayLoss').value = R.dayLoss; $('rkMaxTrades').value = R.maxTrades; $('rkMinRR').value = R.minRR; }
+  renderPriceAlerts();
+  $('btnPaAdd').addEventListener('click', () => addPriceAlert($('paDir').value, parseFloat($('paPrice').value)));
+  $('btnPaTrade').addEventListener('click', () => {
+    const open = jGet().filter(j => (j.status === 'open') && j.market === inst.id).pop();
+    if (!open) { toast('Pehle Home par "Meri trade" add karein'); return; }
+    const buy = open.side === 'BUY';
+    addPriceAlert(buy ? 'below' : 'above', open.sl, `${open.side} ka Stop Loss`);
+    addPriceAlert(buy ? 'above' : 'below', open.tp2, `${open.side} ka Take Profit`);
+  });
+  $('paList').addEventListener('click', e => { const b = e.target.closest('.jdel'); if (!b) return; const a = paGet(); a.splice(+b.dataset.i, 1); paSet(a); renderPriceAlerts(); });
+  $('btnRkFill').addEventListener('click', fillRiskForm);
+  $('btnRkCheck').addEventListener('click', runRiskCheck);
+  $('btnTmFill').addEventListener('click', fillRiskForm);
+  $('btnTmRun').addEventListener('click', runTimeMachine);
   $('btnAddTrade').addEventListener('click', openTradeForm);
   $('btnCancelTrade').addEventListener('click', () => { $('tradeForm').hidden = true; $('btnAddTrade').hidden = false; });
   $('tradeForm').addEventListener('submit', saveTrade);
@@ -1422,7 +1554,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 33;
+  const APP_VERSION = 34;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

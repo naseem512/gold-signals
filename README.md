@@ -148,3 +148,11 @@ When the live price touches SL or TP, the trade closes by itself with a toast an
 `GS.scanPatterns` finds 13 classic patterns on the last 3 closed candles: engulfing, hammer / shooting star, doji, higher-high/higher-low and lower-high/lower-low structure, swing breakout/breakdown, RSI divergences, and double top/bottom. Swing points are 2-candle fractals confirmed 2 candles later, so nothing repaints.
 
 Measured on 2.5y PAXG + 2.4y GC 1H, against a base rate of ~53% up: **no pattern predicted the 24h direction better than ~54%**, and the bearish ones were below 50%. Each pattern is shown with its measured %. The scanner's overall "andaza" comes from the 7-check trend score. Its directional hit rate is also only ~52%; the edge comes from move size when right (≈0.6 ATR at 6-7/7, vs 0.1–0.2 at low scores). The card says this plainly.
+
+## v7.0: Tools tab (ideas from the day-trader-skill plugin, adapted to gold/MT5)
+The 11 `trader-*` skills from github.com/Jakeschincariol/day-trader-skill are installed as personal Claude skills (`~/.claude/skills`). They target US stocks. The app adapts the ones that make sense for gold:
+- **Price alerts** (trader-alerts): one-shot above/below alerts, plus one-tap SL/TP alerts for your open trade. They ring with sound and a notification while the app is running.
+- **Risk manager** (trader-risk): PASS/BLOCK before a trade. It checks that a stop exists, loss at SL ≤ max %, minimum reward:risk, today's total risk (losses + open trades + this one) ≤ daily %, max trades per day, market open, no big news within an hour, and trend alignment. Rules are editable.
+- **Time machine** (trader-timemachine): replays your plan on every past hour of loaded history (SL/TP scaled by today's ATR, SL first if both hit in one candle, 72h limit). It reports TP-first / SL-first / neither, the average R, and the result when the trend agreed.
+
+Entry/exit timing, budget/lot, scanner and news already exist (Home / Analysis). The MT5 EA covers the broker. Analyst and Pelosi are stock-only and were not added.
