@@ -1,84 +1,84 @@
 {
-  "checked": "2026-12-02T16:23:21.303653+00:00",
+  "checked": "2026-12-02T16:24:40.669179+00:00",
   "moves": [
     {
       "ticker": "AAPL",
-      "price": 351.3,
+      "price": 351.6,
       "prev_close": 351.19,
-      "pct": 0.03,
-      "time": "2026-12-02T16:23:20+00:00",
+      "pct": 0.12,
+      "time": "2026-12-02T16:24:40+00:00",
       "moving": false
     },
     {
-      "ticker": "AEM",
-      "price": 171.42,
-      "prev_close": 169.61,
-      "pct": 1.07,
-      "time": "2026-12-02T16:23:19+00:00",
-      "moving": false
+      "ticker": "CDE",
+      "price": 12.61,
+      "prev_close": 13.21,
+      "pct": -4.58,
+      "time": "2026-12-02T16:24:41+00:00",
+      "moving": true
     },
     {
       "ticker": "GC=F",
-      "price": 3675.6,
+      "price": 3673.7,
       "prev_close": 3627.7,
-      "pct": 1.32,
-      "time": "2026-12-02T16:13:19+00:00",
+      "pct": 1.27,
+      "time": "2026-12-02T16:14:37+00:00",
       "moving": false
     },
     {
       "ticker": "GDX",
-      "price": 78.88,
+      "price": 78.83,
       "prev_close": 78.14,
-      "pct": 0.95,
-      "time": "2026-12-02T16:23:20+00:00",
+      "pct": 0.88,
+      "time": "2026-12-02T16:24:41+00:00",
       "moving": false
     },
     {
       "ticker": "GLD",
-      "price": 333.95,
+      "price": 333.69,
       "prev_close": 330.62,
-      "pct": 1.01,
-      "time": "2026-12-02T16:23:21+00:00",
-      "moving": false
-    },
-    {
-      "ticker": "GOLD",
-      "price": 38.01,
-      "prev_close": 38.32,
-      "pct": -0.81,
-      "time": "2026-12-02T16:22:51+00:00",
+      "pct": 0.93,
+      "time": "2026-12-02T16:24:39+00:00",
       "moving": false
     },
     {
       "ticker": "IAU",
-      "price": 68.49,
+      "price": 68.42,
       "prev_close": 67.8,
-      "pct": 1.02,
-      "time": "2026-12-02T16:23:17+00:00",
+      "pct": 0.91,
+      "time": "2026-12-02T16:24:34+00:00",
       "moving": false
     },
     {
       "ticker": "NEM",
-      "price": 107.46,
+      "price": 107.48,
       "prev_close": 106.07,
-      "pct": 1.31,
-      "time": "2026-12-02T16:23:09+00:00",
+      "pct": 1.33,
+      "time": "2026-12-02T16:24:35+00:00",
       "moving": false
     },
     {
       "ticker": "NVDA",
-      "price": 151.37,
+      "price": 151.42,
       "prev_close": 156.42,
-      "pct": -3.23,
-      "time": "2026-12-02T16:23:23+00:00",
+      "pct": -3.2,
+      "time": "2026-12-02T16:24:42+00:00",
       "moving": true
     },
     {
+      "ticker": "RGLD",
+      "price": 250.51,
+      "prev_close": 252.69,
+      "pct": -0.86,
+      "time": "2026-12-02T16:24:39+00:00",
+      "moving": false
+    },
+    {
       "ticker": "TSLA",
-      "price": 422.22,
+      "price": 421.89,
       "prev_close": 424.46,
-      "pct": -0.53,
-      "time": "2026-12-02T16:23:23+00:00",
+      "pct": -0.6,
+      "time": "2026-12-02T16:24:41+00:00",
       "moving": false
     }
   ],
@@ -462,21 +462,6 @@
       "summary": "AMD posted record data center growth, then a short report, China worries and a massive share overhang knocked the stock sideways. Why do analysts still see room to run, and which number could prove them wrong?",
       "link": "https://247wallst.com/investing/2026/12/02/amd-dipped-10-lower-over-6-months-one-analyst-predicts-50-gains-to-come-within-the-next-year/?.tsrc=rss",
       "time": "2026-12-02T15:45:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:47b9f1d9-dcd3-35c6-a2bb-3eb4e5d4fb14",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "USA Inc. could become Nvidia's next big shareholder",
-      "summary": "President Trump has publicly mused about the U.S. government acquiring an equity stake in Nvidia, much like it did last year with Intel , and Semafor yesterday cited senior White House officials as saying that those comments \"should be taken seriously.\"",
-      "link": "https://www.axios.com/2026/12/02/nvidia-jensen-huang-trump-intel#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "time": "2026-12-02T15:40:59+00:00",
       "touches": [
         "NVDA"
       ],
@@ -1143,13 +1128,12 @@
       "id": "rss:387b9b76-68b0-3836-9735-681586523d5c",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "AEM",
+      "ticker": "NEM",
       "title": "Can Newmont Maintain Earnings Momentum Amid Production Headwinds?",
       "summary": "NEM faces production headwinds from lower-grade ore and rising costs, challenging its ability to sustain earnings momentum.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-maintain-earnings-momentum-amid-123800860.html?.tsrc=rss",
       "time": "2026-12-02T12:38:00+00:00",
       "touches": [
-        "AEM",
         "NEM"
       ],
       "tags": [
@@ -1267,21 +1251,6 @@
       "new": true
     },
     {
-      "id": "rss:40ca8c54-1b15-32a4-8695-352a7e5eed37",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AEM",
-      "title": "Agnico Eagle: 3 Key Takeaways for Long-Term Investors",
-      "summary": "A net cash position of $3.4 billion gives management room to fund expansion while returning capital, the rare balance that defines long-term mining value.",
-      "link": "https://www.fool.com/earnings/takeaways/2026/12/01/agnico-eagle-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "time": "2026-12-01T22:00:54+00:00",
-      "touches": [
-        "AEM"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:c1ee8657-7f6d-3769-bea9-325146cead40",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1329,6 +1298,38 @@
       "new": true
     },
     {
+      "id": "rss:20e1ad94-604b-3056-b623-ec0f6b22c602",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CDE",
+      "title": "Which ETFs Best Capture Congo\u2019s Cobalt Export Halt?",
+      "summary": "Three funds sold on metals and mining can answer the same question very differently. What are you actually buying when you pick XME, SILJ or IYM for this theme? Congo\u2019s move to suspend cobalt exports has pushed supply risk for battery metals back into the headlines, which could matter if the halt really restricts supply long enough to support prices. If that link holds, these three ETFs offer very different ways to lean into the same story without accidentally owning the wrong mix of...",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/etfs-best-capture-congo-cobalt-130944402.html?.tsrc=rss",
+      "time": "2026-12-01T13:09:44+00:00",
+      "touches": [
+        "CDE"
+      ],
+      "tags": [
+        "halt"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:b07592fe-5780-384f-8f0c-ec91c29d96d8",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "RGLD",
+      "title": "Gold Doesn\u2019t Pay Dividends, but Royal Gold Has Raised Its Payout for 26 Straight Years",
+      "summary": "Royal Gold owns no mines, yet it keeps handing shareholders bigger checks while miners fight rising costs. Before retirees treat that streak as income, one metal price decides whether the raises can keep coming.",
+      "link": "https://247wallst.com/investing/2026/12/01/gold-doesnt-pay-dividends-but-royal-gold-has-raised-its-payout-for-26-straight-years/?.tsrc=rss",
+      "time": "2026-12-01T12:47:23+00:00",
+      "touches": [
+        "RGLD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
       "id": "rss:59ab8b8e-3372-3759-ba1a-1dfa555c58a6",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1361,6 +1362,21 @@
       "new": true
     },
     {
+      "id": "rss:99efdd23-a69e-32e9-ae1c-63f3d8f484c2",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "RGLD",
+      "title": "Pan American Silver to sell non-core assets for up to $300m",
+      "summary": "Royal Gold will buy Pan American\u2019s 0.75% NSR copper royalty at MARA\u2019s Agua Rica and 1.5% gold NSR at La Arena II.",
+      "link": "https://www.mining-technology.com/news/pan-american-to-sell-non-core-assets-300m/?.tsrc=rss",
+      "time": "2026-12-01T10:55:23+00:00",
+      "touches": [
+        "RGLD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
       "id": "rss:b98aedf5-e327-346d-9adc-11c3caf03a66",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1375,6 +1391,38 @@
       "tags": [
         "earnings"
       ],
+      "new": true
+    },
+    {
+      "id": "rss:66336f33-4843-32d0-a20c-9e3ecc4b328e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "RGLD",
+      "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
+      "summary": "DENVER, December 01, 2026--Royal Gold Acquires Royalties on Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
+      "time": "2026-12-01T00:18:00+00:00",
+      "touches": [
+        "RGLD"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:2641e057-f6c4-3705-aa87-c9cad39f0e73",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CDE",
+      "title": "Why Pan American Silver's 9.2% Cash Yield Draws Doubt",
+      "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+      "link": "https://www.trefis.com/stock/paas/articles/629677/why-pan-american-silver-s-9-2-cash-yield-draws-doubt/2026-11-30?.tsrc=rss",
+      "time": "2026-11-30T17:05:59+00:00",
+      "touches": [
+        "CDE"
+      ],
+      "tags": [],
       "new": true
     }
   ],
