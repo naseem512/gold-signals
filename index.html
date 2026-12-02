@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=31">
+  <link rel="stylesheet" href="style.css?v=32">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=31" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=32" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -36,6 +36,33 @@
         <div class="price-meta"><span id="change">—</span> · <span id="source">—</span></div>
         <div class="price-note" id="priceNote" hidden></div>
         <div class="sessions" id="sessions"></div>
+      </div>
+
+      <div class="card my-card" id="myCard">
+        <div class="row-between">
+          <span class="label">Meri trade (live profit / loss)</span>
+          <button class="mini-btn" id="btnAddTrade" type="button">+ Meri trade add karein</button>
+        </div>
+        <form id="tradeForm" class="trade-form" hidden autocomplete="off">
+          <p class="fine" id="tfMarket">Market: XAUUSD</p>
+          <div class="side-toggle">
+            <label><input type="radio" name="tfSide" value="BUY"> BUY</label>
+            <label><input type="radio" name="tfSide" value="SELL" checked> SELL</label>
+          </div>
+          <div class="form-grid">
+            <label>Entry price (jis par trade khuli)<input type="number" id="tfEntry" step="any" inputmode="decimal" required></label>
+            <label>Lot / Volume<input type="number" id="tfLot" step="0.01" min="0.01" inputmode="decimal" required></label>
+            <label>Stop Loss<input type="number" id="tfSL" step="any" inputmode="decimal" required></label>
+            <label>Take Profit<input type="number" id="tfTP" step="any" inputmode="decimal" required></label>
+            <label>Total balance ($)<input type="number" id="tfBal" step="any" min="1" inputmode="decimal" required></label>
+          </div>
+          <p class="fine" id="tfPreview"></p>
+          <div class="btn-row">
+            <button class="primary" type="submit">Save karein</button>
+            <button class="ghost" id="btnCancelTrade" type="button">Cancel</button>
+          </div>
+        </form>
+        <div id="myTrades"><p class="muted small-txt">Koi khuli trade nahi. MT5 mein trade lagane ke baad upar "+ Meri trade add karein" dabayein: app har 5 second batayegi ke trade profit mein hai ya loss mein, aur kitna.</p></div>
       </div>
 
       <div class="card signal-card" id="signalCard">
@@ -67,33 +94,6 @@
           <summary>Ye trade kyun? (analysis ke points)</summary>
           <ul class="checks" id="checks" hidden></ul>
         </details>
-      </div>
-
-      <div class="card my-card" id="myCard">
-        <div class="row-between">
-          <span class="label">Meri trades (live)</span>
-          <button class="mini-btn" id="btnAddTrade" type="button">+ Apni trade add karein</button>
-        </div>
-        <form id="tradeForm" class="trade-form" hidden autocomplete="off">
-          <p class="fine" id="tfMarket">Market: XAUUSD</p>
-          <div class="side-toggle">
-            <label><input type="radio" name="tfSide" value="BUY"> BUY</label>
-            <label><input type="radio" name="tfSide" value="SELL" checked> SELL</label>
-          </div>
-          <div class="form-grid">
-            <label>Entry price (jis par trade khuli)<input type="number" id="tfEntry" step="any" inputmode="decimal" required></label>
-            <label>Lot / Volume<input type="number" id="tfLot" step="0.01" min="0.01" inputmode="decimal" required></label>
-            <label>Stop Loss<input type="number" id="tfSL" step="any" inputmode="decimal" required></label>
-            <label>Take Profit<input type="number" id="tfTP" step="any" inputmode="decimal" required></label>
-            <label>Total balance ($)<input type="number" id="tfBal" step="any" min="1" inputmode="decimal" required></label>
-          </div>
-          <p class="fine" id="tfPreview"></p>
-          <div class="btn-row">
-            <button class="primary" type="submit">Save karein</button>
-            <button class="ghost" id="btnCancelTrade" type="button">Cancel</button>
-          </div>
-        </form>
-        <div id="myTrades"><p class="muted small-txt">Koi khuli trade nahi. MT5 mein trade lagane ke baad "+ Apni trade add karein" dabayein: app har 5 second batayegi ke trade profit mein hai ya loss mein, aur kitna.</p></div>
       </div>
 
       <div class="card status-card">
@@ -330,7 +330,7 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v6.3</p>
+      <p class="version">Naseem Trader v6.4</p>
     </section>
   </main>
 
@@ -343,9 +343,9 @@
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=31"></script>
-  <script src="indicators.js?v=31"></script>
-  <script src="platforms.js?v=31"></script>
-  <script src="app.js?v=31"></script>
+  <script src="instruments.js?v=32"></script>
+  <script src="indicators.js?v=32"></script>
+  <script src="platforms.js?v=32"></script>
+  <script src="app.js?v=32"></script>
 </body>
 </html>

@@ -631,7 +631,7 @@
       if (changed) { jSet(all); renderJournal(null); }
     }
     const rows = liveRows(price);
-    if (!rows.length) { $('myTrades').innerHTML = '<p class="muted small-txt">Koi khuli trade nahi. MT5 mein trade lagane ke baad "+ Apni trade add karein" dabayein: app har 5 second batayegi ke trade profit mein hai ya loss mein, aur kitna.</p>'; return; }
+    if (!rows.length) { $('myTrades').innerHTML = '<p class="muted small-txt">Koi khuli trade nahi. MT5 mein trade lagane ke baad upar "+ Meri trade add karein" dabayein: app har 5 second batayegi ke trade profit mein hai ya loss mein, aur kitna.</p>'; return; }
     $('myTrades').innerHTML = rows.map(({ j, m, dir, p, usd }) => {
       const f = n => Number(n).toFixed(m.digits);
       const bal = j.balance || settings.balance;
@@ -1396,7 +1396,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 31;
+  const APP_VERSION = 32;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
