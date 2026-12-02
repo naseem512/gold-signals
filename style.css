@@ -304,7 +304,7 @@ details.more .checks { margin-top: 8px; }
 .btn-row .ghost { font-size: 13px; padding: 9px 8px; }
 
 /* ---------- v5: Home + Analysis ---------- */
-.tabs { grid-template-columns: repeat(5, 1fr); }
+.tabs { grid-template-columns: repeat(6, 1fr); }
 .outlook { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
 .home-info { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
 .home-info li { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 9px 11px; }
@@ -398,3 +398,20 @@ a.res { text-decoration: none; }
 .an-row { padding: 8px 0; border-bottom: 1px solid var(--line); } .an-row small { color: var(--muted); }
 .an-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; font-size: 12px; color: var(--muted); margin-top: 4px; }
 .an-grid b { color: var(--text); } .an-grid .up { color: var(--buy); } .an-grid .down { color: var(--sell); }
+
+/* ---------- v7.4: visual chart scan ---------- */
+.scan-btn { border: 1px solid #5aa9ff; color: #5aa9ff; background: rgba(90,169,255,.08); border-radius: 999px; padding: 5px 11px; font-size: 12px; font-weight: 700; }
+.scan-btn:disabled { opacity: .7; }
+#chart { height: 300px; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 10px; color: var(--muted); margin-top: 6px; align-items: center; }
+.chart-legend i { display: inline-block; width: 12px; height: 2px; vertical-align: middle; margin-right: 3px; }
+.chart-legend .l21 { background: #5aa9ff; } .chart-legend .l50 { background: #c084fc; }
+.lg-sw { color: var(--buy); } .lg-pt { color: var(--wait); } .lg-pv { color: var(--gold); }
+.lg-toggle { display: inline-flex; align-items: center; gap: 4px; margin: 0 0 0 auto; font-size: 11px; color: var(--text); }
+.lg-toggle input { width: auto; margin: 0; }
+.scan-summary { margin-top: 8px; font-size: 13px; } .scan-summary small { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+
+/* Simple tab */
+.simple-verdict { font-size: 30px; font-weight: 900; text-align: center; padding: 14px 0 4px; }
+.simple-verdict.buy { color: var(--buy); } .simple-verdict.sell { color: var(--sell); } .simple-verdict.no { color: var(--wait); }
+.simple-sub { text-align: center; color: var(--muted); margin-bottom: 4px; }

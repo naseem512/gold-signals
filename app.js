@@ -479,7 +479,25 @@
   }
 
   // ---------- Home: one short status block ----------
+  // Simple tab: only "Trade lo / Mat lo" and the four numbers.
+  function renderSimple() {
+    const t = shown && shown.market === inst.id ? shown.t : null;
+    const late = t && !shown.isTrend && $('actionBox').classList.contains('late');
+    const v = $('smVerdict'), g = $('smGrid');
+    if (!t || late || mkt.closed) {
+      v.textContent = '⛔ MAT LO'; v.className = 'simple-verdict no';
+      $('smSub').textContent = mkt.closed ? 'Market band hai.' : 'Abhi koi trade nahi. App alarm se batayegi.';
+      g.innerHTML = ''; return;
+    }
+    v.textContent = `✅ TRADE LO · ${t.pending ? t.side + ' STOP' : t.side}`;
+    v.className = 'simple-verdict ' + (t.side === 'BUY' ? 'buy' : 'sell');
+    $('smSub').textContent = t.pending ? 'MT5 mein pending order lagayein' : 'MT5 mein abhi market order lagayein';
+    const c = (l, id, val, cls) => `<div class="${cls || ''}"><span>${l}</span><b id="${id}">${val}</b><button class="copy" data-copy="${id}" type="button">Copy</button></div>`;
+    g.innerHTML = c('Entry', 'smE', fmtP(t.entry)) + c('Lot', 'smL', esc((shown.lotText || '0.01').replace(' lot', ''))) + c('Stop Loss', 'smS', fmtP(t.sl), 'sl') + c('Take Profit', 'smT', fmtP(t.tp2), 'tp');
+  }
+
   function renderHome(price) {
+    renderSimple();
     const items = [];
     // 1) the user's own open trade
     const open = [];
@@ -1182,6 +1200,52 @@
   }
 
   // ---------- chart ----------
+  // Visual chart scan: overlays (swings, patterns, pivots, trendline) revealed by a sweeping scan line.
+  let scanProg = 1, scanning = false, showMarks = true;
+  const PT_SHORT = { bullEngulf: 'Engulf ▲', bearEngulf: 'Engulf ▼', hammer: 'Hammer', shootingStar: 'Star', doji: 'Doji',
+    bosUp: 'Break ▲', bosDown: 'Break ▼', bullDiv: 'Div ▲', bearDiv: 'Div ▼', doubleBottom: 'W bottom', doubleTop: 'M top' };
+  function chartMarks(candles, ind, s, lc) {
+    const sw = [];
+    for (let j = Math.max(2, s - 30); j <= lc - 2; j++) {
+      const c = candles[j];
+      if (c.h > candles[j - 1].h && c.h > candles[j - 2].h && c.h >= candles[j + 1].h && c.h >= candles[j + 2].h) sw.push({ j, t: 'H', v: c.h });
+      if (c.l < candles[j - 1].l && c.l < candles[j - 2].l && c.l <= candles[j + 1].l && c.l <= candles[j + 2].l) sw.push({ j, t: 'L', v: c.l });
+    }
+    let pH = null, pL = null;
+    for (const p of sw) {
+      if (p.t === 'H') { p.lab = pH ? (p.v > pH.v ? 'HH' : 'LH') : 'H'; pH = p; } else { p.lab = pL ? (p.v > pL.v ? 'HL' : 'LL') : 'L'; pL = p; }
+    }
+    const pts = [];
+    for (let i = Math.max(s + 36, 62); i <= lc; i++) for (const k of GS.scanPatterns(ind, candles, i)) if (PT_SHORT[k] && k !== 'doji') pts.push({ i, k, dir: GS.PATTERNS[k].dir });
+    return { swings: sw.filter(p => p.j >= s), pts };
+  }
+  function runChartScan() {
+    if (!lastView || scanning) return;
+    showTab('analysis'); scanning = true; showMarks = true; $('chkMarks').checked = true;
+    $('btnScan').disabled = true; $('btnScan').textContent = '🔍 Scanning…';
+    const t0 = performance.now(), dur = 2600;
+    const step = now => {
+      scanProg = Math.min(1, (now - t0) / dur);
+      drawChart();
+      if (scanProg < 1) requestAnimationFrame(step);
+      else { scanning = false; drawChart(); $('btnScan').disabled = false; $('btnScan').textContent = '🔍 Dobara scan'; renderScanSummary(); }
+    };
+    $('scanSummary').textContent = 'Chart scan ho raha hai: swing points, patterns, support/resistance…';
+    requestAnimationFrame(step);
+  }
+  function renderScanSummary() {
+    if (!lastView) return;
+    const { candles, ind, lastClosed } = lastView, N = Math.min(72, candles.length), s = candles.length - N;
+    const m = chartMarks(candles, ind, s, lastClosed);
+    const lastH = m.swings.filter(p => p.t === 'H').slice(-2), lastL = m.swings.filter(p => p.t === 'L').slice(-2);
+    const struct = lastH.length === 2 && lastL.length === 2 ? (lastH[1].v > lastH[0].v && lastL[1].v > lastL[0].v ? 'upar ka (HH + HL)' : lastH[1].v < lastH[0].v && lastL[1].v < lastL[0].v ? 'neeche ka (LH + LL)' : 'mila-jula (range)') : 'abhi saaf nahi';
+    const up = m.pts.filter(p => p.dir > 0).length, dn = m.pts.filter(p => p.dir < 0).length;
+    const st = lastStrength;
+    $('scanSummary').innerHTML = `<b>Scan mukammal:</b> ${m.swings.length} swing points · ${m.pts.length} patterns (${up} ▲, ${dn} ▼) · structure ${struct}.`
+      + (st ? ` <b>Andaza:</b> ${st.score < 4 ? 'koi saaf rukh nahi' : (st.dir > 0 ? 'UPAR ↑' : 'NEECHE ↓') + ` (trend ${st.score}/7)`}.` : '')
+      + ' <small>Patterns ka purana nateeja ~50-54% raha (Chart scanner card dekhein); faisla Home card ke signal par karein.</small>';
+  }
+
   function drawChart() {
     if (!lastView) return;
     const cv = $('chart'), ctx = cv.getContext('2d');
@@ -1229,6 +1293,61 @@
       ctx.stroke(); ctx.lineWidth = 1;
     };
     line(ind.e21, '#5aa9ff'); line(ind.e50, '#c084fc');
+    // ---- scan overlays (revealed up to the scan line) ----
+    const progX = scanProg * plotW, lc = lastView.lastClosed;
+    if (showMarks) {
+      const m = chartMarks(candles, ind, s, lc), xOf = i => (i - s) * cw + cw / 2;
+      // pivots (from the technical summary), thin dashed lines with a left label
+      if (tech && tech.pivots && inst.binance) {
+        ctx.font = '9px system-ui, sans-serif';
+        for (const [n, p] of tech.pivots) {
+          if (p < lo || p > hi) continue;
+          const yy = Math.round(y(p)) + 0.5, c = n[0] === 'R' ? col('--sell') : n[0] === 'S' ? col('--buy') : col('--gold');
+          ctx.globalAlpha = 0.45; ctx.strokeStyle = c; ctx.setLineDash([2, 4]);
+          ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(Math.min(progX, plotW), yy); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+          if (progX > 30) { ctx.fillStyle = c; ctx.fillText(n === 'Pivot' ? 'P' : n, 3, yy - 2); }
+        }
+      }
+      // trendline through the last two swing lows (uptrend) or highs (downtrend)
+      const H2 = m.swings.filter(p => p.t === 'H').slice(-2), L2 = m.swings.filter(p => p.t === 'L').slice(-2);
+      const tl = lastStrength && lastStrength.dir > 0 ? L2 : lastStrength && lastStrength.dir < 0 ? H2 : null;
+      if (tl && tl.length === 2 && (tl[1].v - tl[0].v) * lastStrength.dir > 0 && xOf(tl[1].j) <= progX) {
+        const [a1, a2] = tl, slope = (a2.v - a1.v) / (a2.j - a1.j), endJ = s + N - 1;
+        ctx.strokeStyle = lastStrength.dir > 0 ? col('--buy') : col('--sell'); ctx.globalAlpha = 0.8; ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.moveTo(xOf(a1.j), y(a1.v)); ctx.lineTo(Math.min(progX, xOf(endJ)), y(a1.v + slope * (Math.min((progX - cw / 2) / cw + s, endJ) - a1.j))); ctx.stroke();
+        ctx.globalAlpha = 1; ctx.lineWidth = 1;
+      }
+      // swing labels (skip any label that would sit on top of one already drawn)
+      const used = [], free = (x, yy, w) => { if (used.some(u => Math.abs(u[0] - x) < (u[2] + w) / 2 && Math.abs(u[1] - yy) < 10)) return false; used.push([x, yy, w]); return true; };
+      ctx.font = 'bold 9px system-ui, sans-serif'; ctx.textAlign = 'center';
+      for (const p of m.swings) {
+        const x = xOf(p.j); if (x > progX) continue;
+        const good = p.lab === 'HH' || p.lab === 'HL';
+        ctx.fillStyle = p.lab.length < 2 ? col('--muted') : good ? col('--buy') : col('--sell');
+        const ly = p.t === 'H' ? y(p.v) - 4 : y(p.v) + 11; if (free(x, ly, 14)) ctx.fillText(p.lab, x, ly);
+      }
+      // pattern markers
+      ctx.font = '8px system-ui, sans-serif';
+      for (const p of m.pts) {
+        const x = xOf(p.i); if (x > progX) continue;
+        const c = candles[p.i], top = p.dir < 0 || (p.dir === 0 && c.c >= c.o);
+        const yy = top ? y(c.h) - 16 : y(c.l) + 18, ty = top ? yy - 5 : yy + 10;
+        if (!free(x, ty, 34)) continue;
+        ctx.fillStyle = p.dir > 0 ? col('--buy') : p.dir < 0 ? col('--sell') : col('--wait');
+        ctx.beginPath(); ctx.arc(x, yy, 3, 0, Math.PI * 2); ctx.fill();
+        ctx.fillText(PT_SHORT[p.k], x, ty);
+      }
+      ctx.textAlign = 'start';
+    }
+    // ---- the scan line itself ----
+    if (scanning) {
+      const g = ctx.createLinearGradient(progX - 40, 0, progX, 0);
+      g.addColorStop(0, 'rgba(90,169,255,0)'); g.addColorStop(1, 'rgba(90,169,255,0.28)');
+      ctx.fillStyle = g; ctx.fillRect(Math.max(0, progX - 40), 0, 40, Hh);
+      ctx.strokeStyle = '#5aa9ff'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(progX, 0); ctx.lineTo(progX, Hh); ctx.stroke(); ctx.lineWidth = 1;
+      ctx.fillStyle = '#5aa9ff'; ctx.font = 'bold 10px system-ui, sans-serif';
+      ctx.fillText('SCANNING ' + Math.round(scanProg * 100) + '%', Math.min(progX + 6, plotW - 90), 14);
+    }
     // trade markers
     for (const t of bt.trades) {
       if (t.index < s) continue;
@@ -1528,6 +1647,9 @@
     if (lastData) render(lastData.candles, lastData.source, lastData.offset);
   });
   $('btnTook').addEventListener('click', takeTrade);
+  $('smGrid').addEventListener('click', e => { const b = e.target.closest('.copy[data-copy]'); if (b) copyText($(b.dataset.copy).textContent); });
+  $('btnScan').addEventListener('click', runChartScan);
+  $('chkMarks').addEventListener('change', () => { showMarks = $('chkMarks').checked; drawChart(); });
   // Tools tab
   { const R = rkRules(); $('rkMaxLoss').value = R.maxLoss; $('rkDayLoss').value = R.dayLoss; $('rkMaxTrades').value = R.maxTrades; $('rkMinRR').value = R.minRR; }
   renderPriceAlerts();
@@ -1604,7 +1726,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 37;
+  const APP_VERSION = 38;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
