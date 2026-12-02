@@ -394,3 +394,7 @@ details.more .checks { margin-top: 8px; }
 .sk-go { margin-top: 8px; }
 .sk-pre { white-space: pre-wrap; font-size: 11px; max-height: 260px; overflow: auto; }
 a.res { text-decoration: none; }
+
+.an-row { padding: 8px 0; border-bottom: 1px solid var(--line); } .an-row small { color: var(--muted); }
+.an-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.an-grid b { color: var(--text); } .an-grid .up { color: var(--buy); } .an-grid .down { color: var(--sell); }

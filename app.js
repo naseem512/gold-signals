@@ -561,8 +561,17 @@
     } else $('skNews').innerHTML = '<li class="muted">News ka data abhi nahi aaya.</li>';
     // 10 analyst
     $('skAnalyst').innerHTML = !an ? 'Data abhi nahi aaya.' : an.needs_user_agent
-      ? 'SEC ka qanoon: company reports lene ke liye asal naam aur email ke saath request bhejni hoti hai. Ijazat milne par GitHub secret <code>SEC_USER_AGENT</code> ("Naam email") daala jayega, phir yahan Newmont, Barrick, Agnico (gold companies) aur TSLA/NVDA/AAPL ke nateeje aayenge.'
-      : `<pre class="sk-pre">${esc(JSON.stringify(an, null, 1).slice(0, 3000))}</pre>`;
+      ? 'SEC (US government) har request ke saath naam aur email maangta hai. GitHub → repo Settings → Secrets and variables → Actions → New repository secret: Name <code>SEC_USER_AGENT</code>, Value: <code>Aapka Naam aapka@email.com</code>. Agle cloud run (2 ghante ke andar) ke baad yahan Newmont, Barrick, Agnico (gold companies) aur TSLA/NVDA/AAPL ke nateeje aayenge.'
+      : Array.isArray(an) ? an.map(x => {
+        const r = x.result && x.result.rows && x.result.rows[0];
+        if (!r) return `<div class="an-row"><b>${esc(x.ticker)}</b> <small>data nahi mila</small></div>`;
+        const B = n => n == null ? '—' : (Math.abs(n) >= 1e9 ? fmt(n / 1e9, 1) + 'B' : fmt(n / 1e6, 0) + 'M');
+        const pc = n => n == null ? '' : `<span class="${n >= 0 ? 'up' : 'down'}">${n >= 0 ? '+' : ''}${fmt(n, 1)}%</span>`;
+        return `<div class="an-row"><div><b>${esc(x.ticker)}</b> <small>${esc(x.result.entity || '')} · ${esc(r.fiscal || '')}</small></div>
+          <div class="an-grid"><span>Revenue <b>$${B(r.revenue)}</b> ${pc(r.revenue_yoy)}</span><span>Net income <b>$${B(r.net_income)}</b> ${pc(r.net_income_yoy)}</span>
+          <span>EPS <b>${r.eps_diluted == null ? '—' : fmt(r.eps_diluted, 2)}</b> ${pc(r.eps_yoy)}</span><span>Net margin <b>${r.net_margin == null ? '—' : fmt(r.net_margin, 1) + '%'}</b></span></div></div>`;
+      }).join('') + '<p class="fine">Pichle saal isi quarter ke muqable mein. Source: SEC EDGAR (10-Q / 10-K).</p>'
+      : '<p class="fine">Analyst ka data samajh nahi aaya.</p>';
     // 11 pelosi
     if (Array.isArray(pe)) {
       $('skPelosi').innerHTML = pe.slice(0, 15).map(f => `<li><span><b>${esc(f.name)}</b> <small>${esc(f.district || '')} · filed ${esc(f.filed)}</small></span><a class="res plan" href="${esc(f.url)}" target="_blank" rel="noopener">PDF</a></li>`).join('') || '<li class="muted">Koi nayi filing nahi.</li>';
@@ -1595,7 +1604,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 35;
+  const APP_VERSION = 36;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
