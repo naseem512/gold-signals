@@ -1,84 +1,84 @@
 {
-  "checked": "2026-12-02T16:21:17.081996+00:00",
+  "checked": "2026-12-02T16:23:21.303653+00:00",
   "moves": [
     {
       "ticker": "AAPL",
-      "price": 351.68,
+      "price": 351.3,
       "prev_close": 351.19,
-      "pct": 0.14,
-      "time": "2026-12-02T16:21:10+00:00",
+      "pct": 0.03,
+      "time": "2026-12-02T16:23:20+00:00",
       "moving": false
     },
     {
       "ticker": "AEM",
-      "price": 171.44,
+      "price": 171.42,
       "prev_close": 169.61,
-      "pct": 1.08,
-      "time": "2026-12-02T16:21:08+00:00",
+      "pct": 1.07,
+      "time": "2026-12-02T16:23:19+00:00",
       "moving": false
     },
     {
       "ticker": "GC=F",
-      "price": 3676.4,
+      "price": 3675.6,
       "prev_close": 3627.7,
-      "pct": 1.34,
-      "time": "2026-12-02T16:11:16+00:00",
+      "pct": 1.32,
+      "time": "2026-12-02T16:13:19+00:00",
       "moving": false
     },
     {
       "ticker": "GDX",
-      "price": 78.95,
+      "price": 78.88,
       "prev_close": 78.14,
-      "pct": 1.04,
-      "time": "2026-12-02T16:21:17+00:00",
+      "pct": 0.95,
+      "time": "2026-12-02T16:23:20+00:00",
       "moving": false
     },
     {
       "ticker": "GLD",
-      "price": 333.91,
+      "price": 333.95,
       "prev_close": 330.62,
-      "pct": 1.0,
-      "time": "2026-12-02T16:21:16+00:00",
+      "pct": 1.01,
+      "time": "2026-12-02T16:23:21+00:00",
       "moving": false
     },
     {
       "ticker": "GOLD",
       "price": 38.01,
       "prev_close": 38.32,
-      "pct": -0.82,
-      "time": "2026-12-02T16:20:39+00:00",
+      "pct": -0.81,
+      "time": "2026-12-02T16:22:51+00:00",
       "moving": false
     },
     {
       "ticker": "IAU",
-      "price": 68.47,
+      "price": 68.49,
       "prev_close": 67.8,
-      "pct": 1.0,
-      "time": "2026-12-02T16:21:19+00:00",
+      "pct": 1.02,
+      "time": "2026-12-02T16:23:17+00:00",
       "moving": false
     },
     {
       "ticker": "NEM",
-      "price": 107.62,
+      "price": 107.46,
       "prev_close": 106.07,
-      "pct": 1.46,
-      "time": "2026-12-02T16:21:07+00:00",
+      "pct": 1.31,
+      "time": "2026-12-02T16:23:09+00:00",
       "moving": false
     },
     {
       "ticker": "NVDA",
-      "price": 151.7,
+      "price": 151.37,
       "prev_close": 156.42,
-      "pct": -3.02,
-      "time": "2026-12-02T16:21:18+00:00",
+      "pct": -3.23,
+      "time": "2026-12-02T16:23:23+00:00",
       "moving": true
     },
     {
       "ticker": "TSLA",
-      "price": 422.56,
+      "price": 422.22,
       "prev_close": 424.46,
-      "pct": -0.45,
-      "time": "2026-12-02T16:21:17+00:00",
+      "pct": -0.53,
+      "time": "2026-12-02T16:23:23+00:00",
       "moving": false
     }
   ],
@@ -338,6 +338,21 @@
       "new": true
     },
     {
+      "id": "rss:c1cae259-2b4a-31e5-bbc5-404a20c8df28",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein\u2019s Rasgon: \u201cAt Least Broadcom Is Cheap\u201d",
+      "summary": "Key TakeawaysBroadcom stock rose 14% in a week after Morgan Stanley picked it over Nvidia as its top chip stock. An analyst says Broadcom\u2019s Google work runs through 2031, answering a report that Google cut its 2027 orders.",
+      "link": "https://www.tikr.com/blog/broadcom-soars-14-in-a-week-as-morgan-stanley-picks-it-over-nvidia-bernsteins-rasgon-at-least-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261202-475565f7&.tsrc=rss",
+      "time": "2026-12-02T15:50:31+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
       "id": "rss:a966d16b-a8e2-3187-a697-62dfa5f7a924",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -462,21 +477,6 @@
       "summary": "President Trump has publicly mused about the U.S. government acquiring an equity stake in Nvidia, much like it did last year with Intel , and Semafor yesterday cited senior White House officials as saying that those comments \"should be taken seriously.\"",
       "link": "https://www.axios.com/2026/12/02/nvidia-jensen-huang-trump-intel#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
       "time": "2026-12-02T15:40:59+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:69b25db8-a486-3e39-83b8-2ed98869d9d1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Macy\u2019s Fixed Stores Did Worse Than The Ones It Didn\u2019t Fix",
-      "summary": "The remodeled stores went backward, and the raise only lifted the floor",
-      "link": "https://app.moby.co/home/news/news-macys-fixed-stores-did-worse-than-the-ones-it-didnt-fix?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "time": "2026-12-02T15:37:57+00:00",
       "touches": [
         "NVDA"
       ],
