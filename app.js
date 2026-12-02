@@ -226,6 +226,7 @@
 
     renderSignal(candles, ind, bt, lastClosed, price, trend);
     renderAnalysis(candles, ind, lastClosed, price, trend);
+    renderScanner(candles, ind, lastClosed);
     renderSessions(); renderNews(); renderJournal(candles); renderMonths(bt); renderMyTrades(price);
     renderCalls(candles, ind, lastClosed);
     loadTech();
@@ -498,6 +499,7 @@
       const p = tech.price, above = tech.pivots.filter(x => x[1] > p).sort((a, b) => a[1] - b[1])[0], below = tech.pivots.filter(x => x[1] < p).sort((a, b) => b[1] - a[1])[0];
       if (above && below) items.push(`<li><span>Qareebi levels</span><b>Upar ${fmtP(above[1])} · Neeche ${fmtP(below[1])}</b><small>Upar ${above[0]} (rukawat) · neeche ${below[0]} (sahara)</small></li>`);
     }
+    if (scanSummary) items.push(`<li><span>Chart scanner</span><b>${esc(scanSummary)}</b><small>Tafseel: Analysis tab</small></li>`);
     // 4) last 30 days of app signals
     const sum = $('recentSum').textContent;
     if (sum) items.push(`<li><span>App ka record</span><b>${esc(sum.replace('Pichle 30 din: ', ''))}</b><small>Pichle 30 din (loss samait)</small></li>`);
@@ -510,6 +512,30 @@
       : st.score < 4
         ? `<b>${inst.name}</b> ka rukh abhi saaf nahi: alag timeframes alag taraf ishara kar rahe hain. ${big ? big + '. ' : ''}App ka faisla: <b>Trade na karein, intezar.</b>`
         : `<b>${inst.name}</b> ${st.score >= 6 ? '' : 'halka sa '}${st.dir > 0 ? 'upar ↑' : 'neeche ↓'} ki taraf hai. ${big ? big + '. ' : ''}App ka faisla: <b>${strengthText(st)}</b>`;
+  }
+
+  // ---------- chart scanner: patterns on the last 3 closed candles + the trend view ----------
+  let scanSummary = '';
+  function renderScanner(candles, ind, lc) {
+    $('scanTf').textContent = MODE().tf + ' candles';
+    const found = [];
+    for (let i = lc; i > lc - 3 && i > 0; i--) for (const key of GS.scanPatterns(ind, candles, i)) {
+      if (found.some(f => f.key === key)) continue;
+      found.push({ key, ago: lc - i, t: candles[i].t, ...GS.PATTERNS[key] });
+    }
+    $('patternList').innerHTML = found.length ? found.map(f => {
+      const w = f.dir > 0 ? 'upar ↑' : f.dir < 0 ? 'neeche ↓' : 'koi taraf nahi';
+      const trust = f.dir === 0 ? 'Is ka matlab: market be-faisla hai.' : f.hit >= 53.5 ? `Purane data mein ${fmt(f.hit, 0)}% dafa sahi (halka sa asar).` : `Purane data mein sirf ${fmt(f.hit, 0)}% dafa sahi: is par bharosa na karein.`;
+      return `<li><span><b>${f.dir > 0 ? '🟢' : f.dir < 0 ? '🔴' : '⚪'} ${esc(f.name)}</b><small>${f.ago === 0 ? 'Abhi wali candle' : f.ago + ' candle pehle'} · ishara: ${w}. ${trust}</small></span><span class="res ${f.dir > 0 ? 'win' : f.dir < 0 ? 'loss' : 'muted'}">${f.dir === 0 ? '—' : fmt(f.hit, 0) + '%'}</span></li>`;
+    }).join('') : '<li class="muted">Pichli 3 candles mein koi khaas pattern nahi.</li>';
+    const st = GS.strengthAt(ind, candles, lc, candles[candles.length - 1].c);
+    const bulls = found.filter(f => f.dir > 0).length, bears = found.filter(f => f.dir < 0).length;
+    let verdict;
+    if (!st) verdict = 'Data kam hai.';
+    else if (st.score < 4) verdict = `<b>Andaza: koi saaf rukh nahi</b><small>Trend kamzor (${st.score}/7). Is waqt upar ya neeche ka andaza sikke jaisa hai.</small>`;
+    else verdict = `<b class="${st.dir > 0 ? 'up' : 'down'}">Andaza (agle ~24 ghante): ${st.dir > 0 ? 'UPAR ↑' : 'NEECHE ↓'}</b><small>Trend ${st.score}/7 is taraf hai. Imaandari se: purane data mein aisa andaza ~52% dafa sahi nikla, lekin jab sahi nikla to chaal bari thi (avg ~0.6 ATR). Isi liye app SL ke saath, jeet 3 guna rakh kar trade deti hai.${bulls + bears ? ` Patterns: ${bulls} upar, ${bears} neeche.` : ''}</small>`;
+    $('scanVerdict').innerHTML = verdict;
+    scanSummary = !st ? '' : st.score < 4 ? 'koi saaf rukh nahi' : `${st.dir > 0 ? 'upar' : 'neeche'} ka andaza (kamzor yaqeen ~52%)${found.length ? ', ' + found.length + ' pattern' : ''}`;
   }
 
   // ---------- market sessions (Pakistan time) ----------
@@ -1396,7 +1422,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 32;
+  const APP_VERSION = 33;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

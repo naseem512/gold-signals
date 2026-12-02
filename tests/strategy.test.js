@@ -508,3 +508,17 @@ test('Every market has a pip size (gold 0.1)', () => {
   assert.equal(M.byId('XAUUSD').pip, 0.1);
   assert.equal(M.byId('EURUSD').pip, 0.0001);
 });
+
+// ---------- chart scanner ----------
+test('Chart scanner: known pattern keys only, and no repaint', () => {
+  const m = GS.marketCandles(fixture), full = GS.computeAll(m);
+  let n = 0;
+  for (let i = 400; i < m.length; i += 5) {
+    const a = GS.scanPatterns(full, m, i);
+    for (const k of a) assert.ok(GS.PATTERNS[k], 'unknown pattern ' + k);
+    const part = m.slice(0, i + 1), b = GS.scanPatterns(GS.computeAll(part), part, i);
+    assert.deepEqual(b, a, 'repaint at ' + i);
+    n += a.length;
+  }
+  assert.ok(n > 20);
+});

@@ -143,3 +143,8 @@ When the live price touches SL or TP, the trade closes by itself with a toast an
 - It trades **demo accounts only** unless `AllowRealAccount = true`.
 - Setup guide: `mt5/SETUP.md` (Roman Urdu).
 - It compiles with MetaEditor 5 (0 errors, 0 warnings), and the `.ex5` is included. It has not been live-tested yet, so run it on demo first.
+
+## v6.5: Chart scanner (with the honest numbers)
+`GS.scanPatterns` finds 13 classic patterns on the last 3 closed candles: engulfing, hammer / shooting star, doji, higher-high/higher-low and lower-high/lower-low structure, swing breakout/breakdown, RSI divergences, and double top/bottom. Swing points are 2-candle fractals confirmed 2 candles later, so nothing repaints.
+
+Measured on 2.5y PAXG + 2.4y GC 1H, against a base rate of ~53% up: **no pattern predicted the 24h direction better than ~54%**, and the bearish ones were below 50%. Each pattern is shown with its measured %. The scanner's overall "andaza" comes from the 7-check trend score. Its directional hit rate is also only ~52%; the edge comes from move size when right (≈0.6 ATR at 6-7/7, vs 0.1–0.2 at low scores). The card says this plainly.

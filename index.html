@@ -9,12 +9,12 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Naseem Trader</title>
-  <link rel="stylesheet" href="style.css?v=32">
+  <link rel="stylesheet" href="style.css?v=33">
 </head>
 <body>
   <header class="top">
     <div class="brand">
-      <img src="icons/icon-192.png?v=32" alt="" width="34" height="34">
+      <img src="icons/icon-192.png?v=33" alt="" width="34" height="34">
       <div>
         <h1>Naseem Trader</h1>
         <button class="market-pill" id="marketPill" type="button">XAUUSD · 1H</button>
@@ -134,6 +134,13 @@
 
     <!-- ============ ANALYSIS TAB ============ -->
     <section class="tab" id="tab-analysis" hidden>
+      <div class="card scanner-card">
+        <div class="row-between"><span class="label">Chart scanner (1H)</span><span class="muted small-txt" id="scanTf"></span></div>
+        <div class="scan-verdict" id="scanVerdict">—</div>
+        <ul class="history" id="patternList"><li class="muted">—</li></ul>
+        <p class="fine">Scanner har ghante pichli 3 band candles mein 13 mashhoor patterns dhoondta hai. Har pattern ke saath likha hai ke 2.5 saal ke gold data mein us ke 24 ghante baad price kitni dafa usi taraf gayi. Sach ye hai ke koi pattern 54% se zyada sahi nahi nikla, is liye akele pattern par trade na karein.</p>
+      </div>
+
       <div class="card">
         <div class="row-between"><span class="label">Technical summary</span><span class="muted small-txt" id="techTime"></span></div>
         <table class="bt tech-table">
@@ -330,7 +337,7 @@
         <p class="fine" id="notifyState"></p>
       </div>
 
-      <p class="version">Naseem Trader v6.4</p>
+      <p class="version">Naseem Trader v6.5</p>
     </section>
   </main>
 
@@ -343,9 +350,9 @@
 
   <div class="toast" id="toast" hidden></div>
 
-  <script src="instruments.js?v=32"></script>
-  <script src="indicators.js?v=32"></script>
-  <script src="platforms.js?v=32"></script>
-  <script src="app.js?v=32"></script>
+  <script src="instruments.js?v=33"></script>
+  <script src="indicators.js?v=33"></script>
+  <script src="platforms.js?v=33"></script>
+  <script src="app.js?v=33"></script>
 </body>
 </html>

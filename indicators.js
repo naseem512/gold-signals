@@ -261,6 +261,61 @@
     return dir && (price - ind.e21[i]) * dir < 0 && (price - ind.e50[i]) * dir > 0 ? dir : 0;
   }
 
+  // Chart scanner: classic candlestick and chart patterns on CLOSED candle i (swing points = 2-candle
+  // fractals, confirmed 2 candles later, so nothing repaints). Measured on 2.5y PAXG + 2.4y GC 1H (Dec 2026):
+  // none of these predicts the next 6-24h direction better than ~54% (base rate ~53% up), which the app
+  // states next to every pattern. hit = how often price moved the pattern's way 24h later (avg of both).
+  const PATTERNS = {
+    bullEngulf:   { dir: 1,  hit: 53.6, name: 'Bullish engulfing' },
+    bearEngulf:   { dir: -1, hit: 48.0, name: 'Bearish engulfing' },
+    hammer:       { dir: 1,  hit: 52.4, name: 'Hammer (neeche lambi pooch)' },
+    shootingStar: { dir: -1, hit: 46.6, name: 'Shooting star (upar lambi pooch)' },
+    doji:         { dir: 0,  hit: 50.0, name: 'Doji (be-faisla candle)' },
+    structUp:     { dir: 1,  hit: 53.6, name: 'Higher highs + higher lows' },
+    structDown:   { dir: -1, hit: 46.0, name: 'Lower highs + lower lows' },
+    bosUp:        { dir: 1,  hit: 53.0, name: 'Pichla swing high toota (breakout)' },
+    bosDown:      { dir: -1, hit: 46.3, name: 'Pichla swing low toota (breakdown)' },
+    bullDiv:      { dir: 1,  hit: 53.2, name: 'Bullish RSI divergence' },
+    bearDiv:      { dir: -1, hit: 47.5, name: 'Bearish RSI divergence' },
+    doubleBottom: { dir: 1,  hit: 54.0, name: 'Double bottom' },
+    doubleTop:    { dir: -1, hit: 48.2, name: 'Double top' },
+  };
+  function scanPatterns(ind, candles, i) {
+    if (i < 62 || ind.atr[i] == null || ind.e21[i] == null) return [];
+    const k = candles[i], p = candles[i - 1], a = ind.atr[i];
+    const body = Math.abs(k.c - k.o), rng = k.h - k.l, pb = Math.abs(p.c - p.o);
+    const up = k.c > k.o, pup = p.c > p.o, lo = Math.min(k.o, k.c), hi = Math.max(k.o, k.c);
+    const out = [];
+    if (!pup && up && k.c >= p.o && k.o <= p.c && body > pb && body > 0.3 * a) out.push('bullEngulf');
+    if (pup && !up && k.c <= p.o && k.o >= p.c && body > pb && body > 0.3 * a) out.push('bearEngulf');
+    if (rng > 0.6 * a && lo - k.l >= 2 * body && k.h - hi <= Math.max(body, 0.15 * rng) && k.c < ind.e21[i]) out.push('hammer');
+    if (rng > 0.6 * a && k.h - hi >= 2 * body && lo - k.l <= Math.max(body, 0.15 * rng) && k.c > ind.e21[i]) out.push('shootingStar');
+    if (rng > 0.5 * a && body <= 0.1 * rng) out.push('doji');
+    const sw = [];
+    for (let j = i - 60; j <= i - 2; j++) {
+      const c = candles[j];
+      if (c.h > candles[j - 1].h && c.h > candles[j - 2].h && c.h >= candles[j + 1].h && c.h >= candles[j + 2].h) sw.push({ j, t: 'H', v: c.h, r: ind.rsi[j] });
+      if (c.l < candles[j - 1].l && c.l < candles[j - 2].l && c.l <= candles[j + 1].l && c.l <= candles[j + 2].l) sw.push({ j, t: 'L', v: c.l, r: ind.rsi[j] });
+    }
+    const Hs = sw.filter(s => s.t === 'H'), Ls = sw.filter(s => s.t === 'L');
+    if (Hs.length >= 2 && Ls.length >= 2) {
+      const [h1, h2] = Hs.slice(-2), [l1, l2] = Ls.slice(-2);
+      if (h2.v > h1.v && l2.v > l1.v) out.push('structUp');
+      if (h2.v < h1.v && l2.v < l1.v) out.push('structDown');
+      if (k.c > h2.v && p.c <= h2.v) out.push('bosUp');
+      if (k.c < l2.v && p.c >= l2.v) out.push('bosDown');
+      if (l2.j === i - 2) {
+        if (l2.v < l1.v && l2.r > l1.r + 2) out.push('bullDiv');
+        if (Math.abs(l2.v - l1.v) < 0.3 * a && l2.j - l1.j >= 5) out.push('doubleBottom');
+      }
+      if (h2.j === i - 2) {
+        if (h2.v > h1.v && h2.r < h1.r - 2) out.push('bearDiv');
+        if (Math.abs(h2.v - h1.v) < 0.3 * a && h2.j - h1.j >= 5) out.push('doubleTop');
+      }
+    }
+    return out;
+  }
+
   // Signal on the CLOSE of candle i (i must be a closed candle).
   // opts.breakout = false turns the breakout entry off (it only helped on gold; other markets got worse).
   function signalAt(ind, candles, i, mode = 'safe', opts = {}) {
@@ -344,7 +399,7 @@
 
   const api = {
     CONFIG, MODES, modeOf, HOUR, isMarketClosed, marketCandles, ema, rsi, atr, htfTrend, computeAll, trendAt,
-    filterChecks, pullbackAt, breakoutAt, strengthAt, dailyTrend, trendTradeDir, pendingStopDir, PENDING_HOURS, signalAt, resolve, backtest, lotSize, shiftCandles,
+    filterChecks, pullbackAt, breakoutAt, strengthAt, dailyTrend, PATTERNS, scanPatterns, trendTradeDir, pendingStopDir, PENDING_HOURS, signalAt, resolve, backtest, lotSize, shiftCandles,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.GS = api;

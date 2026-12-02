@@ -356,3 +356,7 @@ details.more .checks { margin-top: 8px; }
 
 #lrList li small { display: block; color: var(--muted); font-size: 11px; }
 .live-rec { border-color: rgba(242,193,78,.35); }
+
+.scan-verdict b { display: block; font-size: 16px; } .scan-verdict small { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; }
+#patternList li small { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+.scanner-card { border-color: rgba(120,160,255,.3); }
