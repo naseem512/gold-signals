@@ -5,7 +5,7 @@
 set -u
 cd "$(dirname "$0")"; SKDIR="$PWD"
 WORK=$(mktemp -d); OUT="$PWD/out"; mkdir -p "$OUT"
-GOLD="GC=F,GLD,IAU,NEM,GDX,AEM,GOLD"
+GOLD="GC=F,GLD,IAU,NEM,GDX,RGLD,CDE"
 STOCKS="TSLA,NVDA,AAPL,AMD,MSFT,META,AMZN,GOOGL,SPY,QQQ"
 run() { # name, command...
   local name=$1; shift
@@ -21,7 +21,7 @@ run pelosi  "${PY:-python3}" "$PWD/ptr.py" index --since "$(date -u -d '45 days 
 if [ -n "${SEC_USER_AGENT:-}" ]; then
   # facts.py may exit non-zero when one ticker fails; keep whatever valid JSON it printed,
   # otherwise record the error (with any e-mail address removed) so the app can show it.
-  (cd "$WORK" && "${PY:-python3}" "$SKDIR/facts.py" NEM GOLD AEM TSLA NVDA AAPL --json --no-filings) > "$WORK/analyst.json" 2> "$WORK/analyst.err"
+  (cd "$WORK" && "${PY:-python3}" "$SKDIR/facts.py" NEM RGLD CDE TSLA NVDA AAPL --json --no-filings) > "$WORK/analyst.json" 2> "$WORK/analyst.err"
   echo "analyst exit $?"
   if "${PY:-python3}" -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if d else 1)" "$WORK/analyst.json" 2>/dev/null; then
     mv "$WORK/analyst.json" "$OUT/analyst.json"; echo "ok: analyst"

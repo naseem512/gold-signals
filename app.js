@@ -548,7 +548,7 @@
       .map((n, k) => `<button class="sk-chip" data-sk="${n}" type="button">${k + 1}. ${n}</button>`).join('');
     // 1 scanner
     if (sc && sc.hits) {
-      const gold = ['GC=F', 'GLD', 'IAU', 'NEM', 'GDX', 'AEM', 'GOLD'];
+      const gold = ['GC=F', 'GLD', 'IAU', 'NEM', 'GDX', 'RGLD', 'CDE'];
       $('skScanner').innerHTML = (sc.hits.length ? sc.hits.map(h => `<li><span><b>${esc(h.symbol)}</b>${gold.includes(h.symbol) ? ' <small class="gold-tag">gold</small>' : ''} <small>${h.setups.map(x => esc(SK_SETUP[x] || x)).join(', ')}</small></span><span class="res plan">${fmt(h.price, 2)}<small>RSI ${fmt(h.rsi, 0)}</small></span></li>`).join('')
         : '<li class="muted">Is scan mein koi setup nahi mila.</li>')
         + `<li class="muted">${sc.scanned} charts scan hue · ${esc(sc.as_of || '')}</li>`;
@@ -556,12 +556,12 @@
     // 2 news
     if (nw && nw.items) {
       $('skMoves').innerHTML = (nw.moves || []).map(m => `<span class="${m.pct >= 0 ? 'up' : 'down'}">${esc(m.ticker)} ${m.pct >= 0 ? '+' : ''}${fmt(m.pct, 2)}%</span>`).join('');
-      const goldFirst = nw.items.slice().sort((x, y) => ((y.touches || []).some(t => /GC=F|GLD|IAU|GDX|NEM|AEM|GOLD/.test(t)) - (x.touches || []).some(t => /GC=F|GLD|IAU|GDX|NEM|AEM|GOLD/.test(t))) || (Date.parse(y.time) - Date.parse(x.time)));
+      const goldFirst = nw.items.slice().sort((x, y) => ((y.touches || []).some(t => /GC=F|GLD|IAU|GDX|NEM|RGLD|CDE/.test(t)) - (x.touches || []).some(t => /GC=F|GLD|IAU|GDX|NEM|RGLD|CDE/.test(t))) || (Date.parse(y.time) - Date.parse(x.time)));
       $('skNews').innerHTML = goldFirst.slice(0, 12).map(i => `<li><span><a href="${esc(i.link)}" target="_blank" rel="noopener"><b>${esc(i.title)}</b></a><small>${esc((i.touches || [i.ticker]).join(', '))} · ${fmtTime(Date.parse(i.time))} · ${esc(i.source || '')}</small></span></li>`).join('') || '<li class="muted">Koi khabar nahi.</li>';
     } else $('skNews').innerHTML = '<li class="muted">News ka data abhi nahi aaya.</li>';
     // 10 analyst
     $('skAnalyst').innerHTML = !an ? 'Data abhi nahi aaya.' : an.error ? `<span class="bad">Analyst nahi chal saka:</span> <small>${esc(String(an.error).slice(-200))}</small>` : an.needs_user_agent
-      ? 'SEC (US government) har request ke saath naam aur email maangta hai. GitHub → repo Settings → Secrets and variables → Actions → New repository secret: Name <code>SEC_USER_AGENT</code>, Value: <code>Aapka Naam aapka@email.com</code>. Agle cloud run (2 ghante ke andar) ke baad yahan Newmont, Barrick, Agnico (gold companies) aur TSLA/NVDA/AAPL ke nateeje aayenge.'
+      ? 'SEC (US government) har request ke saath naam aur email maangta hai. GitHub → repo Settings → Secrets and variables → Actions → New repository secret: Name <code>SEC_USER_AGENT</code>, Value: <code>Aapka Naam aapka@email.com</code>. Agle cloud run (2 ghante ke andar) ke baad yahan Newmont, Royal Gold, Coeur (gold companies) aur TSLA/NVDA/AAPL ke nateeje aayenge.'
       : Array.isArray(an) ? an.map(x => {
         const r = x.result && x.result.rows && x.result.rows[0];
         if (!r) return `<div class="an-row"><b>${esc(x.ticker)}</b> <small>data nahi mila</small></div>`;
@@ -1604,7 +1604,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 36;
+  const APP_VERSION = 37;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
