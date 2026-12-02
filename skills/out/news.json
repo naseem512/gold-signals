@@ -1,88 +1,261 @@
 {
-  "checked": "2026-12-02T15:57:51.873598+00:00",
+  "checked": "2026-12-02T16:16:12.781927+00:00",
   "moves": [
     {
       "ticker": "AAPL",
-      "price": 351.11,
+      "price": 351.68,
       "prev_close": 351.19,
-      "pct": -0.02,
-      "time": "2026-12-02T15:58:04+00:00",
+      "pct": 0.14,
+      "time": "2026-12-02T16:16:13+00:00",
       "moving": false
     },
     {
       "ticker": "AEM",
-      "price": 172.19,
+      "price": 171.46,
       "prev_close": 169.61,
-      "pct": 1.52,
-      "time": "2026-12-02T15:57:39+00:00",
+      "pct": 1.09,
+      "time": "2026-12-02T16:16:13+00:00",
       "moving": false
     },
     {
       "ticker": "GC=F",
-      "price": 3671.2,
+      "price": 3675.0,
       "prev_close": 3627.7,
-      "pct": 1.2,
-      "time": "2026-12-02T15:48:07+00:00",
+      "pct": 1.3,
+      "time": "2026-12-02T16:06:04+00:00",
       "moving": false
     },
     {
       "ticker": "GDX",
-      "price": 79.35,
+      "price": 79.07,
       "prev_close": 78.14,
-      "pct": 1.55,
-      "time": "2026-12-02T15:58:09+00:00",
+      "pct": 1.19,
+      "time": "2026-12-02T16:16:12+00:00",
       "moving": false
     },
     {
       "ticker": "GLD",
-      "price": 334.07,
+      "price": 334.03,
       "prev_close": 330.62,
-      "pct": 1.04,
-      "time": "2026-12-02T15:58:10+00:00",
+      "pct": 1.03,
+      "time": "2026-12-02T16:16:11+00:00",
       "moving": false
     },
     {
       "ticker": "GOLD",
-      "price": 38.33,
+      "price": 37.99,
       "prev_close": 38.32,
-      "pct": 0.01,
-      "time": "2026-12-02T15:52:44+00:00",
+      "pct": -0.86,
+      "time": "2026-12-02T16:15:49+00:00",
       "moving": false
     },
     {
       "ticker": "IAU",
-      "price": 68.5,
+      "price": 68.48,
       "prev_close": 67.8,
-      "pct": 1.04,
-      "time": "2026-12-02T15:58:13+00:00",
+      "pct": 1.01,
+      "time": "2026-12-02T16:15:58+00:00",
       "moving": false
     },
     {
       "ticker": "NEM",
-      "price": 108.16,
+      "price": 107.73,
       "prev_close": 106.07,
-      "pct": 1.97,
-      "time": "2026-12-02T15:58:12+00:00",
+      "pct": 1.57,
+      "time": "2026-12-02T16:16:05+00:00",
       "moving": false
     },
     {
       "ticker": "NVDA",
-      "price": 151.46,
+      "price": 152.2,
       "prev_close": 156.42,
-      "pct": -3.17,
-      "time": "2026-12-02T15:58:16+00:00",
-      "moving": true
+      "pct": -2.7,
+      "time": "2026-12-02T16:16:14+00:00",
+      "moving": false
     },
     {
       "ticker": "TSLA",
-      "price": 422.71,
+      "price": 423.16,
       "prev_close": 424.46,
-      "pct": -0.41,
-      "time": "2026-12-02T15:58:17+00:00",
+      "pct": -0.31,
+      "time": "2026-12-02T16:16:13+00:00",
       "moving": false
     }
   ],
   "items": [
+    {
+      "id": "rss:0639dd90-c9c6-4445-b515-5d59e6527c2b",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
+      "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
+      "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html?.tsrc=rss",
+      "time": "2026-12-02T16:06:27+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:390d15b2-b819-399c-a455-5dc3496473d9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials",
+      "summary": "Uber riders will be able to travel in Motional\u2019s IONIQ 5 robotaxis across \u2018hundreds of destinations\u2019 in Las Vegas.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/uber-backed-motional-goes-fully-driverless-in-las-vegas-weeks-after-san-francisco-bay-area-trials/cN5TFTJR9pY?.tsrc=rss",
+      "time": "2026-12-02T16:04:17+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:950fb40a-0df6-38bb-9068-950a7fc0c520",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "No One Cares If Nvidia Gets Downgraded",
+      "summary": "S&P is poised to knock Nvidia down a notch over governance and risk management, yet the company's cash machine barely flinches. The bigger question is whether the agency doing the judging deserves any trust at all.",
+      "link": "https://247wallst.com/investing/2026/12/02/no-one-cares-if-nvidia-gets-downgraded/?.tsrc=rss",
+      "time": "2026-12-02T16:03:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:0e242b0e-d07f-3127-aec8-df851a54c2a9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia CEO Jensen Huang Has Been Defended By Trump. But He's Facing Backlash From Republicans Lawmakers.",
+      "summary": "Some in the GOP criticized Huang's responses on Chinese intelligence operations, export controls and Nvidia's relationship with Megaspeed while the company faces possible tighter scrutiny.",
+      "link": "https://www.ibtimes.com/jensen-huang-nvidia-congressional-interview-china-export-controls-3810402?.tsrc=rss",
+      "time": "2026-12-02T16:02:51+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:8c3cd4d4-bd22-3b1f-833e-114eb574b828",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake.",
+      "summary": "Trump\u2019s accounts have traded Nvidia at least 103 times since he returned to the Oval Office, according to a CNBC analysis.",
+      "link": "https://www.fool.com/investing/2026/12/02/president-trump-held-up-to-usd58-million-of-nvidia-stock-now-he-has-floated-a-government-stake/?.tsrc=rss",
+      "time": "2026-12-02T16:02:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:540fedf5-c0d8-37b0-a9e1-74a1b1391cea",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Apple Wins Crucial Round in Long-Running Legal Battle",
+      "summary": "A costly legal headache is moving in Apple's favor.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-wins-crucial-round-long-160109042.html?.tsrc=rss",
+      "time": "2026-12-02T16:01:09+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:3653e79a-e07a-36c0-86d8-67e8c5cd26e5",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974.",
+      "summary": "Don\u2019t let yourself become so distracted by the size of the sell-off so far that you forget you\u2019re ultimately positioning your portfolio for its inevitable end.",
+      "link": "https://www.fool.com/investing/2026/12/02/warren-buffett-said-games-are-won-on-the-playing-field-not-the-scoreboard-the-s-and-p-500-came-back-from-all-28-of-its-earlier-10-drops-since-1974/?.tsrc=rss",
+      "time": "2026-12-02T16:00:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:aaa0c5dd-0b60-3b2e-811a-367fa03d9905",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "PLT energia, Project Indigo BESS (Texas) complete financing led by MUFG and Captona",
+      "summary": "PLT energia, a leading Italian independent operator in renewable energy and energy storage controlled by the Tortora family's PLT holding, has announced the financial close of Project Indigo, a standalone battery energy storage system (BESS) of approximately 240 MW / 480 MWh located in Fisher County, Texas, owned by Innovative Solar 245, LLC and developed by PLT Energy US Corp., in joint venture with GGS Energy LLC.",
+      "link": "https://finance.yahoo.com/energy/articles/plt-energia-project-indigo-bess-160000325.html?.tsrc=rss",
+      "time": "2026-12-02T16:00:00+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:2445cfe1-4b2b-3d4a-a6f5-e8532d629c52",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady",
+      "summary": "Nio's revenue jumped more than 55%, yet Wall Street is slashing targets anyway. A hidden cost tied to the AI boom has management bracing for 2027, and one rival is sinking even faster.",
+      "link": "https://247wallst.com/investing/2026/12/02/nio-slides-5-as-citi-cuts-price-target-to-4-40-from-7-10-after-q3-margin-miss-xpeng-drops-6-tesla-holds-steady/?.tsrc=rss",
+      "time": "2026-12-02T15:57:12+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:742007aa-e6a4-31f6-8aa2-2446d0c6fb53",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "No One Seems To Believe Jensen Huang, Why Should They?",
+      "summary": "Congress grilled Nvidia's CEO about Chinese access to his company's most advanced chip, and his answer kept coming back to \"I do not know.\" With his job protected only by a presidential friendship, how long can that hold?",
+      "link": "https://247wallst.com/investing/2026/12/02/no-one-seems-to-believe-jensen-huang-why-should-they/?.tsrc=rss",
+      "time": "2026-12-02T15:56:26+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:464be517-55ac-3e89-b9bd-153464e81c41",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "What Is The One Risk Every Apple Investor Should Know?",
+      "summary": "If you own Apple, the worry after a year this good is what could take some of it back. The stock returned about 26% with dividends over the past year, against about 9% for the S&P 500. Apple itself has named a cost inside its business that it expects to keep rising. What is it, and how much of Apple does it reach.",
+      "link": "https://www.trefis.com/stock/aapl/articles/630520/what-is-the-one-risk-every-apple-investor-should-know/2026-12-02?.tsrc=rss",
+      "time": "2026-12-02T15:54:45+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
     {
       "id": "rss:fb234734-8788-4714-955c-afa63caf2857",
       "source": "Yahoo Finance",
@@ -97,6 +270,24 @@
         "TSLA"
       ],
       "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:9a0298c5-cc36-3ac4-9d3c-486003fa553c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Applied Optoelectronics Falls 6% as Marvell\u2019s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%",
+      "summary": "Marvell raised its outlook and still triggered a wave of price target cuts. Now one optics supplier is bleeding while its rivals hold up better, and an equity offering lurks in the background. What does the market fear?",
+      "link": "https://247wallst.com/investing/2026/12/02/applied-optoelectronics-falls-6-as-marvells-report-hits-optics-and-networking-stocks-coherent-drops-3-lumentum-slides-2/?.tsrc=rss",
+      "time": "2026-12-02T15:53:38+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "analyst",
+        "capital"
+      ],
       "new": true
     },
     {
@@ -117,6 +308,23 @@
       "new": true
     },
     {
+      "id": "rss:a966d16b-a8e2-3187-a697-62dfa5f7a924",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia\u2019s China Probe Headlines",
+      "summary": "Key TakeawaysIntel fell 5% as chip stocks retreated on reports that prosecutors subpoenaed Nvidia in China export-control probes. Intel\u2019s own news is a shortage: demand for its server chips will outrun supply even after it more than doubles capacity in 2027.",
+      "link": "https://www.tikr.com/blog/intel-sinks-5-as-chip-stocks-retreat-on-nvidias-china-probe-headlines?ref=yahoofinance&tlnk=yf-261202-rf5gm5cv&.tsrc=rss",
+      "time": "2026-12-02T15:48:58+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "legal"
+      ],
+      "new": true
+    },
+    {
       "id": "rss:8f5c0130-2a08-355a-b9e6-30a1849e4505",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -130,6 +338,24 @@
       ],
       "tags": [
         "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:db78549f-8147-47b2-8c28-c1a0b1ac4af4",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&P contribution this year.",
+      "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
+      "time": "2026-12-02T15:48:19+00:00",
+      "touches": [
+        "AAPL",
+        "NVDA"
+      ],
+      "tags": [
+        "people"
       ],
       "new": true
     },
@@ -270,8 +496,7 @@
       "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss",
       "time": "2026-12-02T15:30:56+00:00",
       "touches": [
-        "AAPL",
-        "NVDA"
+        "AAPL"
       ],
       "tags": [],
       "new": true
@@ -296,57 +521,6 @@
       "new": true
     },
     {
-      "id": "rss:d6e784e4-b248-3ef7-9d8e-7651745a6431",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "BC-Most Active Stocks",
-      "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  V 179,034,498 0.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026697.html?.tsrc=rss",
-      "time": "2026-12-02T15:30:26+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:a0206052-7746-3b1d-9e21-3df6f1f3c1d3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of \u201cWillful Blindness\u201d",
-      "summary": "Key TakeawaysSandisk fell 8% after lawmakers said Nvidia CEO Jensen Huang admitted some of its chips had been diverted to China. Micron and Seagate fell less, though Micron\u2019s memory is far more tied to Nvidia\u2019s chips.",
-      "link": "https://www.tikr.com/blog/sandisk-sinks-8-as-nvidia-china-probe-hits-ai-stocks-lawmakers-accuse-huang-of-willful-blindness?ref=yahoofinance&tlnk=yf-261202-w7r7r7x5&.tsrc=rss",
-      "time": "2026-12-02T15:29:27+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "legal",
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Stock Market Today: Nasdaq Falls As Nvidia's Huang Admits This; AI Stock Soars (Live Coverage)",
-      "summary": "The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.",
-      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "time": "2026-12-02T15:29:09+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings",
-        "people"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:9b2621a2-ba00-3a03-8437-22ac703d1c1d",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -362,70 +536,6 @@
       "new": true
     },
     {
-      "id": "rss:a00882fd-a131-3b73-bebf-f7e776c9b0ec",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "The S&P 500 Briefly Fell Into a Correction. Here's What History Says Happens Next.",
-      "summary": "The index closed 11.5% below its record on Nov. 20. History shows that corrections tend to end in one of two very different ways.",
-      "link": "https://www.fool.com/investing/2026/12/02/sp-500-briefly-fell-into-correction-what-history-says-happens-next/?.tsrc=rss",
-      "time": "2026-12-02T15:16:43+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:ec61926b-5f58-3643-8d92-e20b5b2337db",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "3 Defense Stocks Retail Investors Are Checking After Nvidia National Security Questions",
-      "summary": "When lawmakers publicly challenge Nvidia\u2019s judgment on national security, it puts the spotlight on every business tied to defense, chips, and secure computing. That kind of scrutiny can punish some stocks and open doors for others, as capital often shifts quickly toward companies seen as better aligned with policy priorities. This article walks through three U.S. Defense & National Security Technology Stocks that appear more exposed to this Nvidia driven story, and explains why investors are...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-151512299.html?.tsrc=rss",
-      "time": "2026-12-02T15:15:12+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f14943a6-e3a2-320b-9cd3-e245409ce84e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Nvidia's Top Lawyer Faces Lawmakers on Capitol Hill",
-      "summary": "Nvidia Corp. General Counsel\u00a0Tim Teter\u00a0is on Capitol Hill today meeting with lawmakers, one day after CEO Jensen Huang testified behind closed doors for more than 11 hours. Bloomberg's Ed Ludlow is at the Capitol with more.",
-      "link": "https://finance.yahoo.com/video/nvidias-top-lawyer-faces-lawmakers-151445614.html?.tsrc=rss",
-      "time": "2026-12-02T15:14:45+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:55fffe76-0b39-37e5-90f8-45749867c94d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Nvidia (NVDA) Begins Sweeping Governance And Compliance Overhaul",
-      "summary": "Nvidia (NasdaqGS: NVDA) announced a sweeping governance and compliance overhaul on 2 Dec 2026 following a CEO misconduct scandal. The firm is creating new executive roles for a chief compliance officer and a national security lead focused on export controls. Management plans to roll out software to track advanced AI chip sales to overseas buyers linked to Chinese affiliated entities. The board is weighing substantial director changes as US government investigations and bipartisan...",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-begins-sweeping-governance-151401069.html?.tsrc=rss",
-      "time": "2026-12-02T15:14:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:3af44d48-c5f2-35f2-b81c-4ef3a0072e3e",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -438,6 +548,23 @@
         "GC=F"
       ],
       "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6701be20-74f1-3a0f-a4b4-96abe43748cd",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+      "summary": "There is already about 14% of \u2018premium\u2019 in Tesla stock for a SpaceX deal.",
+      "link": "https://finance.yahoo.com/m/6701be20-74f1-3a0f-a4b4-96abe43748cd/how-much-could-spacex-pay-for.html?.tsrc=rss",
+      "time": "2026-12-02T15:05:00+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "deal"
+      ],
       "new": true
     },
     {
@@ -1033,23 +1160,6 @@
       "new": true
     },
     {
-      "id": "rss:2a6e645c-c055-3c3f-a84d-b71c68c9ec8b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Apple scores major victory in $502 million legal battle",
-      "summary": "The UK Supreme Court overturned a licensing payment order involving Optis Cellular Technology, sending the case back to the High Court.",
-      "link": "https://finance.yahoo.com/technology/articles/apple-scores-major-victory-502-123745355.html?.tsrc=rss",
-      "time": "2026-12-02T12:37:45+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [
-        "legal"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:5b9d4a4c-5e0f-378c-8752-bb1682a6d26e",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1080,31 +1190,15 @@
       "new": true
     },
     {
-      "id": "rss:900b184c-35c4-3274-9a00-aac66c863d58",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Tech Stocks Have Staged a Big Comeback. Here\u2019s What December Has Historically Delivered.",
-      "summary": "The Nasdaq-100 just clawed back double digits after a brutal November, and holiday folklore says the Santa Claus rally is next. Two earlier rebound years tell a colder story, and one policy signal could decide which path tech follows.",
-      "link": "https://247wallst.com/investing/2026/12/02/tech-stocks-have-staged-a-big-comeback-heres-what-december-has-historically-delivered/?.tsrc=rss",
-      "time": "2026-12-02T12:34:28+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:3090906b-957c-3bc0-aad6-0965df91f0fa",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "AAPL",
+      "ticker": "TSLA",
       "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
       "summary": "Among Apple, Microsoft, Nvidia, Alphabet, Amazon, Meta Platforms, and Tesla, there are three standout bargains, one of which may be more trouble than it\u2019s worth.",
       "link": "https://www.fool.com/investing/2026/12/02/ranking-the-magnificent-seven-from-most-to-least-attractive-based-on-future-cash-flow/?.tsrc=rss",
       "time": "2026-12-02T12:26:02+00:00",
       "touches": [
-        "AAPL",
         "TSLA"
       ],
       "tags": [],
@@ -1125,21 +1219,6 @@
       "tags": [
         "deal"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:5bbc13aa-e277-3b5c-992a-bb1b034a449d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Business Leaders Pay Tributes to Warren Buffett Following Billionaire Investor's Death",
-      "summary": "Leaders from the business world joined in remembering billionaire investor Warren Buffett, who passe",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/business-leaders-pay-tributes-warren-120540965.html?.tsrc=rss",
-      "time": "2026-12-02T12:05:40+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
       "new": true
     },
     {
@@ -1173,21 +1252,6 @@
       "new": true
     },
     {
-      "id": "rss:3818fc95-03ed-361d-9db3-12d6dde12699",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "YieldMax\u00ae ETFs Announces Weekly Distributions for Group 2 ETFs",
-      "summary": "CHICAGO and MILWAUKEE and NEW YORK, Dec. 02, 2026 (GLOBE NEWSWIRE) -- YieldMax\u00ae ETFs today announced distributions for the YieldMax\u00ae Group 2 weekly pay ETFs. Group 2 Distribution Announcement Ex. & Record Date: December 3, 2026Payment Date: December 4, 2026 ETF Ticker1ETF NameDistribution FrequencyDistribution per ShareDistribution Rate2,4,530-DaySEC Yield3AIYYYieldMax\u00ae AI Option Income Strategy ETFWeekly$0.059950.76%3.16%AMDYYieldMax\u00ae AMD Option Income Strategy ETFWeekly$0.400258.34%3.67%AMZYYi",
-      "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500889.html?.tsrc=rss",
-      "time": "2026-12-02T11:55:00+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:e623509b-9ca0-38ee-8a9d-2c300afecab3",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1202,53 +1266,6 @@
       "tags": [
         "deal"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:6701be20-74f1-3a0f-a4b4-96abe43748cd",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
-      "summary": "There is already about 14% of \u2018premium\u2019 in Tesla stock for a SpaceX deal.",
-      "link": "https://finance.yahoo.com/m/6701be20-74f1-3a0f-a4b4-96abe43748cd/how-much-could-spacex-pay-for.html?.tsrc=rss",
-      "time": "2026-12-02T11:50:00+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:cb1dc2a4-13a8-3b1b-a08a-8bb860a9aa05",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Ford's $2.2B Germany Setback: Buy, Hold or Sell F Stock Now?",
-      "summary": "F faces a $2.2 billion hit from its Germany plant closure, but truck strength and emerging revenue streams could offset rising cost pressures and EV losses.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fords-2-2b-germany-setback-113300709.html?.tsrc=rss",
-      "time": "2026-12-02T11:33:00+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f2cdcaab-084c-3cbe-8e01-b9689b8f2116",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Texas Is a Capitalist Paradise. What Happens Now?",
-      "summary": "As Democrats prepare to take power in the state, businesses are bracing for the end of generous tax breaks and the arrival of new rules. How it could shake out.",
-      "link": "https://finance.yahoo.com/m/f2cdcaab-084c-3cbe-8e01-b9689b8f2116/texas-is-a-capitalist.html?.tsrc=rss",
-      "time": "2026-12-02T11:30:00+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
       "new": true
     },
     {
