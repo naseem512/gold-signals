@@ -98,5 +98,21 @@
   "title": "XAUUSD TP1 hit (Scalp 15m)",
   "type": "tp1",
   "id": 1796229900000
+ },
+ {
+  "t": 1796277637568,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD TP1 hit",
+  "type": "tp1",
+  "id": 1796202000000
+ },
+ {
+  "t": 1796277638456,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD TP1 hit",
+  "type": "tp1",
+  "id": 1796202000000
  }
 ]
