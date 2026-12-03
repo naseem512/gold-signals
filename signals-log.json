@@ -134,5 +134,15 @@
   "id": 1796202000000,
   "exit": "tp",
   "r": 2.968
+ },
+ {
+  "t": 1796292925965,
+  "market": "XAUUSD",
+  "mode": "scalp",
+  "title": "XAUUSD TP2 hit (Scalp 15m)",
+  "type": "close",
+  "id": 1796229900000,
+  "exit": "tp",
+  "r": 2.978
  }
 ]
