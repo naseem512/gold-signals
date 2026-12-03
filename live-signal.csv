@@ -1,3 +1,2 @@
 # id;market;mode;kind;side;timeSec;entry;sl;tp;slDist  (Naseem Trader live signals for the MT5 EA)
-ETHUSD-active-1796320800000;ETHUSD;active;signal;SELL;1796324400;1578.44000;1648.58335;1368.00994;70.14335
 XAUUSD-scalp-1796319000000;XAUUSD;scalp;signal;BUY;1796319900;3745.39988;3713.38363;3841.44865;32.01625
