@@ -201,5 +201,16 @@
   "id": 1796319000000,
   "exit": "sl",
   "r": -1.016
+ },
+ {
+  "t": 1796350232488,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: BUY STOP order setup",
+  "type": "pending",
+  "side": "BUY",
+  "entry": 3726.2667088946555,
+  "sl": 3672.6505340975536,
+  "tp": 3887.1152332859606
  }
 ]
