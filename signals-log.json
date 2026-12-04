@@ -256,5 +256,15 @@
   "title": "ETHUSD TP1 hit",
   "type": "tp1",
   "id": 1796356800000
+ },
+ {
+  "t": 1796425239399,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD TP2 hit",
+  "type": "close",
+  "id": 1796356800000,
+  "exit": "tp",
+  "r": 2.983
  }
 ]
