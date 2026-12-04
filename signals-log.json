@@ -248,5 +248,13 @@
   "id": 1796386500000,
   "exit": "sl",
   "r": -1.026
+ },
+ {
+  "t": 1796421638631,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD TP1 hit",
+  "type": "tp1",
+  "id": 1796356800000
  }
 ]
