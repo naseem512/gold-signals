@@ -1,5 +1,17 @@
 [
   {
+    "doc_id": "20035601",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Dingell",
+    "first": "Debbie",
+    "name": "Hon. Debbie Dingell",
+    "district": "MI06",
+    "year": 2026,
+    "filed": "2026-12-02",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+  },
+  {
     "doc_id": "20035340",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -634,29 +646,5 @@
     "year": 2026,
     "filed": "2026-10-20",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035687.pdf"
-  },
-  {
-    "doc_id": "20035671",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Rulli",
-    "first": "Michael",
-    "name": "Hon. Michael Rulli",
-    "district": "OH06",
-    "year": 2026,
-    "filed": "2026-10-19",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035671.pdf"
-  },
-  {
-    "doc_id": "20035551",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Jackson",
-    "first": "Jonathan",
-    "name": "Hon. Jonathan Jackson",
-    "district": "IL01",
-    "year": 2026,
-    "filed": "2026-10-19",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035551.pdf"
   }
 ]
