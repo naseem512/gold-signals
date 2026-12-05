@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-05T02:26:15Z",
+  "created_at": "2026-12-05T13:18:46Z",
   "mode": "daily",
   "as_of": "2026-12-04 close",
   "universe": 17,
@@ -38,9 +38,9 @@
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 3820.1,
+      "price": 3783.3,
       "close_date": "2026-12-04",
-      "rsi": 49.8,
+      "rsi": 47.6,
       "volume": 191479
     },
     {
@@ -72,5 +72,5 @@
     "scanned": 17,
     "hits": 5
   },
-  "seconds": 0.1
+  "seconds": 0.2
 }
