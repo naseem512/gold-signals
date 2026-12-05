@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-04T19:02:27Z",
+  "created_at": "2026-12-05T02:26:15Z",
   "mode": "daily",
-  "as_of": "2026-12-03 close",
+  "as_of": "2026-12-04 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,34 +14,54 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "AMD",
+      "symbol": "MSFT",
+      "setups": [
+        "oversold"
+      ],
+      "price": 450.0,
+      "close_date": "2026-12-04",
+      "rsi": 27.0,
+      "volume": 27915997
+    },
+    {
+      "symbol": "GLD",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 490.43,
-      "close_date": "2026-12-03",
-      "rsi": 50.9,
-      "volume": 21348157
+      "price": 346.91,
+      "close_date": "2026-12-04",
+      "rsi": 48.6,
+      "volume": 12868755
     },
     {
-      "symbol": "TSLA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 424.76,
-      "close_date": "2026-12-03",
-      "rsi": 62.9,
-      "volume": 18875063
-    },
-    {
-      "symbol": "NEM",
+      "symbol": "GC=F",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 110.84,
-      "close_date": "2026-12-03",
-      "rsi": 52.0,
-      "volume": 4150300
+      "price": 3820.1,
+      "close_date": "2026-12-04",
+      "rsi": 49.8,
+      "volume": 191479
+    },
+    {
+      "symbol": "CDE",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 13.38,
+      "close_date": "2026-12-04",
+      "rsi": 49.2,
+      "volume": 48485271
+    },
+    {
+      "symbol": "IAU",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 71.13,
+      "close_date": "2026-12-04",
+      "rsi": 48.5,
+      "volume": 5120717
     }
   ],
   "counts": {
@@ -50,7 +70,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 3
+    "hits": 5
   },
   "seconds": 0.1
 }
