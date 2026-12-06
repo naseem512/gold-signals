@@ -1,25 +1,60 @@
 {
  "events": [
   {
-   "t": 1796391000000,
-   "title": "Average Hourly Earnings m/m",
+   "t": 1796842800000,
+   "title": "Federal Funds Rate",
    "country": "USD",
-   "forecast": "0.3%",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "t": 1796842800000,
+   "title": "FOMC Economic Projections",
+   "country": "USD",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796842800000,
+   "title": "FOMC Statement",
+   "country": "USD",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796844600000,
+   "title": "FOMC Press Conference",
+   "country": "USD",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "t": 1796909400000,
+   "title": "Core CPI m/m",
+   "country": "USD",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "t": 1796909400000,
+   "title": "Core CPI y/y",
+   "country": "USD",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "t": 1796909400000,
+   "title": "CPI m/m",
+   "country": "USD",
+   "forecast": "-0.1%",
    "previous": "0.4%"
   },
   {
-   "t": 1796391000000,
-   "title": "Non-Farm Employment Change",
+   "t": 1796909400000,
+   "title": "CPI y/y",
    "country": "USD",
-   "forecast": "92K",
-   "previous": "165K"
-  },
-  {
-   "t": 1796391000000,
-   "title": "Unemployment Rate",
-   "country": "USD",
-   "forecast": "4.1%",
-   "previous": "4.1%"
+   "forecast": "3.7%",
+   "previous": "3.7%"
   }
  ]
 }
