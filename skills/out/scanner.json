@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-06T13:27:46Z",
+  "created_at": "2026-12-06T21:51:36Z",
   "mode": "daily",
   "as_of": "2026-12-04 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 450.0,
       "close_date": "2026-12-04",
       "rsi": 27.0,
-      "volume": 27915997
+      "volume": 28213238
     },
     {
       "symbol": "GLD",
@@ -72,5 +72,5 @@
     "scanned": 17,
     "hits": 5
   },
-  "seconds": 0.1
+  "seconds": 0.2
 }
