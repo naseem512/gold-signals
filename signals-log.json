@@ -289,5 +289,16 @@
   "id": 1796536800000,
   "exit": "sl",
   "r": -1.006
+ },
+ {
+  "t": 1796594434186,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: BUY trend trade",
+  "type": "trend",
+  "side": "BUY",
+  "entry": 3795.149902,
+  "sl": 3733.8229006167317,
+  "tp": 3979.130906149806
  }
 ]
