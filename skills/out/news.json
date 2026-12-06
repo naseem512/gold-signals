@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T21:53:13.729195+00:00",
+  "checked": "2026-12-06T03:14:20.886488+00:00",
   "moves": [
     {
       "ticker": "AAPL",
@@ -84,31 +84,14 @@
   ],
   "items": [
     {
-      "id": "rss:6046746a-5723-3b74-a84a-b13cc58bc341",
+      "id": "rss:5ec2d099-56a2-3e77-80a8-1cc0f548a202",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "NVDA",
-      "title": "Better AI Stock: Anthropic vs. Nvidia",
-      "summary": "Anthropic may be the most exciting AI company on the market, but Nvidia gets paid every time Claude grows, and its shares cost far less for each dollar of expected earnings.",
-      "link": "https://www.fool.com/investing/2026/12/05/better-ai-stock-anthropic-vs-nvidia/?.tsrc=rss",
-      "time": "2026-12-05T21:30:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:2276632b-e79a-3b95-995b-28783c67ba3e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Lucid\u2019s Deliveries Slipped. Gravity Gave Investors an Intriguing Silver Lining.",
-      "summary": "Despite selling fewer vehicles, Lucid's revenue rose in part due to strong Gravity pricing.",
-      "link": "https://www.fool.com/investing/2026/12/05/lucid-s-deliveries-slipped-gravity-gave-investors-an-intriguing-silver-lining/?.tsrc=rss",
-      "time": "2026-12-05T21:25:02+00:00",
+      "title": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy?",
+      "summary": "Bitcoin has fallen by more than 40% since early September, while this AI-focused cryptocurrency has soared nearly 30%. But there's more to this story.",
+      "link": "https://www.fool.com/investing/2026/12/05/this-ai-crypto-beat-bitcoin-over-the-past-90-days-but-does-that-make-it-a-buy/?.tsrc=rss",
+      "time": "2026-12-06T02:59:02+00:00",
       "touches": [
         "NVDA"
       ],
@@ -116,14 +99,46 @@
       "new": true
     },
     {
-      "id": "rss:5cb73c9e-9671-38f1-bd2a-e9b60f93741a",
+      "id": "rss:30c2b126-067a-32f0-b2ee-528619d82dd3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "3 Gold Stocks To Watch In December 2026",
+      "summary": "Interest rates are back in focus as the US Federal Reserve prepares for its December meeting and investors weigh the cost of holding cash against inflation that remains stubborn. Price uncertainty often sends people looking for assets that can help preserve purchasing power. That is where high quality gold producers come in. This article highlights three low cost, financially solid miners that feature in our premium gold stock screen. The three elite gold stocks in this piece are a starting...",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/3-gold-stocks-watch-december-020954259.html?.tsrc=rss",
+      "time": "2026-12-06T02:09:54+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [
+        "macro"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:c8877b6d-19b7-3447-90bb-65ff2b32f45d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "summary": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins.",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "time": "2026-12-06T02:03:00+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:e6be0c0a-00ab-3f63-9112-557aeb39dbe2",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "NVDA",
-      "title": "SpaceX\u2019s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17%",
-      "summary": "The lucrative segment is giving up price for scale, and its profits show the trade is paying off.",
-      "link": "https://www.fool.com/investing/2026/12/05/spacex-starlink-doubled-subscribers-while-revenue-per-user-slid-17/?.tsrc=rss",
-      "time": "2026-12-05T21:05:02+00:00",
+      "title": "3 Businesses That Get Better as They Get Bigger. I\u2019d Hold Them for a Decade.",
+      "summary": "Size is valuable when it makes delivery, booking, or shopping better for the next customer.",
+      "link": "https://www.fool.com/investing/2026/12/05/3-businesses-that-get-better-as-they-get-bigger-i-d-hold-them-for-a-decade/?.tsrc=rss",
+      "time": "2026-12-06T01:35:02+00:00",
       "touches": [
         "NVDA"
       ],
@@ -131,20 +146,425 @@
       "new": true
     },
     {
-      "id": "rss:44c83384-345d-3570-9be0-dbae4065c708",
+      "id": "rss:17096281-5757-3607-a062-579ee39825b7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+      "summary": "Quick Read Elon Musk says Optimus robots could eventually generate 80% of Tesla\u2019s revenue, with Cybercabs contributing another 15%\u2014a radical shift from the company\u2019s car business. Analyst Gene Munster called Tesla\u2019s shareholder meeting a \"non-event,\" but pointed to a rapid...",
+      "link": "https://finance.yahoo.com/technology/articles/tesla-said-little-spacex-merger-013006591.html?.tsrc=rss",
+      "time": "2026-12-06T01:30:06+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:37a0be49-a26e-3f78-9034-5fce51f6eb7a",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "NVDA",
-      "title": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
-      "summary": "The stock is long past the point at which it has split its stock before.",
-      "link": "https://www.fool.com/investing/2026/12/05/eli-lilly-stock-is-near-1400-a-share-is-a-stock-split-next/?.tsrc=rss",
-      "time": "2026-12-05T20:50:02+00:00",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+      "summary": "Musk can approve the SpaceX side of a deal on his own. Tesla's shareholders are another matter, and the math is closer than you might think.",
+      "link": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/?.tsrc=rss",
+      "time": "2026-12-06T01:25:02+00:00",
+      "touches": [
+        "NVDA",
+        "TSLA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:3bec096e-920e-3868-b2b2-75f432a1edae",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
+      "summary": "The Federal Reserve has flagged another likely rate hike in December, which keeps money expensive and unforgiving for weak balance sheets. Growth stories that rely heavily on debt feel that pressure first. Companies that are already expanding their businesses and have management with real skin in the game can look different. This piece highlights three fast growing, high insider ownership stocks from the US market that fit that profile. The three stocks highlighted here offer a compelling...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-2-other-insider-owned-010835758.html?.tsrc=rss",
+      "time": "2026-12-06T01:08:35+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:006bfdd9-867c-3700-9687-122147ac4530",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
+      "summary": "Anthropic's IPO filing lays out a pitch that sounds a lot like the AI software specialist's.",
+      "link": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/?.tsrc=rss",
+      "time": "2026-12-06T01:01:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:2a4af5f2-5e3e-3b8f-a403-909c0670157a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "time": "2026-12-06T00:54:28+00:00",
       "touches": [
         "NVDA"
       ],
       "tags": [
-        "capital"
+        "macro"
       ],
+      "new": true
+    },
+    {
+      "id": "rss:1fb3c8ff-c50e-3276-bc24-1121d5aa1682",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "summary": "The stock market is not the economy. Even if the market crashes, there\u2019s no guarantee of a recession in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?.tsrc=rss",
+      "time": "2026-12-06T00:50:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:1c4a9da0-6a57-35d3-a97b-644313a9d3f6",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Musk Is \u201c99% Confident\u201d FSD Will Work Everywhere on Earth. China Just Gave Only a Partial Nod",
+      "summary": "Key TakeawaysElon Musk told Tesla shareholders he\u2019s \u201c99% confident\u201d Full Self-Driving will work everywhere on Earth, with government approvals the only constraint. Approvals have lagged his promises for years, and China just gave Tesla only partial approval.",
+      "link": "https://www.tikr.com/blog/musk-is-99-confident-fsd-will-work-everywhere-on-earth-china-just-gave-only-a-partial-nod?ref=yahoofinance&tlnk=yf-261205-x37pwx3f&.tsrc=rss",
+      "time": "2026-12-06T00:35:57+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "regulatory"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:052e8d02-d80f-3370-b132-b256465e0131",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
+      "summary": "Investors should take a look at Europe's intensifying EV market as Chinese automakers continue to change the game.",
+      "link": "https://www.fool.com/investing/2026/12/05/ford-s-latest-move-in-europe-shows-why-detroit-wants-chinese-cars-banned-in-america/?.tsrc=rss",
+      "time": "2026-12-06T00:35:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d964daef-8f20-3421-8652-ba58ce2278ce",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Elon Musk\u2019s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
+      "summary": "Key TakeawaysElon Musk\u2019s Tesla stake was worth $287. 28 billion at the Nov.",
+      "link": "https://www.tikr.com/blog/elon-musks-tesla-stake-has-lost-56-billion-since-last-december-pledged-shares-fell-to-207-million-from-236-million?ref=yahoofinance&tlnk=yf-261205-43h5m3c2&.tsrc=rss",
+      "time": "2026-12-06T00:20:31+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:5dd2865d-e051-39d9-b95d-ba7ef40fc8ba",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Musk Says \u201cDemand Exceeds Production Right Now\u201d at Tesla. Europe\u2019s November Numbers Back Him",
+      "summary": "Key TakeawaysElon Musk told Tesla shareholders that \u201cdemand exceeds production right now,\u201d and Tesla\u2019s November registrations in seven European countries rose 63% to 20,352. France supplied about 45% of that total, so the other six countries grew about 2% combined.",
+      "link": "https://www.tikr.com/blog/musk-says-demand-exceeds-production-right-now-at-tesla-europes-november-numbers-back-him?ref=yahoofinance&tlnk=yf-261205-f7wxv5x4&.tsrc=rss",
+      "time": "2026-12-06T00:20:28+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8580ca22-56af-3d8d-9503-3a22cc9b3dd2",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+      "summary": "The artificial intelligence industry will still exist and may even be more profitable than it is now. Investors\u2019 standards, however, are apt to be much higher now that the sweeping euphoria is fading.",
+      "link": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
+      "time": "2026-12-06T00:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:e18abbaa-a041-363a-9669-4a1273967497",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
+      "summary": "Jim Cramer built his name on stock picking, yet he admits you probably won't get rich from the market's most popular fund. So why does he still want a big slice of your savings parked there, and who should hold even more?",
+      "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/?.tsrc=rss",
+      "time": "2026-12-06T00:17:56+00:00",
+      "touches": [
+        "AAPL",
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:9753bb9d-2005-3a24-88fd-723c5429f82a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Alkane Resources And 2 Australian Penny Stocks To Own",
+      "summary": "Central banks now flag a single day without electronic payments as a serious financial stability threat, which puts reliable balance sheets back in the spotlight. Australian penny stocks that already show healthier finances can look appealing when many investors are hunting for resilience in smaller companies. This article walks through three financially fitter low priced stocks from our screener that aim to blend early stage potential with tighter risk controls. The three stocks highlighted...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alkane-resources-2-australian-penny-001547042.html?.tsrc=rss",
+      "time": "2026-12-06T00:15:47+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:793873e8-3fff-3bf4-8864-273d7cf3b3c6",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch",
+      "summary": "After hitting a speed bump in Europe, Tesla is finding its sales-growth footing again. Here's one thing to watch.",
+      "link": "https://www.fool.com/investing/2026/12/05/tesla-s-european-comeback-is-in-full-swing-but-there-s-a-catch/?.tsrc=rss",
+      "time": "2026-12-06T00:05:02+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:58ba56e6-aeb8-3587-bc81-89f727b104ab",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "summary": "Amazon's new open-weight Ergo model is served on its own Trainium chips on AWS Bedrock, not Nvidia's.",
+      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
+      "time": "2026-12-05T23:40:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8ae05ade-f962-393c-aaf6-1c8413e9632a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
+      "summary": "A fund older than VTI charges the identical fee, filters out unprofitable companies, and quietly kept pace over five years. So why do less people talk about it, and what trade-offs come with skipping thousands of stocks?",
+      "link": "https://247wallst.com/investing/etf/2026/12/05/vti-owns-about-3500-stocks-this-sp-fund-owns-about-1500-for-the-same-0-03-fee/?.tsrc=rss",
+      "time": "2026-12-05T23:33:04+00:00",
+      "touches": [
+        "AAPL",
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:2d2cedf8-63da-39f1-ad0b-88ca386248b8",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
+      "summary": "Investors have turned to \u201csafe\u201d stocks in recent months.",
+      "link": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/?.tsrc=rss",
+      "time": "2026-12-05T23:24:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8aec4e95-5456-3531-a265-6d09389bf8e4",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Musk Says Robotaxi Is \u201cComing Soon\u201d to Las Vegas and Arizona. Waymo Already Drives Phoenix",
+      "summary": "Key TakeawaysTesla CEO Elon Musk said at Thursday\u2019s annual meeting that robotaxi service is \u201ccoming soon\u201d to Las Vegas and Arizona, and Tesla says it now has over 1,000 Cybercabs in Texas. Alphabet\u2019s Waymo has sold driverless rides in Phoenix since 2020, and Las Vegas already has three public driverless services, none of them Tesla\u2019s.",
+      "link": "https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix?ref=yahoofinance&tlnk=yf-261205-6xf57qx9&.tsrc=rss",
+      "time": "2026-12-05T23:20:24+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:26a8be92-336e-38ba-a920-c8952b3d9cab",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
+      "summary": "Zuckerberg has a new move that few investors may have anticipated.",
+      "link": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider?.tsrc=rss",
+      "time": "2026-12-05T23:17:00+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:74a63b56-0713-30d0-a613-ad71097338bf",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today",
+      "summary": "Nvidia looks too cheap at current levels.",
+      "link": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/?.tsrc=rss",
+      "time": "2026-12-05T23:15:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:7210dc97-1b64-30ec-87e4-624673972ad9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock\u0e49\u0e2d\u0e19",
+      "summary": "Intense scrutiny of Nvidia\u2019s China dealings has thrown a spotlight on the rest of the AI and high performance chip world, and that is where things get interesting for you. When one giant faces regulatory heat, customers and governments often consider backup suppliers. This piece walks through three stocks from a US listed non Nvidia AI and computing screener that are directly exposed to the latest headlines, and explains how that could matter for your portfolio. The three US listed stocks in...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-231137793.html?.tsrc=rss",
+      "time": "2026-12-05T23:11:37+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6d78d3e2-1995-3655-9cbc-580ff46b31fc",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "\u2018I Don\u2019t Dispute That There Is Smuggling\u2019: 5 Takeaways From Nvidia CEO Jensen Huang\u2019s House Interview",
+      "summary": "Late on Friday, two U.S. House committees published a redacted, 253-page transcript of a closed-door interview that took place on Tuesday between Huang and lawmakers.",
+      "link": "https://finance.yahoo.com/m/6d78d3e2-1995-3655-9cbc-580ff46b31fc/%E2%80%98i-don%E2%80%99t-dispute-that-there.html?.tsrc=rss",
+      "time": "2026-12-05T22:38:00+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:d360555a-8700-3965-a95f-429cbfee6785",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Maybe We'd Like to See These Guys Broken Up': Elizabeth Warren Takes Aim at Nvidia",
+      "summary": "Quick Read Sen. Elizabeth Warren is calling for greater antitrust scrutiny of Nvidia and other tech giants, putting Jensen Huang under renewed political pressure. Prediction-market traders are already wagering millions on whether Huang will leave Nvidia, adding another twist to...",
+      "link": "https://finance.yahoo.com/technology/articles/maybe-wed-see-guys-broken-223005021.html?.tsrc=rss",
+      "time": "2026-12-05T22:30:05+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "legal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:ee5549eb-5a9e-3da4-9625-9558ad8202f9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Elon Musk Told Tesla Shareholders \u2018Money Is So Necessary Today\u2019 but Said 10 Years From Now, Currency in the Conventional Sense \u2018Most Likely Will Not\u2019 Be Relevant",
+      "summary": "At Tesla's Dec. 3 annual meeting, Elon Musk said money is necessary today but that currency in the conventional sense most likely will not be relevant in ten years. Here is what he said, and what it means for a retirement plan built in dollars.",
+      "link": "https://247wallst.com/investing/2026/12/05/elon-musk-told-tesla-shareholders-money-is-so-necessary-today-but-said-10-years-from-now-currency-in-the-conventional-sense-most-likely-will-not-be-relevant/?.tsrc=rss",
+      "time": "2026-12-05T22:16:37+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:10f8809b-bd28-3ee0-a6cb-11298bd4ad14",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run",
+      "summary": "Tesla is back in the spotlight after a volatile few years for the share price. The key issue now is whether the current US$410.65 level makes sense when you line it up against the company\u2019s sales base. With new AI driven products, robotaxis and energy ambitions all being discussed, the stock is increasingly being priced on what the business might sell in future rather than what it sells today. Over the past 3 years, Tesla has delivered a 68.4% gain, which puts real pressure on the question...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-still-looks-220744748.html?.tsrc=rss",
+      "time": "2026-12-05T22:07:44+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:864fa767-d3d7-3e49-9c11-d163fd9bdab9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Musk Says AI Won\u2019t Shrink Tesla\u2019s Software Team: Others Say It Will, \u201cbut That\u2019s Not True of Us\u201d",
+      "summary": "Key TakeawaysElon Musk told Tesla\u2019s Dec. 3 annual meeting that the company expects to grow its headcount substantially, software engineers included, as AI makes each engineer more productive.",
+      "link": "https://www.tikr.com/blog/musk-says-ai-wont-shrink-teslas-software-team-others-say-it-will-but-thats-not-true-of-us?ref=yahoofinance&tlnk=yf-261205-w6955g6m&.tsrc=rss",
+      "time": "2026-12-05T22:05:23+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:7c5b72c0-5f67-3861-80f2-d429a6a78c89",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia faces major governance and financial transparency risk",
+      "summary": "The chipmaker\u2019s SEC notice points to problems inside the boardroom.",
+      "link": "https://www.thestreet.com/investing/nvidia-sec-filing-governance-crisis?.tsrc=rss",
+      "time": "2026-12-05T21:51:33+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
       "new": true
     },
     {
@@ -180,57 +600,6 @@
       "new": true
     },
     {
-      "id": "rss:c273a963-b16e-3fba-bb96-e36a64392ef1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "What $5,000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
-      "summary": "The company has raised its dividend for 28 consecutive years.",
-      "link": "https://www.fool.com/investing/2026/12/05/what-usd5000-invested-in-enterprise-products-partners-pays-you-in-dividends-every-year/?.tsrc=rss",
-      "time": "2026-12-05T20:20:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:b55a2f9f-cf34-3558-9816-6f2c1f92ce6a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-      "summary": "An embarrassing outage and fresh doubts about OpenAI sent the software giant's stock down nearly 9% in five days. The business behind it hasn't changed nearly as much.",
-      "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
-      "time": "2026-12-05T20:19:47+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:8d79c5e4-4b9a-345a-8980-b5df8dccb6e9",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
-      "summary": "A better entry price only helps if the company's earnings power holds up.",
-      "link": "https://www.fool.com/investing/2026/12/05/nvidia-is-37-off-its-all-time-high-what-would-make-this-dip-worth-buying/?.tsrc=rss",
-      "time": "2026-12-05T20:18:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:2f8ce5a1-93d4-3f82-9d51-28a445084ebb",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -261,131 +630,16 @@
       "new": true
     },
     {
-      "id": "rss:e29f7ab5-e6ce-3778-bb97-4e55de9ace2a",
+      "id": "rss:0963dae3-4b3e-31cc-95aa-50341408e663",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "NVDA",
-      "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends.",
-      "summary": "The fat dividend is one attraction, and the stock's valuation is another.",
-      "link": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
-      "time": "2026-12-05T19:50:02+00:00",
+      "ticker": "AAPL",
+      "title": "Siri, Buy Me an iPhone: What Apple\u2019s Bet on AI Commerce Means for AAPL Stock",
+      "summary": "Apple could be looking to sell its products through third-party AI chatbots",
+      "link": "https://www.barchart.com/story/news/9157524/siri-buy-me-an-iphone-what-apples-bet-on-ai-commerce-means-for-aapl-stock?.tsrc=rss",
+      "time": "2026-12-05T18:30:02+00:00",
       "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:5fa0ca3a-f905-3ef9-bb5d-bf3d8c00d2f3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report?",
-      "summary": "The chip giant's finances are getting stronger, yet its stock is trading like the party is over.",
-      "link": "https://www.fool.com/investing/2026/12/05/down-27-in-the-past-month-is-nvidia-a-no-brainer-buy-after-its-latest-earnings-report/?.tsrc=rss",
-      "time": "2026-12-05T19:38:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:2a4af5f2-5e3e-3b8f-a403-909c0670157a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "time": "2026-12-05T19:20:16+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "macro"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:19222f24-6f4d-376f-95ed-3acf272667fe",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "3 ETFs I'm Loading Up on in 2027 and Holding for the Next 20 Years",
-      "summary": "A total market fund, a tech fund, and a Treasury bill fund each do different jobs. Here's what each might and might not do.",
-      "link": "https://www.fool.com/investing/2026/12/05/3-etfs-loading-up-on-2027-holding-for-next-20-years/?.tsrc=rss",
-      "time": "2026-12-05T19:20:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:032d5c66-508b-3689-84b8-af37a08f3e15",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "3 Dividend Stocks to Double Up Before the End of the Year",
-      "summary": "Coca-Cola, Target, and Realty Income are all safe income plays in a turbulent market.",
-      "link": "https://www.fool.com/investing/2026/12/05/3-dividend-stocks-to-double-up-before-the-end-of-the-year/?.tsrc=rss",
-      "time": "2026-12-05T19:15:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:17fd60ef-de6e-334a-86eb-04aae9a5242c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy.",
-      "summary": "When stock prices plunge, the secret isn't outsmarting the market; it's staying consistent.",
-      "link": "https://www.fool.com/investing/2026/12/05/if-the-stock-market-crashes-im-sticking-with-this-simple-investing-strategy/?.tsrc=rss",
-      "time": "2026-12-05T19:05:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:5c731607-eccb-3f6d-97be-32dd4bfaea49",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Kraft Heinz Is Down Almost 75% From Its Peak. Here's How Much $10,000 Pays in Dividends Now.",
-      "summary": "Kraft Heinz\u2019s dividend yields over 6%, but that income sits atop a shrinking business.",
-      "link": "https://www.fool.com/investing/2026/12/05/kraft-heinz-is-down-almost-75-from-its-peak-here-s-how-much-usd10-000-pays-in-dividends-now/?.tsrc=rss",
-      "time": "2026-12-05T18:35:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:182a570c-bc1b-38a1-b6f9-97cc0cc747a7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Why Cerebras Systems Stock Surged This Week",
-      "summary": "The Nvidia rally is mostly gone. Here's what it means for Cerebras investors.",
-      "link": "https://www.fool.com/coverage/market-movers/2026/12/05/why-cerebras-systems-stock-surged-this-week/?.tsrc=rss",
-      "time": "2026-12-05T18:16:12+00:00",
-      "touches": [
-        "NVDA"
+        "AAPL"
       ],
       "tags": [],
       "new": true
@@ -401,21 +655,6 @@
       "time": "2026-12-05T18:05:02+00:00",
       "touches": [
         "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:ed1bc47f-c460-3d8f-80d0-a9f1a5e3ee88",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here\u2019s the One I\u2019d Buy Today",
-      "summary": "Neither stock looks cheap.",
-      "link": "https://www.fool.com/investing/2026/12/05/spacex-and-anthropic-were-the-2-biggest-ipos-this-year-here-s-the-one-i-d-buy-today/?.tsrc=rss",
-      "time": "2026-12-05T17:50:02+00:00",
-      "touches": [
-        "NVDA"
       ],
       "tags": [],
       "new": true
@@ -468,21 +707,6 @@
       "new": true
     },
     {
-      "id": "rss:9db65df6-ea49-38aa-b68b-1b8659f607ee",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
-      "summary": "Investors have been pricing in the worst-case scenario while ignoring the bigger bullish picture and forgetting that most of the recent sociopolitical rhetoric is just noise.",
-      "link": "https://www.fool.com/investing/2026/12/05/prediction-this-consumer-stock-will-beat-the-sp-500-through-2030-heres-why-im-buying/?.tsrc=rss",
-      "time": "2026-12-05T17:20:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:18b654dd-6b4a-3c56-b55a-526882e6f10c",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -500,31 +724,16 @@
       "new": true
     },
     {
-      "id": "rss:13322b18-857a-3a01-aa89-2d5b258d226a",
+      "id": "rss:2c0d816c-2f0c-31ae-af49-e5d734ed2168",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Is OpenAI's Pain Anthropic's Gain?",
-      "summary": "AI stocks plunged on Friday on downbeat news from OpenAI, but Anthropic was a winner.",
-      "link": "https://www.fool.com/investing/2026/12/05/is-openai-s-pain-anthropic-s-gain/?.tsrc=rss",
-      "time": "2026-12-05T16:50:01+00:00",
+      "ticker": "AAPL",
+      "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don\u2019t Fully Justify the Rally.",
+      "summary": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI threats.",
+      "link": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally?.tsrc=rss",
+      "time": "2026-12-05T17:00:02+00:00",
       "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:d7fa4969-9ef6-3a82-b9cc-273ca345ec54",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Buffett Said \u201cBuy Into A Business That\u2019s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.\u201d Here\u2019s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares",
-      "summary": "Nvidia's business passes Buffett's idiot test with ease, but its leadership and controls now face a harder one. For a 62-year-old holding 1,000 shares, the real risk may be hiding in the tax bill and a Medicare lookback.",
-      "link": "https://247wallst.com/personal-finance/2026/12/05/buffett-said-buy-into-a-business-thats-doing-so-well-an-idiot-could-run-it-because-sooner-or-later-one-will-heres-what-it-means-for-a-62-year-old-trying-to-decide-what-to-do-with-1000-nvid/?.tsrc=rss",
-      "time": "2026-12-05T16:49:47+00:00",
-      "touches": [
-        "NVDA"
+        "AAPL"
       ],
       "tags": [],
       "new": true
@@ -640,83 +849,6 @@
       "new": true
     },
     {
-      "id": "rss:0f319613-0db2-36e2-92dd-6c224780a7b1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla\u2019s Robotaxi Is \u201cComing Next\u201d to Las Vegas, Where Uber Already Runs Driverless Rivals",
-      "summary": "Key TakeawaysTesla named Las Vegas, Jacksonville and Phoenix as its next robotaxi cities, a day after Motional\u2019s driverless cars went live on Uber in Las Vegas. Uber already offers two driverless fleets in Las Vegas without owning the cars, while Tesla has to win riders on its own app.",
-      "link": "https://www.tikr.com/blog/teslas-robotaxi-is-coming-next-to-las-vegas-where-uber-already-runs-driverless-rivals?ref=yahoofinance&tlnk=yf-261205-pf259g8q&.tsrc=rss",
-      "time": "2026-12-05T13:36:14+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:aab909da-c22e-328a-a0c3-7d921ac1660a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "I\u2019m morally opposed to Jensen Huang and Elon Musk \u2014 but I invest in their stocks because I like money. Am I a hypocrite?",
-      "summary": "Money and morals can be a strange combination, one that could make some wonder which should be more important to them.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/m-morally-opposed-jensen-huang-133000922.html?.tsrc=rss",
-      "time": "2026-12-05T13:30:00+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:c72d7bfc-6265-3344-9022-319e5b8e10a7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla\u2019s Megafactory Texas Builds \u201c200 Megapack 3s/Week.\u201d Here\u2019s Why That Matters for Tesla\u2019s Margins",
-      "summary": "Key TakeawaysTesla says Megafactory Texas now builds 200 Megapack 3s a week, about 50 GWh a year, more than the 46. 7 GWh of storage Tesla deployed in all of 2025.",
-      "link": "https://www.tikr.com/blog/teslas-megafactory-texas-builds-200-megapack-3s-week-heres-why-that-matters-for-teslas-margins?ref=yahoofinance&tlnk=yf-261205-f7g8vc8q&.tsrc=rss",
-      "time": "2026-12-05T13:27:32+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:9ba531b9-4419-33f4-ba3f-207b0033c1ae",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Has \u201c1.7 Million Customers\u201d Paying for FSD as China Gives a Partial Nod. Jim Chanos Isn\u2019t Impressed",
-      "summary": "Key TakeawaysTesla says 1. 7 million customers have paid for or subscribe to FSD, and China has reportedly given partial approval to its more advanced driver-assistance features.",
-      "link": "https://www.tikr.com/blog/tesla-has-1-7-million-customers-paying-for-fsd-as-china-gives-a-partial-nod-jim-chanos-isnt-impressed?ref=yahoofinance&tlnk=yf-261205-mx83j2mg&.tsrc=rss",
-      "time": "2026-12-05T13:11:14+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "regulatory"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:bbdb4620-1892-3f99-a69d-6e69b7e17d54",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Says Terafab Will Produce \u201c1 Million Wafers a Month\u201d After 2032. First Comes the Capex Bill",
-      "summary": "Key TakeawaysTesla says Terafab will make its first test chip around June 2027 at its Giga Texas fab and produce 1 million wafers a month after 2032. The spending comes first: Terafab reportedly told ASML it could need up to 100 EUV machines from 2027 to 2030, at up to $400 million each.",
-      "link": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6&.tsrc=rss",
-      "time": "2026-12-05T13:02:26+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:0c34587c-0c52-35cb-8d2e-dfe3d9f769f4",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -744,21 +876,6 @@
       "time": "2026-12-05T12:45:00+00:00",
       "touches": [
         "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:4de26936-bc6a-30bc-bad6-1df803a3a4a9",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Musk Says \u201cMemory Bandwidth Is a Constraint\u201d for Tesla\u2019s Next AI Chip. That\u2019s Good News for Micron",
-      "summary": "Key TakeawaysElon Musk said on Nov. 22 that memory bandwidth limits AI5, Tesla\u2019s next AI chip.",
-      "link": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f&.tsrc=rss",
-      "time": "2026-12-05T12:44:09+00:00",
-      "touches": [
-        "TSLA"
       ],
       "tags": [],
       "new": true
@@ -824,23 +941,6 @@
       "new": true
     },
     {
-      "id": "rss:73813709-9f2b-33d2-a47a-2aae634aa5ef",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here\u2019s What That Means for Alphabet",
-      "summary": "Key TakeawaysWaymo is in talks on an employee share sale that would value it at about $140 billion, according to Bloomberg, up from $126 billion in February. Alphabet trades at 21x forward earnings, below its five-year average, giving little credit to a majority stake worth more than $70 billion.",
-      "link": "https://www.tikr.com/blog/waymo-shareholders-may-get-to-sell-at-a-140-billion-valuation-heres-what-that-means-for-alphabet?ref=yahoofinance&tlnk=yf-261205-r3v26mwx&.tsrc=rss",
-      "time": "2026-12-05T11:05:30+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:bdaff98c-f94f-302d-a1dd-11c03da96311",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -899,40 +999,7 @@
       "link": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/?.tsrc=rss",
       "time": "2026-12-05T09:15:02+00:00",
       "touches": [
-        "AAPL",
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:9e8ff300-3403-36c4-8c5a-21ffa1892ec0",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Elon Musk agrees Bitcoin can recover from crash",
-      "summary": "The Tesla CEO signaled he thinks the cryptocurrency can bounce back, and told holders there is no immediate risk from the AI security scare.",
-      "link": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss",
-      "time": "2026-12-05T06:28:37+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:a1361f8a-f745-3f6d-82c6-f4adf73b4887",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Musk\u2019s Terafab Could Need 100 EUV Machines. ASML Sees It as \u201cToo Ambitious.\u201d Here\u2019s the Upside if It Isn\u2019t",
-      "summary": "Key TakeawaysASML (ASML) could benefit from up to $40 billion in potential equipment sales after Elon Musk\u2019s Terafab reportedly indicated it could need 100 EUV machines between 2027 and 2030. Tesla (TSLA) and SpaceX (SPCX) are behind the ambitious chipmaking venture, while reported discussions with Intel (INTC) suggest Tesla is exploring alternative manufacturing options.",
-      "link": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&tlnk=yf-261205-whp4fx3p&.tsrc=rss",
-      "time": "2026-12-05T05:19:44+00:00",
-      "touches": [
-        "TSLA"
+        "AAPL"
       ],
       "tags": [],
       "new": true
@@ -985,23 +1052,6 @@
         "CDE"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:a2e1cc73-219c-31e8-947e-cb6899d8548d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Stayed Quiet on SpaceX at Its Annual Meeting. Reports Say a Merger Could Come by Christmas",
-      "summary": "Key TakeawaysTesla gave no merger terms at its Dec. 3 annual meeting, the same day CNBC reported that the two companies aim to reach a deal before Christmas.",
-      "link": "https://www.tikr.com/blog/tesla-stayed-quiet-on-spacex-at-its-annual-meeting-reports-say-a-merger-could-come-by-christmas?ref=yahoofinance&tlnk=yf-261205-8qvvfmx8&.tsrc=rss",
-      "time": "2026-12-05T01:33:37+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "deal"
-      ],
       "new": true
     },
     {
@@ -1119,38 +1169,6 @@
       "new": true
     },
     {
-      "id": "rss:6f32936a-d942-3563-ac0c-77b3ed15fbe6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Lahontan Gold Announces Filing of Santa Fe Preliminary Economic Assessment & Technical Report",
-      "summary": "TORONTO, Dec. 04, 2026 (GLOBE NEWSWIRE) -- Lahontan Gold Corp. (TSXV:LG, OTCQB:LGCXF) (the \"Company\" or \"Lahontan\") is pleased to announce that the Company has filed on SEDAR+ an independent Technical Report and Preliminary Economic Assessment (\u201cPEA\u201d) titled \"Preliminary Economic Assessment, NI 43-101 Technical Report, Santa Fe Project,\" effective November 30, 2026, and dated December 4, 2026, for Lahontan\u2019s Santa Fe Mine gold and silver project, Santa Fe District, Mineral County, Nevada. The Te",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/lahontan-gold-announces-filing-santa-230900470.html?.tsrc=rss",
-      "time": "2026-12-04T23:09:00+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:447e08bf-ab01-3112-b0ab-517c57d1ff04",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Fitch affirms Cote d\u2019Ivoire at \u2019BB\u2019 with stable outlook on strong growth",
-      "summary": "Investing.com -- Fitch Ratings affirmed C\u00f4te d'Ivoire\u2019s Long-Term Issuer Default Ratings at 'BB' with a Stable Outlook on Friday, balancing robust macroeconomic momentum and improving regional reserves against elevated debt-servicing costs and near-term fiscal slippage. The decision underscores the West African nation's resilience amid external headwinds, even as weaker cocoa output and lower energy tax receipts weigh on its 2026 trajectory.",
-      "link": "https://finance.yahoo.com/economy/articles/fitch-affirms-cote-d-ivoire-230854084.html?.tsrc=rss",
-      "time": "2026-12-04T23:08:54+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "risk"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:77cb51a3-c2dc-3788-b534-0006350f94b0",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1174,83 +1192,6 @@
       "summary": "on what we know, what we don't, and two things worth doing about itST. LOUIS, MO / ACCESS Newswire / December 4, 2026 / Yesterday the NSA, CISA and the Office of the National Cyber Director put out a statement saying AI companies have disclosed discoveries that affect the security of some of the cryptography in use right now.",
       "link": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
       "time": "2026-12-04T22:35:00+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:2c485b9a-7e96-3d36-ac43-f3f9383e744c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Trump Says TSMC Has \u201cClose to 100% of the Market.\u201d Its $265 Billion U.S. Investment Has a Price",
-      "summary": "Key TakeawaysPresident Trump praised TSMC\u2019s $265 billion U. S.",
-      "link": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss",
-      "time": "2026-12-04T21:59:18+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:0216cc61-2a37-33ad-a29d-71cb40064e30",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-      "summary": "Anthropic is now the seventh-largest U.S.-listed company by market cap, above Tesla but below AI and rocket launch company SpaceX.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
-      "time": "2026-12-04T21:57:12+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:67cff2c5-86a5-3b7b-96ad-68c3f5af1ad3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "5 Best Fidelity ETFs to Buy Now",
-      "summary": "Fidelity is well-known for its actively managed mutual funds. The asset manager has also built a robust ETF lineup in recent years.",
-      "link": "https://www.kiplinger.com/investing/etfs/best-fidelity-etfs?.tsrc=rss",
-      "time": "2026-12-04T21:47:09+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:9f5f8b96-5a46-3d3c-b4ee-a670e41fe9b3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
-      "summary": "Nvidia\u2019s Huang admitted chips are being smuggled into China, while Su took a star turn alongside Trump onstage in Phoenix.",
-      "link": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking?.tsrc=rss",
-      "time": "2026-12-04T20:56:57+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:c73f3c79-6170-38ab-b186-4eafc81872e1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Warren Buffett's Greatest Lesson to Investors Powered His Biggest-Ever Win -- and Still Rings True Today",
-      "summary": "Following the Oracle of Omaha\u2019s passing at 96, the capital-efficiency rule behind Berkshire Hathaway\u2019s huge Apple bet still rings true in today's AI-driven market.",
-      "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-s-greatest-lesson-to-investors-powered-his-biggest-ever-win-and-still-rings-true-today/?.tsrc=rss",
-      "time": "2026-12-04T20:30:01+00:00",
       "touches": [
         "AAPL"
       ],
@@ -1380,21 +1321,6 @@
       "summary": "Is now a good time to buy gold? Nobody can tell you where gold goes next, but 20 years of history show what owning it actually feels like, and that is the better guide. SPDR Gold Shares (GLD), a fund that simply holds gold, turned $1 million into about $5.3 million over those years. It also paid you nothing along the way, and it once left buyers waiting nearly nine years below an old high. As protection, it helped in only half of the big stock market falls. If you're thinking of buying today, ab",
       "link": "https://www.trefis.com/stock/gld/articles/631283/buy-gold-now-what-1-million-in-gld-became/2026-12-04?.tsrc=rss",
       "time": "2026-12-04T11:04:57+00:00",
-      "touches": [
-        "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:fef96527-1f02-3fe7-9ec3-1baae3b5f044",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "Bank of America picks two metals to beat gold in 2027",
-      "summary": "Bullion buyers face one major hurdle next year.",
-      "link": "https://www.thestreet.com/investing/bank-of-america-copper-aluminum-beat-gold-2027?.tsrc=rss",
-      "time": "2026-12-04T01:37:00+00:00",
       "touches": [
         "GLD"
       ],
