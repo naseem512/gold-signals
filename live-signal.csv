@@ -1,2 +1,3 @@
 # id;market;mode;kind;side;timeSec;entry;sl;tp;slDist  (Naseem Trader live signals for the MT5 EA)
+XAUUSD-active-1796652000000;XAUUSD;active;signal;BUY;1796655600;3782.44992;3727.39557;3947.61298;55.05435
 XAUUSD-setup-1796646917;XAUUSD;active;trend;BUY;1796646917;3757.46997;3703.67603;3918.85180;53.79394
