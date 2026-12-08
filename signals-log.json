@@ -356,5 +356,29 @@
   "title": "XAUUSD TP1 hit (Scalp 15m)",
   "type": "tp1",
   "id": 1796671800000
+ },
+ {
+  "t": 1796688039830,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: BUY trend trade",
+  "type": "trend",
+  "side": "BUY",
+  "entry": 3779.719971,
+  "sl": 3734.953906292274,
+  "tp": 3914.0181651231783
+ },
+ {
+  "t": 1796688041422,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD: abhi SELL karein",
+  "type": "open",
+  "id": 1796684400000,
+  "side": "SELL",
+  "entry": 1442.96,
+  "sl": 1492.7497462213398,
+  "tp1": 1393.1702537786603,
+  "tp2": 1293.5907613359807
  }
 ]
