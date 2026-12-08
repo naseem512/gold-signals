@@ -1682,7 +1682,6 @@
   $('btnTook').addEventListener('click', takeTrade);
   $('smGrid').addEventListener('click', e => { const b = e.target.closest('.copy[data-copy]'); if (b) copyText($(b.dataset.copy).textContent); });
   $('btnScan').addEventListener('click', runChartScan);
-  $('platTabs').addEventListener('click', e => { const b = e.target.closest('[data-plat]'); if (b && b.dataset.plat !== settings.platform) setPlatform(b.dataset.plat); });
   $('chkMarks').addEventListener('change', () => { showMarks = $('chkMarks').checked; drawChart(); });
   // Tools tab
   { const R = rkRules(); $('rkMaxLoss').value = R.maxLoss; $('rkDayLoss').value = R.dayLoss; $('rkMaxTrades').value = R.maxTrades; $('rkMinRR').value = R.minRR; }
@@ -1760,7 +1759,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 40;
+  const APP_VERSION = 41;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
