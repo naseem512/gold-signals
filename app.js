@@ -12,6 +12,7 @@
   const settings = {
     market: store.get('nt_market', 'XAUUSD'),
     platform: store.get('nt_platform', 'mt5'),
+    broker: store.get('nt_broker', 'none'),
     mode: ['safe', 'scalp'].includes(store.get('nt_mode', 'active')) ? store.get('nt_mode', 'active') : 'active',
     balance: parseFloat(store.get('nt_balance', store.get('gs_balance', '1000'))) || 1000,
     risk: parseFloat(store.get('nt_risk', store.get('gs_risk', '1'))) || 1,
@@ -54,6 +55,25 @@
     if (!onStart && lastData) render(lastData.candles, lastData.source, lastData.offset);
   }
   const contractOdd = () => { const c = parseFloat(settings.contract); return c > 0 && (c < inst.contract / 10 || c > inst.contract * 10); };
+  const PLAT = () => PLATFORMS.byId(settings.platform).short;
+  // Platform tabs under the header: one tap switches the whole app (order card, steps, lot) to that platform.
+  function renderPlatTabs() {
+    const br = PLATFORMS.brokerById(settings.broker);
+    $('platTabs').innerHTML = PLATFORMS.PLATFORMS.map(p => {
+      const na = br.platforms.length && !br.platforms.includes(p.id) && !p.kind.startsWith('binance') && p.id !== 'other';
+      return `<button type="button" class="plat-tab${p.id === settings.platform ? ' on' : ''}${na ? ' na' : ''}" data-plat="${p.id}">${esc(p.short)}</button>`;
+    }).join('');
+    const on = $('platTabs').querySelector('.on'); if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest', inline: 'center' });
+  }
+  function setPlatform(id) {
+    settings.platform = PLATFORMS.byId(id).id; store.set('nt_platform', settings.platform);
+    if ($('setPlatform')) { $('setPlatform').value = settings.platform; $('setPlatform').dispatchEvent(new Event('change')); }
+    renderPlatTabs(); applyMarketUI();
+    if (lastData) render(lastData.candles, lastData.source, lastData.offset);
+    const br = PLATFORMS.brokerById(settings.broker), p = PLATFORMS.byId(settings.platform);
+    toast(p.short + (br.platforms.length && !br.platforms.includes(p.id) && !p.kind.startsWith('binance') && p.id !== 'other' ? ` (${br.name} par shayad nahi milta)` : ': order isi ke hisaab se'));
+  }
+
   const usdPerPoint = price => {
     const c = parseFloat(settings.contract);
     return c > 0 ? c * (inst.usdPerPoint(price) / inst.contract) : inst.usdPerPoint(price);
@@ -341,13 +361,13 @@
     $('quality').textContent = active.pending ? '⭐ Pending order' : isTrend ? '⭐⭐ Trend trade'
       : settings.mode === 'safe' ? '⭐⭐⭐ Mazboot signal' : '⭐⭐⭐ Signal';
     $('signalChip').textContent = active.pending ? 'PENDING ORDER' : isTrend ? 'TREND TRADE' : isNew ? 'NAYA SIGNAL' : active.tp1Hit ? 'TP1 HIT' : 'TRADE CHAL RAHI';
-    $('signalNote').textContent = active.pending ? `Pending order abhi MT5 mein lagayein. Price ${fmtP(active.entry)} tak aayi to ${active.side} khud khulega (${active.pendingHours} ghante valid).` : isTrend ? `Abhi market price par ${active.side} lagayein · ${MODE().tf} aur 4H trend dono ${dir > 0 ? 'upar ↑' : 'neeche ↓'}` : 'Signal: ' + fmtTime(active.time + MODE().iv) + ` (${MODE().tf} candle close)` + (active.kind === 'pullback' ? ' · Pullback entry' : active.kind === 'breakout' ? ' · Breakout entry' : '');
+    $('signalNote').textContent = active.pending ? `Pending order abhi ${PLAT()} mein lagayein. Price ${fmtP(active.entry)} tak aayi to ${active.side} khud khulega (${active.pendingHours} ghante valid).` : isTrend ? `Abhi market price par ${active.side} lagayein · ${MODE().tf} aur 4H trend dono ${dir > 0 ? 'upar ↑' : 'neeche ↓'}` : 'Signal: ' + fmtTime(active.time + MODE().iv) + ` (${MODE().tf} candle close)` + (active.kind === 'pullback' ? ' · Pullback entry' : active.kind === 'breakout' ? ' · Breakout entry' : '');
 
     const order = PLATFORMS.orderFor(settings.platform, inst, active, {
-      balance: settings.balance, riskPct: settings.risk, usdPerPoint: usdPerPoint(price), price,
+      balance: settings.balance, riskPct: settings.risk, usdPerPoint: usdPerPoint(price), price, symbol: PLATFORMS.symbolFor(settings.broker, inst),
     });
     // P/L uses the platform's size; if the market isn't on this platform, fall back to MT5 lots for the estimate.
-    const sized = order.available ? order : PLATFORMS.orderFor('mt5', inst, active, { balance: settings.balance, riskPct: settings.risk, usdPerPoint: usdPerPoint(price), price });
+    const sized = order.available ? order : PLATFORMS.orderFor('mt5', inst, active, { balance: settings.balance, riskPct: settings.risk, usdPerPoint: usdPerPoint(price), price, symbol: PLATFORMS.symbolFor(settings.broker, inst) });
     const riskUsd = sized.risk.usd;
     $('pnl').hidden = isTrend || !!active.pending;
     $('pnl').innerHTML = `Abhi: <b class="${progR >= 0 ? 'up' : 'down'}">${progR >= 0 ? '+' : ''}${fmt(progR, 2)}R</b> · ${money(progR * riskUsd)} (${esc(sized.sizeText)})`;
@@ -361,7 +381,7 @@
       cell('tp', 'Take Profit', 'qT', fmtP(active.tp2), `${pips(active.slDist * GS.CONFIG.TARGET_R)} pips · +${money(riskUsd * GS.CONFIG.TARGET_R)}`);
     if (shown) { shown.lotText = sized.sizeText; shown.riskUsd = riskUsd; }
     $('quickLine').innerHTML = `TP1 <b>${fmtP(active.tp1)}</b> par aadha band karein, phir SL entry par · Risk ${fmt(riskUsd / settings.balance * 100, 1)}% of balance`
-      + (sized.risk.tooBig ? ` <span class="bad">· 0.01 lot bhi aapke ${fmt(settings.risk, 1)}% risk se zyada hai</span>` : '')
+      + (sized.risk.tooBig ? ` <span class="bad">· sab se chhota size (${esc(sized.sizeText)}) bhi aapke ${fmt(settings.risk, 1)}% risk se zyada hai</span>` : '')
       + (contractOdd() || (sized.size > 5 && (!sized.platform || sized.platform.kind === 'mt'))
         ? `<br><span class="bad">⚠ Lot ${esc(sized.sizeText)} bahut bara lag raha hai. Settings → Advanced → <b>Contract size</b> check karein (abhi ${settings.contract || inst.contract}, ${inst.name} ka aam ${inst.contract}). Shak ho to khali chhor dein.</span>` : '');
     // Honest odds (measured 2026-12: ~1000 gold trades, 2.5y PAXG + 2.4y GC, same SL/TP rules).
@@ -388,7 +408,7 @@
     const budget = settings.balance * settings.risk / 100;
     const lotFor = (bal, pct) => Math.floor(bal * pct / 100 / (t.slDist * perLot) * 100 + 1e-9) / 100;
     const minBal = Math.ceil(per001 / (settings.risk / 100));
-    const isMt = !sized.platform || ['mt', 'ctrader', 'other'].includes(sized.platform.kind);
+    const isMt = !sized.platform || ['mt', 'ctrader', 'other', 'tv', 'dx', 'match'].includes(sized.platform.kind);
     $('lotSum').textContent = isMt ? `Lot (volume) kitna rakhein? Aapke liye: ${sized.sizeText}` : `Size kitna rakhein? Aapke liye: ${sized.sizeText}`;
     const rows = [500, 1000, 2000, 5000, 10000, 25000].map(b => {
       const l = lotFor(b, settings.risk);
@@ -495,7 +515,7 @@
     }
     v.textContent = `✅ TRADE LO · ${t.pending ? t.side + ' STOP' : t.side}`;
     v.className = 'simple-verdict ' + (t.side === 'BUY' ? 'buy' : 'sell');
-    $('smSub').textContent = t.pending ? 'MT5 mein pending order lagayein' : 'MT5 mein abhi market order lagayein' + ' · 10 mein se ~2-3 trades hi bare TP tak jaati hain, TP1 par aadha band karein';
+    $('smSub').textContent = t.pending ? PLAT() + ' mein pending order lagayein' : PLAT() + ' mein abhi market order lagayein' + ' · 10 mein se ~2-3 trades hi bare TP tak jaati hain, TP1 par aadha band karein';
     const c = (l, id, val, cls) => `<div class="${cls || ''}"><span>${l}</span><b id="${id}">${val}</b><button class="copy" data-copy="${id}" type="button">Copy</button></div>`;
     g.innerHTML = c('Entry', 'smE', fmtP(t.entry)) + c('Lot', 'smL', esc((shown.lotText || '0.01').replace(' lot', ''))) + c('Stop Loss', 'smS', fmtP(t.sl), 'sl') + c('Take Profit', 'smT', fmtP(t.tp2), 'tp');
   }
@@ -841,7 +861,7 @@
       if (changed) { jSet(all); renderJournal(null); }
     }
     const rows = liveRows(price);
-    if (!rows.length) { $('myTrades').innerHTML = '<p class="muted small-txt">Koi khuli trade nahi. MT5 mein trade lagane ke baad upar "+ Meri trade add karein" dabayein: app har 5 second batayegi ke trade profit mein hai ya loss mein, aur kitna.</p>'; return; }
+    if (!rows.length) { $('myTrades').innerHTML = '<p class="muted small-txt">Koi khuli trade nahi. ' + PLAT() + ' mein trade lagane ke baad upar "+ Meri trade add karein" dabayein: app har 5 second batayegi ke trade profit mein hai ya loss mein, aur kitna.</p>'; return; }
     $('myTrades').innerHTML = rows.map(({ j, m, dir, p, usd }) => {
       const f = n => Number(n).toFixed(m.digits);
       const bal = j.balance || settings.balance;
@@ -1087,7 +1107,7 @@
         <ol class="act-steps">
           <li><span>${a.side} zone (EMA21)</span><b class="act-val" id="acZone">${fmtP(a.zone)}</b><button class="copy" data-copy="acZone" type="button">Copy</button><small>${esc(a.where)}</small></li>
           ${a.bo != null ? `<li><span>Ya breakout level</span><b class="act-val" id="acBo">${fmtP(a.bo)}</b><button class="copy" data-copy="acBo" type="button">Copy</button><small>Tez trend mein price zone tak wapas nahi aati. Agar ${MODE().tf} candle ${a.dir > 0 ? 'is se upar' : 'is se neeche'} mazboot band ho to bhi ${a.side} signal banega.</small></li>` : ''}
-          <li><span>MT5 mein in prices par alert lagayein</span><small>Chart par right click → Alert / Trade → Alert, ya mobile mein Quotes → symbol → Alert. Zone ki price har ghante thori badalti hai.</small></li>
+          <li><span>${PLAT()} mein in prices par alert lagayein</span><small>Chart par right click → Alert / Trade → Alert, ya mobile mein Quotes → symbol → Alert. Zone ki price har ghante thori badalti hai.</small></li>
           <li><span>Jab price zone tak ${back} aur ${MODE().tf} candle ${close} band ho</span><small>Yahan "Abhi ${a.side} karein" aa jayega, SL aur TP ke saath, aur phone par alarm bhi bajega. Us se pehle khud entry na lein.</small></li>
         </ol>
         ${settings.mode === 'safe' ? '<p class="act-small">Safe mode mein signal sirf EMA cross par aata hai (bahut kam). Zyada mauqon ke liye Settings → Signal mode → Active.</p>' : ''}`;
@@ -1115,7 +1135,7 @@
       }
       const btn = side === 'BUY' ? 'Buy' : 'Sell', other = side === 'BUY' ? 'Sell' : 'Buy';
       box.innerHTML = `<details class="act-more"><summary>Step by step kaise lagayein (${esc(plat)})</summary>
-        ${t.pending ? `<p class="act-why">${inst.name} abhi ${fmtP(t.now)} par hai. Rukh ${a.dir > 0 ? 'upar ↑' : 'neeche ↓'} hai lekin price thori ${a.dir > 0 ? 'neeche' : 'upar'} chali gayi hai. Seedha ${side} ki bajaye MT5 mein ye pending order abhi laga dein: price ${fmtP(t.entry)} tak wapas aayi to ${side} khud khul jayega.</p>` : a.trend ? `<p class="act-why">${inst.name} ki abhi ki price ${fmtP(t.entry)} hai aur rukh ${a.dir > 0 ? 'upar ↑' : 'neeche ↓'} hai. Is price par ${side} lagayein:</p>` : ''}
+        ${t.pending ? `<p class="act-why">${inst.name} abhi ${fmtP(t.now)} par hai. Rukh ${a.dir > 0 ? 'upar ↑' : 'neeche ↓'} hai lekin price thori ${a.dir > 0 ? 'neeche' : 'upar'} chali gayi hai. Seedha ${side} ki bajaye ${PLAT()} mein ye pending order abhi laga dein: price ${fmtP(t.entry)} tak wapas aayi to ${side} khud khul jayega.</p>` : a.trend ? `<p class="act-why">${inst.name} ki abhi ki price ${fmtP(t.entry)} hai aur rukh ${a.dir > 0 ? 'upar ↑' : 'neeche ↓'} hai. Is price par ${side} lagayein:</p>` : ''}
         <ol class="act-steps">
           ${t.pending ? `<li><span>${esc(plat)} mein <b>Pending Order → ${btn} Stop</b></span>${val('acPx', fmtP(t.entry))}<small>Ye order ki price hai. Size: ${esc(a.order.sizeText)}. ${t.pendingHours} ghante mein na chale to delete kar dein.</small></li>` : `<li><span>${esc(plat)} mein ${inst.id} ka <b>${side}</b> order kholein</span>${val('acSize', esc(a.order.sizeText))}<small>${btn} ka button dabana hai, ${other} ka nahi.</small></li>`}
           ${steps.join('')}
@@ -1494,6 +1514,7 @@
 
   function applyMarketUI() {
     $('marketPill').textContent = inst.id + ' · ' + GS.MODES[settings.mode].name + ' · ' + PLATFORMS.byId(settings.platform).short;
+    if ($('platTabs')) renderPlatTabs();
     $('chartTf').textContent = MODE().tf;
     showCalibInfo();
     $('trendTf').textContent = MODE().tf;
@@ -1575,12 +1596,19 @@
   $('setMode').addEventListener('change', () => { modeHint(); $('marketHint').textContent = marketHintText(MARKETS.byId($('setMarket').value), $('setMode').value); });
   $('setPlatform').innerHTML = PLATFORMS.PLATFORMS.map(p => `<option value="${p.id}">${p.name}</option>`).join('');
   $('setPlatform').value = PLATFORMS.byId(settings.platform).id;
+  $('setBroker').innerHTML = PLATFORMS.BROKERS.map(b => `<option value="${b.id}">${esc(b.name)}</option>`).join('');
+  $('setBroker').value = PLATFORMS.brokerById(settings.broker).id;
   const platformHint = () => {
     const p = PLATFORMS.byId($('setPlatform').value);
     const m = MARKETS.byId($('setMarket').value);
+    const br = PLATFORMS.brokerById($('setBroker').value);
     const na = p.kind.startsWith('binance') && !PLATFORMS.BINANCE[m.id];
-    $('platformHint').innerHTML = esc(p.hint) + (na ? `<br><span class="bad">${esc(m.name)} Binance par nahi milta. Is market ke liye MT5 chunein.</span>` : '');
+    const brNa = br.platforms.length && !br.platforms.includes(p.id) && !p.kind.startsWith('binance') && p.id !== 'other';
+    $('platformHint').innerHTML = esc(p.hint) + (na ? `<br><span class="bad">${esc(m.name)} Binance par nahi milta. Is market ke liye MT5 chunein.</span>` : '')
+      + (br.id !== 'none' ? `<br>${esc(br.name)}: ${br.platforms.map(id => PLATFORMS.byId(id).short).join(', ')} · Gold ka naam <b>${br.gold.map(esc).join(' / ')}</b>${br.note ? ' · ' + esc(br.note) : ''} <small>(apne Market Watch mein confirm karein)</small>` : '')
+      + (brNa ? `<br><span class="bad">${esc(br.name)} par ${esc(p.short)} aam taur par nahi hota.</span>` : '');
   };
+  $('setBroker').addEventListener('change', platformHint);
   platformHint();
   $('setPlatform').addEventListener('change', platformHint);
   $('setBalance').value = settings.balance;
@@ -1601,6 +1629,7 @@
     const changedMarket = settings.market !== $('setMarket').value;
     settings.market = $('setMarket').value;
     settings.platform = $('setPlatform').value;
+    settings.broker = $('setBroker').value; store.set('nt_broker', settings.broker);
     const changedMode = settings.mode !== $('setMode').value;
     const changedTf = GS.modeOf(settings.mode).tf !== GS.modeOf($('setMode').value).tf;
     settings.mode = ['safe', 'scalp'].includes($('setMode').value) ? $('setMode').value : 'active';
@@ -1653,6 +1682,7 @@
   $('btnTook').addEventListener('click', takeTrade);
   $('smGrid').addEventListener('click', e => { const b = e.target.closest('.copy[data-copy]'); if (b) copyText($(b.dataset.copy).textContent); });
   $('btnScan').addEventListener('click', runChartScan);
+  $('platTabs').addEventListener('click', e => { const b = e.target.closest('[data-plat]'); if (b && b.dataset.plat !== settings.platform) setPlatform(b.dataset.plat); });
   $('chkMarks').addEventListener('change', () => { showMarks = $('chkMarks').checked; drawChart(); });
   // Tools tab
   { const R = rkRules(); $('rkMaxLoss').value = R.maxLoss; $('rkDayLoss').value = R.dayLoss; $('rkMaxTrades').value = R.maxTrades; $('rkMinRR').value = R.minRR; }
@@ -1730,7 +1760,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 39;
+  const APP_VERSION = 40;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;

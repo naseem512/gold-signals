@@ -522,3 +522,16 @@ test('Chart scanner: known pattern keys only, and no repaint', () => {
   }
   assert.ok(n > 20);
 });
+
+test('Brokers: gold symbol per broker reaches the steps; futures sizes MGC contracts', () => {
+  assert.equal(P.symbolFor('exness', gold), 'XAUUSDm');
+  assert.equal(P.symbolFor('xm', gold), 'GOLD');
+  assert.equal(P.symbolFor('exness', M.byId('EURUSD')), 'EURUSD');
+  assert.equal(P.symbolFor('nope', gold), 'XAUUSD');
+  const o = P.orderFor('mt5', gold, buy, { ...acct, symbol: 'XAUUSDm' });
+  assert.match(o.steps[0], /XAUUSDm/);
+  const f = P.orderFor('ninjatrader', gold, buy, { ...acct, balance: 10000 }); // $100 / ($10 x $10) = 1 MGC
+  assert.equal(f.size, 1); near(f.risk.usd, 100);
+  assert.equal(P.orderFor('ninjatrader', M.byId('EURUSD'), buy, acct).available, false);
+  for (const b of P.BROKERS) for (const id of b.platforms) assert.ok(P.PLATFORMS.some(p => p.id === id), b.id + ' ' + id);
+});
