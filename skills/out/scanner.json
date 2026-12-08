@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-08T05:00:18Z",
+  "created_at": "2026-12-08T18:20:02Z",
   "mode": "daily",
   "as_of": "2026-12-07 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 650.6,
       "close_date": "2026-12-07",
       "rsi": 55.4,
-      "volume": 15720058
+      "volume": 10372336
     },
     {
       "symbol": "MSFT",
@@ -31,7 +31,7 @@
       "price": 458.57,
       "close_date": "2026-12-07",
       "rsi": 32.4,
-      "volume": 21706517
+      "volume": 11235794
     }
   ],
   "counts": {
@@ -42,5 +42,5 @@
     "scanned": 17,
     "hits": 2
   },
-  "seconds": 0.1
+  "seconds": 0.3
 }
