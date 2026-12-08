@@ -1,5 +1,41 @@
 [
   {
+    "doc_id": "20037961",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Kelly",
+    "first": "Mike",
+    "name": "Hon. Mike Kelly",
+    "district": "PA16",
+    "year": 2026,
+    "filed": "2026-12-04",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
+  },
+  {
+    "doc_id": "20037960",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Doggett",
+    "first": "Lloyd",
+    "name": "Hon. Lloyd Doggett",
+    "district": "TX37",
+    "year": 2026,
+    "filed": "2026-12-04",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+  },
+  {
+    "doc_id": "20035057",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Steube",
+    "first": "Greg",
+    "name": "Hon. Greg Steube",
+    "district": "FL17",
+    "year": 2026,
+    "filed": "2026-12-04",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+  },
+  {
     "doc_id": "20037958",
     "type": "P",
     "type_name": "Periodic Transaction Report",
