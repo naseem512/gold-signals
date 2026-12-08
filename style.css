@@ -415,3 +415,5 @@ a.res { text-decoration: none; }
 .simple-verdict { font-size: 30px; font-weight: 900; text-align: center; padding: 14px 0 4px; }
 .simple-verdict.buy { color: var(--buy); } .simple-verdict.sell { color: var(--sell); } .simple-verdict.no { color: var(--wait); }
 .simple-sub { text-align: center; color: var(--muted); margin-bottom: 4px; }
+
+.truth { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: rgba(255,193,7,.08); border: 1px solid rgba(255,193,7,.35); font-size: 12px; line-height: 1.45; color: var(--text); }

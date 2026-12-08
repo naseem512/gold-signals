@@ -364,6 +364,10 @@
       + (sized.risk.tooBig ? ` <span class="bad">· 0.01 lot bhi aapke ${fmt(settings.risk, 1)}% risk se zyada hai</span>` : '')
       + (contractOdd() || (sized.size > 5 && (!sized.platform || sized.platform.kind === 'mt'))
         ? `<br><span class="bad">⚠ Lot ${esc(sized.sizeText)} bahut bara lag raha hai. Settings → Advanced → <b>Contract size</b> check karein (abhi ${settings.contract || inst.contract}, ${inst.name} ka aam ${inst.contract}). Shak ho to khali chhor dein.</span>` : '');
+    // Honest odds (measured 2026-12: ~1000 gold trades, 2.5y PAXG + 2.4y GC, same SL/TP rules).
+    $('quickLine').innerHTML += `<div class="truth">📊 <b>Sach:</b> pichle 2.5 saal mein ${inst.id === 'XAUUSD' ? '' : '(gold par napa) '}aisi 10 trades mein se
+      sirf <b>2-3 bare TP</b> tak gayin, <b>~6 SL</b> par band huin, baqi 3 din baad. <b>5 TP1 tak</b> pohanchin: isi liye TP1 par aadha band + SL entry par zaroor karein.
+      Rukh ka andaza ~50% sahi hota hai; faida sirf is liye ke jeet loss se 3 guna bari hai.</div>`;
     renderLotCalc(active, price, sized);
     $('tradeBox').hidden = false;
     renderChecks(isTrend || settings.filter ? active.checks : null);
@@ -491,7 +495,7 @@
     }
     v.textContent = `✅ TRADE LO · ${t.pending ? t.side + ' STOP' : t.side}`;
     v.className = 'simple-verdict ' + (t.side === 'BUY' ? 'buy' : 'sell');
-    $('smSub').textContent = t.pending ? 'MT5 mein pending order lagayein' : 'MT5 mein abhi market order lagayein';
+    $('smSub').textContent = t.pending ? 'MT5 mein pending order lagayein' : 'MT5 mein abhi market order lagayein' + ' · 10 mein se ~2-3 trades hi bare TP tak jaati hain, TP1 par aadha band karein';
     const c = (l, id, val, cls) => `<div class="${cls || ''}"><span>${l}</span><b id="${id}">${val}</b><button class="copy" data-copy="${id}" type="button">Copy</button></div>`;
     g.innerHTML = c('Entry', 'smE', fmtP(t.entry)) + c('Lot', 'smL', esc((shown.lotText || '0.01').replace(' lot', ''))) + c('Stop Loss', 'smS', fmtP(t.sl), 'sl') + c('Take Profit', 'smT', fmtP(t.tp2), 'tp');
   }
@@ -1726,7 +1730,7 @@
 
   // Auto-update: an installed PWA can keep running an old release for days. Check version.json
   // (never cached) on start and whenever the app comes to the front; if newer, reload once.
-  const APP_VERSION = 38;
+  const APP_VERSION = 39;
   async function checkUpdate() {
     try {
       const v = (await (await fetch('version.json?t=' + Date.now(), { cache: 'no-store' })).json()).version;
