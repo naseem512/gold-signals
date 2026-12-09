@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-08T18:20:02Z",
+  "created_at": "2026-12-09T04:46:39Z",
   "mode": "daily",
-  "as_of": "2026-12-07 close",
+  "as_of": "2026-12-08 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,24 +14,34 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
+      "symbol": "AAPL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 354.05,
+      "close_date": "2026-12-08",
+      "rsi": 55.8,
+      "volume": 37178375
+    },
+    {
       "symbol": "META",
       "setups": [
         "breakout_20d"
       ],
-      "price": 650.6,
-      "close_date": "2026-12-07",
-      "rsi": 55.4,
-      "volume": 10372336
+      "price": 660.62,
+      "close_date": "2026-12-08",
+      "rsi": 57.5,
+      "volume": 16800672
     },
     {
-      "symbol": "MSFT",
+      "symbol": "AMZN",
       "setups": [
-        "oversold_bounce"
+        "reclaim_ma20"
       ],
-      "price": 458.57,
-      "close_date": "2026-12-07",
-      "rsi": 32.4,
-      "volume": 11235794
+      "price": 259.43,
+      "close_date": "2026-12-08",
+      "rsi": 51.8,
+      "volume": 30869670
     }
   ],
   "counts": {
@@ -40,7 +50,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 2
+    "hits": 3
   },
-  "seconds": 0.3
+  "seconds": 0.1
 }
