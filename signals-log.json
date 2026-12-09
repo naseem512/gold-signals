@@ -467,5 +467,15 @@
   "id": 1796684400000,
   "exit": "sl",
   "r": -1.024
+ },
+ {
+  "t": 1796843724559,
+  "market": "XAUUSD",
+  "mode": "scalp",
+  "title": "XAUUSD SL hit (Scalp 15m)",
+  "type": "close",
+  "id": 1796816700000,
+  "exit": "sl",
+  "r": -1.029
  }
 ]
