@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-09T04:46:39Z",
+  "created_at": "2026-12-09T20:53:23Z",
   "mode": "daily",
   "as_of": "2026-12-08 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 354.05,
       "close_date": "2026-12-08",
       "rsi": 55.8,
-      "volume": 37178375
+      "volume": 17974306
     },
     {
       "symbol": "META",
@@ -31,7 +31,7 @@
       "price": 660.62,
       "close_date": "2026-12-08",
       "rsi": 57.5,
-      "volume": 16800672
+      "volume": 8619678
     },
     {
       "symbol": "AMZN",
@@ -41,7 +41,7 @@
       "price": 259.43,
       "close_date": "2026-12-08",
       "rsi": 51.8,
-      "volume": 30869670
+      "volume": 20258269
     }
   ],
   "counts": {
@@ -52,5 +52,5 @@
     "scanned": 17,
     "hits": 3
   },
-  "seconds": 0.1
+  "seconds": 0.2
 }
