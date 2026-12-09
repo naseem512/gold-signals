@@ -449,5 +449,23 @@
   "sl": 3761.121241288708,
   "tp1": 3795.198622711292,
   "tp2": 3829.276004133876
+ },
+ {
+  "t": 1796828443119,
+  "market": "XAUUSD",
+  "mode": "scalp",
+  "title": "XAUUSD TP1 hit (Scalp 15m)",
+  "type": "tp1",
+  "id": 1796816700000
+ },
+ {
+  "t": 1796828444702,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD SL hit",
+  "type": "close",
+  "id": 1796684400000,
+  "exit": "sl",
+  "r": -1.024
  }
 ]
