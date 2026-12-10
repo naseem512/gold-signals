@@ -599,5 +599,15 @@
   "title": "XAUUSD TP1 hit (Scalp 15m)",
   "type": "tp1",
   "id": 1796907600000
+ },
+ {
+  "t": 1796913925947,
+  "market": "XAUUSD",
+  "mode": "scalp",
+  "title": "XAUUSD SL hit (Scalp 15m)",
+  "type": "close",
+  "id": 1796907600000,
+  "exit": "sl",
+  "r": -1.021
  }
 ]
