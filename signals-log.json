@@ -609,5 +609,15 @@
   "id": 1796907600000,
   "exit": "sl",
   "r": -1.021
+ },
+ {
+  "t": 1796925639475,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD SL hit",
+  "type": "close",
+  "id": 1796875200000,
+  "exit": "sl",
+  "r": -1.008
  }
 ]
