@@ -521,5 +521,16 @@
   "entry": 3831.120117,
   "sl": 3767.995840166467,
   "tp": 4020.4929475005974
+ },
+ {
+  "t": 1796865323250,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: BUY STOP order setup",
+  "type": "pending",
+  "side": "BUY",
+  "entry": 3814.267510708517,
+  "sl": 3752.677110791665,
+  "tp": 3999.038710459072
  }
 ]
