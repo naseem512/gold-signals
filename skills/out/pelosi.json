@@ -1,5 +1,41 @@
 [
   {
+    "doc_id": "9116437",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Khanna",
+    "first": "Rohit",
+    "name": "Hon. Rohit Khanna",
+    "district": "CA17",
+    "year": 2026,
+    "filed": "2026-12-10",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
+  },
+  {
+    "doc_id": "20038015",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Taylor",
+    "first": "David J.",
+    "name": "Hon. David J. Taylor",
+    "district": "OH02",
+    "year": 2026,
+    "filed": "2026-12-10",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+  },
+  {
+    "doc_id": "20036867",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Auchincloss",
+    "first": "Jake",
+    "name": "Hon. Jake Auchincloss",
+    "district": "MA04",
+    "year": 2026,
+    "filed": "2026-12-10",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf"
+  },
+  {
     "doc_id": "20037975",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -682,41 +718,5 @@
     "year": 2026,
     "filed": "2026-11-03",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf"
-  },
-  {
-    "doc_id": "20035751",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Wagner",
-    "first": "Ann",
-    "name": "Hon. Ann Wagner",
-    "district": "MO02",
-    "year": 2026,
-    "filed": "2026-11-02",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035751.pdf"
-  },
-  {
-    "doc_id": "20035743",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Beyer",
-    "first": "Donald Sternoff",
-    "name": "Hon. Donald Sternoff Beyer Jr",
-    "district": "VA08",
-    "year": 2026,
-    "filed": "2026-11-01",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf"
-  },
-  {
-    "doc_id": "20035484",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "McGuire",
-    "first": "John J Mr",
-    "name": "Hon. John J Mr McGuire III",
-    "district": "VA05",
-    "year": 2026,
-    "filed": "2026-11-01",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf"
   }
 ]
