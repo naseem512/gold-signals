@@ -1,60 +1,32 @@
 {
  "events": [
   {
-   "t": 1796842800000,
-   "title": "Federal Funds Rate",
-   "country": "USD",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "t": 1796842800000,
-   "title": "FOMC Economic Projections",
-   "country": "USD",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796842800000,
-   "title": "FOMC Statement",
-   "country": "USD",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796844600000,
-   "title": "FOMC Press Conference",
-   "country": "USD",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "t": 1796909400000,
-   "title": "Core CPI m/m",
+   "t": 1797341400000,
+   "title": "Core PPI m/m",
    "country": "USD",
    "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "t": 1796909400000,
-   "title": "Core CPI y/y",
+   "t": 1797341400000,
+   "title": "PPI m/m",
    "country": "USD",
-   "forecast": "2.9%",
-   "previous": "2.6%"
+   "forecast": "-0.2%",
+   "previous": "0.3%"
   },
   {
-   "t": 1796909400000,
-   "title": "CPI m/m",
+   "t": 1797427800000,
+   "title": "Core Retail Sales m/m",
    "country": "USD",
    "forecast": "-0.1%",
-   "previous": "0.4%"
+   "previous": "0.6%"
   },
   {
-   "t": 1796909400000,
-   "title": "CPI y/y",
+   "t": 1797427800000,
+   "title": "Retail Sales m/m",
    "country": "USD",
-   "forecast": "3.7%",
-   "previous": "3.7%"
+   "forecast": "0.0%",
+   "previous": "0.2%"
   }
  ]
 }
