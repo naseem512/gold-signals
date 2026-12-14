@@ -1,2 +1,3 @@
 # id;market;mode;kind;side;timeSec;entry;sl;tp;slDist  (Naseem Trader live signals for the MT5 EA)
 BTCUSD-active-1797202800000;BTCUSD;active;signal;SELL;1797206400;47601.21000;48419.51227;45146.30320;818.30227
+XAUUSD-setup-1797221722;XAUUSD;active;trend;SELL;1797221722;3704.93994;3751.57776;3565.02650;46.63781
