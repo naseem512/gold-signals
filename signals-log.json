@@ -775,5 +775,13 @@
   "title": "BTCUSD TP1 hit",
   "type": "tp1",
   "id": 1797202800000
+ },
+ {
+  "t": 1797271237156,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD TP1 hit",
+  "type": "tp1",
+  "id": 1797231600000
  }
 ]
