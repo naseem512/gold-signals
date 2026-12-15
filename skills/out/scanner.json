@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-14T13:59:32Z",
+  "created_at": "2026-12-15T11:25:32Z",
   "mode": "daily",
-  "as_of": "2026-12-11 close",
+  "as_of": "2026-12-14 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,54 +14,14 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "META",
+      "symbol": "MSFT",
       "setups": [
-        "breakout_20d"
+        "oversold"
       ],
-      "price": 687.34,
-      "close_date": "2026-12-11",
-      "rsi": 62.5,
-      "volume": 22297686
-    },
-    {
-      "symbol": "GLD",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 340.79,
-      "close_date": "2026-12-11",
-      "rsi": 45.3,
-      "volume": 7023596
-    },
-    {
-      "symbol": "CDE",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 12.67,
-      "close_date": "2026-12-11",
-      "rsi": 44.1,
-      "volume": 29865947
-    },
-    {
-      "symbol": "IAU",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 69.88,
-      "close_date": "2026-12-11",
-      "rsi": 45.3,
-      "volume": 4778245
-    },
-    {
-      "symbol": "RGLD",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 260.77,
-      "close_date": "2026-12-11",
-      "rsi": 54.9,
-      "volume": 748244
+      "price": 428.19,
+      "close_date": "2026-12-14",
+      "rsi": 29.1,
+      "volume": 25730043
     }
   ],
   "counts": {
@@ -70,7 +30,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 5
+    "hits": 1
   },
   "seconds": 0.2
 }
