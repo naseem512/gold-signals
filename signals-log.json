@@ -803,5 +803,16 @@
   "id": 1797226200000,
   "exit": "tp",
   "r": 2.971
+ },
+ {
+  "t": 1797292840661,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: SELL trend trade",
+  "type": "trend",
+  "side": "SELL",
+  "entry": 3664.590088,
+  "sl": 3702.047417924956,
+  "tp": 3552.218098225132
  }
 ]
