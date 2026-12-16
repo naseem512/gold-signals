@@ -884,5 +884,42 @@
   "id": 1797369300000,
   "exit": "sl",
   "r": -1.03
+ },
+ {
+  "t": 1797379228348,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: SELL trend trade",
+  "type": "trend",
+  "side": "SELL",
+  "entry": 3696.800049,
+  "sl": 3733.550752929357,
+  "tp": 3586.547937211929
+ },
+ {
+  "t": 1797379229903,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD: abhi SELL karein",
+  "type": "open",
+  "id": 1797375600000,
+  "side": "SELL",
+  "entry": 1381.24,
+  "sl": 1422.2991404854045,
+  "tp1": 1340.1808595145956,
+  "tp2": 1258.0625785437865
+ },
+ {
+  "t": 1797379229974,
+  "market": "ETHUSD",
+  "mode": "safe",
+  "title": "ETHUSD: abhi SELL karein (Safe)",
+  "type": "open",
+  "id": 1797375600000,
+  "side": "SELL",
+  "entry": 1381.24,
+  "sl": 1422.2991404854045,
+  "tp1": 1340.1808595145956,
+  "tp2": 1258.0625785437865
  }
 ]
