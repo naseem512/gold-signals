@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-16T05:55:43Z",
+  "created_at": "2026-12-16T17:12:09Z",
   "mode": "daily",
-  "as_of": "2026-12-14 close",
+  "as_of": "2026-12-15 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,14 +14,34 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
+      "symbol": "NVDA",
+      "setups": [
+        "oversold"
+      ],
+      "price": 119.22,
+      "close_date": "2026-12-15",
+      "rsi": 29.6,
+      "volume": 147626577
+    },
+    {
       "symbol": "MSFT",
       "setups": [
         "oversold"
       ],
-      "price": 428.19,
-      "close_date": "2026-12-14",
-      "rsi": 29.2,
-      "volume": 30524685
+      "price": 422.28,
+      "close_date": "2026-12-15",
+      "rsi": 27.9,
+      "volume": 10965038
+    },
+    {
+      "symbol": "GLD",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 339.13,
+      "close_date": "2026-12-15",
+      "rsi": 45.0,
+      "volume": 3694287
     },
     {
       "symbol": "GC=F",
@@ -31,7 +51,17 @@
       "price": 3738.1,
       "close_date": "2026-12-15",
       "rsi": 45.4,
-      "volume": 19603
+      "volume": 92218
+    },
+    {
+      "symbol": "IAU",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 69.57,
+      "close_date": "2026-12-15",
+      "rsi": 45.1,
+      "volume": 2916736
     }
   ],
   "counts": {
@@ -40,7 +70,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 2
+    "hits": 5
   },
-  "seconds": 0.1
+  "seconds": 0.3
 }
