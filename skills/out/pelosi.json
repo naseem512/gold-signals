@@ -1,5 +1,41 @@
 [
   {
+    "doc_id": "20038041",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Yakym",
+    "first": "Rudy C.",
+    "name": "Hon. Rudy C. Yakym III",
+    "district": "IN02",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf"
+  },
+  {
+    "doc_id": "20037982",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "DelBene",
+    "first": "Suzan K.",
+    "name": "Hon. Suzan K. DelBene",
+    "district": "WA01",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf"
+  },
+  {
+    "doc_id": "20037936",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Jackson",
+    "first": "Jonathan",
+    "name": "Hon. Jonathan Jackson",
+    "district": "IL01",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+  },
+  {
     "doc_id": "20037991",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -682,41 +718,5 @@
     "year": 2026,
     "filed": "2026-11-05",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
-  },
-  {
-    "doc_id": "20035770",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Gottheimer",
-    "first": "Josh",
-    "name": "Hon. Josh Gottheimer",
-    "district": "NJ05",
-    "year": 2026,
-    "filed": "2026-11-05",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf"
-  },
-  {
-    "doc_id": "20035662",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Meuser",
-    "first": "Daniel",
-    "name": "Hon. Daniel Meuser",
-    "district": "PA09",
-    "year": 2026,
-    "filed": "2026-11-05",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
-  },
-  {
-    "doc_id": "20035765",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Kelly",
-    "first": "Mike",
-    "name": "Hon. Mike Kelly",
-    "district": "PA16",
-    "year": 2026,
-    "filed": "2026-11-04",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035765.pdf"
   }
 ]
