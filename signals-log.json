@@ -1009,5 +1009,15 @@
   "entry": 3661.5747818636073,
   "sl": 3698.517646215388,
   "tp": 3550.746188808265
+ },
+ {
+  "t": 1797494429752,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD 72 ghante poore, trade band",
+  "type": "close",
+  "id": 1797231600000,
+  "exit": "time",
+  "r": 0.438
  }
 ]
