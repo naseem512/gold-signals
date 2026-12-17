@@ -1019,5 +1019,25 @@
   "id": 1797231600000,
   "exit": "time",
   "r": 0.438
+ },
+ {
+  "t": 1797505231030,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD SL hit",
+  "type": "close",
+  "id": 1797375600000,
+  "exit": "sl",
+  "r": -1.029
+ },
+ {
+  "t": 1797505231072,
+  "market": "ETHUSD",
+  "mode": "safe",
+  "title": "ETHUSD SL hit (Safe)",
+  "type": "close",
+  "id": 1797375600000,
+  "exit": "sl",
+  "r": -1.029
  }
 ]
