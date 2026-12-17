@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-17T12:59:15Z",
+  "created_at": "2026-12-17T18:59:46Z",
   "mode": "daily",
   "as_of": "2026-12-16 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 123.28,
       "close_date": "2026-12-16",
       "rsi": 33.0,
-      "volume": 304905155
+      "volume": 249959101
     },
     {
       "symbol": "AMD",
@@ -31,7 +31,7 @@
       "price": 454.45,
       "close_date": "2026-12-16",
       "rsi": 49.7,
-      "volume": 30016085
+      "volume": 17737582
     },
     {
       "symbol": "MSFT",
@@ -42,7 +42,7 @@
       "price": 422.29,
       "close_date": "2026-12-16",
       "rsi": 27.8,
-      "volume": 30847529
+      "volume": 17211169
     },
     {
       "symbol": "GDX",
@@ -52,7 +52,7 @@
       "price": 75.78,
       "close_date": "2026-12-16",
       "rsi": 43.0,
-      "volume": 18502388
+      "volume": 12666359
     },
     {
       "symbol": "CDE",
@@ -62,7 +62,7 @@
       "price": 12.1,
       "close_date": "2026-12-16",
       "rsi": 39.8,
-      "volume": 16375564
+      "volume": 6654659
     },
     {
       "symbol": "RGLD",
@@ -72,7 +72,7 @@
       "price": 251.66,
       "close_date": "2026-12-16",
       "rsi": 48.7,
-      "volume": 515010
+      "volume": 191476
     }
   ],
   "counts": {

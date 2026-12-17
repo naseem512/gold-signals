@@ -1,5 +1,41 @@
 [
   {
+    "doc_id": "20038024",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Peters",
+    "first": "Scott H.",
+    "name": "Hon. Scott H. Peters",
+    "district": "CA50",
+    "year": 2026,
+    "filed": "2026-12-16",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+  },
+  {
+    "doc_id": "20037968",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Messmer",
+    "first": "Mark",
+    "name": "Hon. Mark Messmer",
+    "district": "IN08",
+    "year": 2026,
+    "filed": "2026-12-16",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
+  },
+  {
+    "doc_id": "20021826",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Meng",
+    "first": "Grace",
+    "name": "Hon. Grace Meng",
+    "district": "NY06",
+    "year": 2026,
+    "filed": "2026-12-16",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
+  {
     "doc_id": "20038054",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -682,41 +718,5 @@
     "year": 2026,
     "filed": "2026-11-10",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
-  },
-  {
-    "doc_id": "20035014",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Suozzi",
-    "first": "Thomas",
-    "name": "Hon. Thomas Suozzi",
-    "district": "NY03",
-    "year": 2026,
-    "filed": "2026-11-09",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf"
-  },
-  {
-    "doc_id": "20024921",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Kustoff",
-    "first": "David",
-    "name": "Hon. David Kustoff",
-    "district": "TN08",
-    "year": 2026,
-    "filed": "2026-11-09",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf"
-  },
-  {
-    "doc_id": "20035780",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Pelosi",
-    "first": "Nancy",
-    "name": "Hon. Nancy Pelosi",
-    "district": "CA11",
-    "year": 2026,
-    "filed": "2026-11-06",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf"
   }
 ]
