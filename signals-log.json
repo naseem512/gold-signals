@@ -1062,5 +1062,15 @@
   "id": 1797505200000,
   "exit": "sl",
   "r": -1.035
+ },
+ {
+  "t": 1797534027112,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD SL hit",
+  "type": "close",
+  "id": 1797343200000,
+  "exit": "sl",
+  "r": -1.011
  }
 ]
