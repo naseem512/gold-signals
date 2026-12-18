@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-18T18:53:02Z",
+  "created_at": "2026-12-18T23:41:44Z",
   "mode": "daily",
-  "as_of": "2026-12-17 close",
+  "as_of": "2026-12-18 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,94 +14,74 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "SPY",
+      "symbol": "NVDA",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 719.14,
-      "close_date": "2026-12-17",
-      "rsi": 48.0,
-      "volume": 50320341
+      "price": 141.22,
+      "close_date": "2026-12-18",
+      "rsi": 46.1,
+      "volume": 375444553
     },
     {
       "symbol": "QQQ",
       "setups": [
-        "reclaim_ma20"
+        "breakout_20d"
       ],
-      "price": 667.39,
-      "close_date": "2026-12-17",
-      "rsi": 53.4,
-      "volume": 37123829
+      "price": 677.9,
+      "close_date": "2026-12-18",
+      "rsi": 56.1,
+      "volume": 62632139
     },
     {
       "symbol": "AMZN",
       "setups": [
-        "reclaim_ma20"
+        "breakout_20d"
       ],
-      "price": 259.43,
-      "close_date": "2026-12-17",
-      "rsi": 53.3,
-      "volume": 31892213
+      "price": 264.38,
+      "close_date": "2026-12-18",
+      "rsi": 57.0,
+      "volume": 89533887
     },
     {
-      "symbol": "MSFT",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 439.2,
-      "close_date": "2026-12-17",
-      "rsi": 37.2,
-      "volume": 17404269
-    },
-    {
-      "symbol": "GOOGL",
+      "symbol": "TSLA",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 279.92,
-      "close_date": "2026-12-17",
-      "rsi": 47.6,
-      "volume": 19940090
+      "price": 393.33,
+      "close_date": "2026-12-18",
+      "rsi": 55.3,
+      "volume": 57128895
+    },
+    {
+      "symbol": "AMD",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 512.84,
+      "close_date": "2026-12-18",
+      "rsi": 57.5,
+      "volume": 34842057
     },
     {
       "symbol": "META",
       "setups": [
         "breakout_20d"
       ],
-      "price": 703.8,
-      "close_date": "2026-12-17",
-      "rsi": 63.4,
-      "volume": 7631977
+      "price": 712.46,
+      "close_date": "2026-12-18",
+      "rsi": 64.5,
+      "volume": 19636729
     },
     {
-      "symbol": "GLD",
+      "symbol": "CDE",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 339.19,
-      "close_date": "2026-12-17",
-      "rsi": 45.6,
-      "volume": 6770168
-    },
-    {
-      "symbol": "GC=F",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 3734.6,
-      "close_date": "2026-12-17",
-      "rsi": 46.7,
-      "volume": 94229
-    },
-    {
-      "symbol": "IAU",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 69.57,
-      "close_date": "2026-12-17",
-      "rsi": 45.6,
-      "volume": 3649746
+      "price": 12.6,
+      "close_date": "2026-12-18",
+      "rsi": 45.2,
+      "volume": 75270762
     }
   ],
   "counts": {
@@ -110,7 +90,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 9
+    "hits": 7
   },
-  "seconds": 0.2
+  "seconds": 0.1
 }
