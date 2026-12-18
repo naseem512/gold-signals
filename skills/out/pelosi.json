@@ -1,5 +1,29 @@
 [
   {
+    "doc_id": "20038047",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Kean",
+    "first": "Thomas H.",
+    "name": "Hon. Thomas H. Kean Jr",
+    "district": "NJ07",
+    "year": 2026,
+    "filed": "2026-12-17",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
+  {
+    "doc_id": "20038013",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Cohen",
+    "first": "Steve",
+    "name": "Hon. Steve Cohen",
+    "district": "TN09",
+    "year": 2026,
+    "filed": "2026-12-17",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+  },
+  {
     "doc_id": "20038024",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -694,29 +718,5 @@
     "year": 2026,
     "filed": "2026-11-10",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116403.pdf"
-  },
-  {
-    "doc_id": "20035806",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Johnson",
-    "first": "Julie",
-    "name": "Hon. Julie Johnson",
-    "district": "TX32",
-    "year": 2026,
-    "filed": "2026-11-10",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035806.pdf"
-  },
-  {
-    "doc_id": "20035788",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Cisneros",
-    "first": "Gilbert",
-    "name": "Hon. Gilbert Cisneros",
-    "district": "CA31",
-    "year": 2026,
-    "filed": "2026-11-10",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
   }
 ]

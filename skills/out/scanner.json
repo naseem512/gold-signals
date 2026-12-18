@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-18T12:41:23Z",
+  "created_at": "2026-12-18T18:53:02Z",
   "mode": "daily",
   "as_of": "2026-12-17 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 719.14,
       "close_date": "2026-12-17",
       "rsi": 48.0,
-      "volume": 74581650
+      "volume": 50320341
     },
     {
       "symbol": "QQQ",
@@ -31,17 +31,7 @@
       "price": 667.39,
       "close_date": "2026-12-17",
       "rsi": 53.4,
-      "volume": 58032734
-    },
-    {
-      "symbol": "MSFT",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 439.2,
-      "close_date": "2026-12-17",
-      "rsi": 37.2,
-      "volume": 35083352
+      "volume": 37123829
     },
     {
       "symbol": "AMZN",
@@ -51,17 +41,17 @@
       "price": 259.43,
       "close_date": "2026-12-17",
       "rsi": 53.3,
-      "volume": 47356451
+      "volume": 31892213
     },
     {
-      "symbol": "META",
+      "symbol": "MSFT",
       "setups": [
-        "breakout_20d"
+        "oversold_bounce"
       ],
-      "price": 703.8,
+      "price": 439.2,
       "close_date": "2026-12-17",
-      "rsi": 63.4,
-      "volume": 16946790
+      "rsi": 37.2,
+      "volume": 17404269
     },
     {
       "symbol": "GOOGL",
@@ -71,7 +61,17 @@
       "price": 279.92,
       "close_date": "2026-12-17",
       "rsi": 47.6,
-      "volume": 35127656
+      "volume": 19940090
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 703.8,
+      "close_date": "2026-12-17",
+      "rsi": 63.4,
+      "volume": 7631977
     },
     {
       "symbol": "GLD",
@@ -81,17 +81,7 @@
       "price": 339.19,
       "close_date": "2026-12-17",
       "rsi": 45.6,
-      "volume": 7484725
-    },
-    {
-      "symbol": "IAU",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 69.57,
-      "close_date": "2026-12-17",
-      "rsi": 45.6,
-      "volume": 5350580
+      "volume": 6770168
     },
     {
       "symbol": "GC=F",
@@ -101,7 +91,17 @@
       "price": 3734.6,
       "close_date": "2026-12-17",
       "rsi": 46.7,
-      "volume": 46296
+      "volume": 94229
+    },
+    {
+      "symbol": "IAU",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 69.57,
+      "close_date": "2026-12-17",
+      "rsi": 45.6,
+      "volume": 3649746
     }
   ],
   "counts": {
@@ -112,5 +112,5 @@
     "scanned": 17,
     "hits": 9
   },
-  "seconds": 0.1
+  "seconds": 0.2
 }
