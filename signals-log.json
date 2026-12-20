@@ -1141,5 +1141,25 @@
   "title": "ETHUSD TP1 hit (Safe)",
   "type": "tp1",
   "id": 1797764400000
+ },
+ {
+  "t": 1797779126071,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD SL hit",
+  "type": "close",
+  "id": 1797714000000,
+  "exit": "sl",
+  "r": -1.03
+ },
+ {
+  "t": 1797779126283,
+  "market": "ETHUSD",
+  "mode": "safe",
+  "title": "ETHUSD SL hit (Safe)",
+  "type": "close",
+  "id": 1797764400000,
+  "exit": "sl",
+  "r": -1.039
  }
 ]
