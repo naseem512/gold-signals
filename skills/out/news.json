@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T20:03:12.638776+00:00",
+  "checked": "2026-12-20T23:32:19.491311+00:00",
   "moves": [
     {
       "ticker": "AAPL",
@@ -19,10 +19,10 @@
     },
     {
       "ticker": "GC=F",
-      "price": 3677.9,
-      "prev_close": 3734.6,
-      "pct": -1.52,
-      "time": "2026-12-18T21:59:56+00:00",
+      "price": 3683.2,
+      "prev_close": 3677.9,
+      "pct": 0.14,
+      "time": "2026-12-20T23:22:15+00:00",
       "moving": false
     },
     {
@@ -30,14 +30,6 @@
       "price": 77.07,
       "prev_close": 77.26,
       "pct": -0.25,
-      "time": "2026-12-18T21:00:00+00:00",
-      "moving": false
-    },
-    {
-      "ticker": "GLD",
-      "price": 333.99,
-      "prev_close": 339.19,
-      "pct": -1.53,
       "time": "2026-12-18T21:00:00+00:00",
       "moving": false
     },
@@ -83,6 +75,161 @@
     }
   ],
   "items": [
+    {
+      "id": "rss:1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+      "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
+      "time": "2026-12-20T23:07:12+00:00",
+      "touches": [
+        "NVDA",
+        "TSLA"
+      ],
+      "tags": [
+        "macro"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:556c7955-91ce-31c3-811a-67653cd06ec7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Musk: \u201cTesla Self-Driving Is Incredible.\u201d Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
+      "summary": "Key TakeawaysJoe Rogan said on his podcast that he now uses Tesla\u2019s Full Self-Driving \u201call the time,\u201d and Elon Musk replied that Tesla self-driving is incredible. Free exposure like that targets FSD\u2019s real bottleneck, which is awareness.",
+      "link": "https://www.tikr.com/blog/musk-tesla-self-driving-is-incredible-joe-rogan-just-gave-fsd-the-ad-campaign-tesla-never-paid-for?ref=yahoofinance&tlnk=yf-261220-whx5rqcg&.tsrc=rss",
+      "time": "2026-12-20T22:52:04+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:996243a5-a6ba-3d7f-b5ac-08041db41ff9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "We Decoded Robert Kiyosaki\u2019s Cryptic Post After His Crypto Exit",
+      "summary": "Robert Kiyosaki's bplist00 post on X fuels AI fears after his crypto exit. Weigh bear and bull cases against current cryptography facts.",
+      "link": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "time": "2026-12-20T22:09:08+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8621d85f-ef53-3900-b989-d01ddbc517d8",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+      "summary": "Space Exploration Technologies' AI segment now brings in over half its revenue, and it relies heavily on two customers.",
+      "link": "https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/?.tsrc=rss",
+      "time": "2026-12-20T21:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:77f44396-a3c4-3617-a9b0-c54b9aedf12a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+      "summary": "NVIDIA (NasdaqGS: NVDA) faces fresh regulatory pressure after the U.S. Senate passed broad AI chip export control legislation in December 2026. The Senate package targets advanced semiconductor exports and tightens oversight of AI hardware shipments to countries flagged for national security concerns, including China. Nvidia introduced a new global revenue sharing model for AI chips that aims to track cross border sales and address smuggling exposure. Nvidia's global revenue sharing plan for...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+      "time": "2026-12-20T21:07:03+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6536a28e-c414-36ef-99c9-214a488c89a1",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Dubai\u2019s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP?",
+      "summary": "Dubai's financial hub just wrote a reserve test that Ripple's stablecoin passes and the world's biggest one flunks. Yet the token that shares Ripple's name may be watching from the sidelines. Who actually profits from this regulatory win?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/20/dubais-new-stablecoin-rules-could-give-rlusd-an-edge-over-usdt-what-does-it-mean-for-xrp/?.tsrc=rss",
+      "time": "2026-12-20T21:05:10+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d47727f9-4685-36cb-8865-1fd7cfb474a4",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+      "summary": "Costco, Herm\u00e8s, and Ferrari each get customers to pay up in a different way, and I think that ability matters even more when prices stay high.",
+      "link": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss",
+      "time": "2026-12-20T20:50:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:dd6b83fb-4bea-3b0c-9498-20e4100d876f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
+      "summary": "The reactor developer sells for less than the cash on its books, and I still don't expect a rebound.",
+      "link": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss",
+      "time": "2026-12-20T20:47:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:c01fa474-5ff3-349f-9deb-75dd9e449333",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Unresolved questions orbit Kazakhstan\u2019s Data Center Valley megaproject",
+      "summary": "Nvidia\u2019s participation in Kazakhstan\u2019s Data Center Valley megaproject is \u201cmore of a PR stunt\u201d than anything else, according to one observer, whose remarks underline how the investment is mired in uncertainty. Data Center Valley in northeastern Kazakhstan, which also involves a deal with US-based Firebird, is meant to deliver at least 1 gigawatt of computing capacity by 2029 \u2013 but the funding, financial feasibility and power sourcing plan of the multi-billion-dollar project are starting to come u",
+      "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+      "time": "2026-12-20T20:21:15+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:0e9ed9dd-39ca-30b6-8efe-5be02413d5a0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
+      "summary": "Here are all the \"Magnificent Seven\" stocks heading into 2027, from best to worst.",
+      "link": "https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/?.tsrc=rss",
+      "time": "2026-12-20T20:05:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
     {
       "id": "rss:42c01f7d-6114-3c79-a182-2a6682758ae2",
       "source": "Yahoo Finance",
@@ -317,6 +464,23 @@
       "new": true
     },
     {
+      "id": "rss:d8b74d2a-73e2-3255-b878-5cc710eca6db",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven\u2019t Given Up.",
+      "summary": "IREN's $9.7 billion Microsoft deal is worth nearly twice the company on paper, but delays, losses, and a $6 billion funding gap explain why the stock has crashed over 80%.",
+      "link": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
+      "time": "2026-12-20T16:30:03+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
       "id": "rss:d80b7387-a0d1-414d-8aa7-34feffd3a3f8",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -325,21 +489,6 @@
       "summary": "The US Senate approved a package of export control legislation in a fast-track process early Sunday.",
       "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
       "time": "2026-12-20T16:22:20+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:8cbcd1d8-aa79-3b89-8686-4adaeb5f9fb7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
-      "summary": "Rivian is driving value with its midsize platform in multiple ways, and it matters.",
-      "link": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
-      "time": "2026-12-20T16:03:01+00:00",
       "touches": [
         "NVDA"
       ],
@@ -364,31 +513,16 @@
       "new": true
     },
     {
-      "id": "rss:913b39fb-2602-3e03-8ae1-a100481469be",
+      "id": "rss:0e1f1da3-0eb1-3349-aa6c-475723950629",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Trump-Xi Chip Talk Likely Means \u201cMemory Chips for Washing Machines,\u201d per Nicholas Burns. AI-Grade Memory Still Needs a US License",
-      "summary": "Key TakeawaysSK hynix jumped 9% after Donald Trump and Xi Jinping agreed to cooperate in the chip sector, but no one has said what the agreement covers. Former US ambassador to China Nicholas Burns thinks the pledge covers memory chips for washing machines and leaves out high-end chips for advanced AI.",
-      "link": "https://www.tikr.com/blog/trump-xi-chip-talk-likely-means-memory-chips-for-washing-machines-per-nicholas-burns-ai-grade-memory-still-needs-a-us-license?ref=yahoofinance&tlnk=yf-261220-pg2hpc3q&.tsrc=rss",
-      "time": "2026-12-20T15:22:07+00:00",
+      "ticker": "TSLA",
+      "title": "\u2018Tesla Stock Price Is Too High IMO\u2019: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet \u2014 Investors Who Ignored Him Are Up 647%",
+      "summary": "Elon Musk once called Tesla stock too expensive, sending shares plunging 10%. Investors who ignored him saw a $1,000 investment grow to $7,468.",
+      "link": "https://www.barchart.com/story/news/9371755/tesla-stock-price-is-too-high-imo-elon-musk-wiped-14-billion-off-his-own-company-with-one-tweet-investors-who-ignored-him-are-up-647?.tsrc=rss",
+      "time": "2026-12-20T15:48:37+00:00",
       "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:5054db77-22dc-33c5-968c-f278524d5f2d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "What We Learned About AI in 2026",
-      "summary": "From unprecedented spending to market volatility and growing fears of a bubble, 2026 was a topsy-turvy year in AI. Harvard Economics Professor Jason Furman explains why he's getting nervous about the US jobs market and would push the pause button if he could, while Craig Moffett of MoffettNathanson explains the 'tug of war' going on in markets over AI.",
-      "link": "https://finance.yahoo.com/video/learned-ai-2026-151026005.html?.tsrc=rss",
-      "time": "2026-12-20T15:10:26+00:00",
-      "touches": [
-        "NVDA"
+        "TSLA"
       ],
       "tags": [],
       "new": true
@@ -406,38 +540,6 @@
         "TSLA"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:b104fdf0-062d-34dd-bf22-0acdb333726a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-      "summary": "AI chip export headlines are colliding with real world data center demand, and that mix is pulling data center and cloud infrastructure REITs into the spotlight. Policy noise around China, Nvidia and Micron is reshaping expectations for where the heavy lifting of AI might sit. This article walks through three stocks exposed to that story, outlining why some investors see potential upside and what risks to watch before you act. The three stocks in this piece are only a sample, with the full...",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?.tsrc=rss",
-      "time": "2026-12-20T15:08:29+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7ae803d9-7dfa-3a20-ae8d-24bcb454431a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-      "summary": "Many strategists see muted returns for the S&P 500 over the next decade.",
-      "link": "https://www.fool.com/investing/2026/12/20/prediction-this-1-vanguard-etf-will-outperform-the-s-and-p-500-for-the-next-decade/?.tsrc=rss",
-      "time": "2026-12-20T15:05:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "analyst"
-      ],
       "new": true
     },
     {
@@ -460,48 +562,17 @@
       "id": "rss:763a07d3-c6ef-3dc1-97ce-b65287024e06",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "NVDA",
+      "ticker": "TSLA",
       "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
       "summary": "Tesla just notched a sharp weekly rally and a fresh $40 million Texas grant, yet its profits are sliding while spending climbs. What does a stretched multiple demand from the next earnings report, and what should holders do before it lands?",
       "link": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
       "time": "2026-12-20T14:52:39+00:00",
       "touches": [
-        "NVDA",
         "TSLA"
       ],
       "tags": [
         "earnings"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:d35712a4-4324-34e4-8894-61c83445e02f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
-      "summary": "Nvidia's stock has been hammered by negative headlines.",
-      "link": "https://www.fool.com/investing/2026/12/20/history-says-nvidia-s-stock-will-be-worth-over-usd10-trillion-in-2027-if-this-one-thing-happens-it-s-worth-less-than-usd3-trillion-now/?.tsrc=rss",
-      "time": "2026-12-20T14:51:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:6c7e5061-c1ee-3cd6-afd4-b22e4cf691d6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Corning Is Up 31% in a Year but Down 56% From Its June High. Time to Load Up?",
-      "summary": "Key TakeawaysCorning stock is up 31% in the past year but sits 56% below its June high. Since the AI hardware trade cracked, it has traded on Nvidia\u2019s news, along with optical peers Lumentum and Coherent.",
-      "link": "https://www.tikr.com/blog/corning-is-up-30-in-a-year-but-down-59-from-its-june-high-time-to-load-up?ref=yahoofinance&tlnk=yf-261220-m7xfch6p&.tsrc=rss",
-      "time": "2026-12-20T14:39:10+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
       "new": true
     },
     {
@@ -517,23 +588,6 @@
         "TSLA"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-      "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss",
-      "time": "2026-12-20T14:12:51+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "macro"
-      ],
       "new": true
     },
     {
@@ -897,36 +951,6 @@
       "new": true
     },
     {
-      "id": "rss:b207c70b-8641-373f-a517-7ff587826eb0",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
-      "summary": "Tesla has delivered a mixed ride for shareholders over different time frames, yet the real question for you today is whether a stock at US$393.33 is adequately supported by the sales the business is generating. Over the past 3 years the share price has gained 55.7%, which puts a lot of weight on whether recent sales can carry that kind of market value. Fresh headlines around robotaxis, Full Self Driving approvals and expanding energy and solar projects may support expectations for stronger...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-looks-fully-230708888.html?.tsrc=rss",
-      "time": "2026-12-19T23:07:08+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7c83c479-1d61-3cd4-b0c9-9c46b14ef2fc",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here\u2019s What That Would Mean for Investors.",
-      "summary": "Elon Musk's calls rarely pan out on time.",
-      "link": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/?.tsrc=rss",
-      "time": "2026-12-19T21:35:02+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:4130efef-eced-3e5a-800d-ae57f98b76eb",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1046,21 +1070,6 @@
       "touches": [
         "GC=F",
         "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7d5bb71e-9827-3210-8e5f-cf172a72578e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Warren Buffett\u2019s lost rule for getting rich gets support from Scott Bessent \u2014 and mainstream media missed it. Use it now",
-      "summary": "Bessent invoked Buffett when asked by Mike Rowe to share one financial truth every American should understand.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-lost-rule-getting-134000038.html?.tsrc=rss",
-      "time": "2026-12-19T13:40:00+00:00",
-      "touches": [
-        "GC=F"
       ],
       "tags": [],
       "new": true
@@ -1247,5 +1256,7 @@
       "new": true
     }
   ],
-  "notes": []
+  "notes": [
+    "price for GLD: HTTP 401 for https://query2.finance.yahoo.com/v8/finance/chart/GLD?range=1d&interval=5m"
+  ]
 }
