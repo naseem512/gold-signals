@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-21T05:36:28Z",
+  "created_at": "2026-12-21T15:13:16Z",
   "mode": "daily",
   "as_of": "2026-12-18 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 141.22,
       "close_date": "2026-12-18",
       "rsi": 46.1,
-      "volume": 380979974
+      "volume": 72903165
     },
     {
       "symbol": "QQQ",
@@ -31,17 +31,7 @@
       "price": 677.9,
       "close_date": "2026-12-18",
       "rsi": 56.1,
-      "volume": 64389045
-    },
-    {
-      "symbol": "AMZN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 264.38,
-      "close_date": "2026-12-18",
-      "rsi": 57.0,
-      "volume": 89711697
+      "volume": 8842700
     },
     {
       "symbol": "TSLA",
@@ -51,7 +41,7 @@
       "price": 393.33,
       "close_date": "2026-12-18",
       "rsi": 55.3,
-      "volume": 57381647
+      "volume": 8647261
     },
     {
       "symbol": "AMD",
@@ -61,7 +51,7 @@
       "price": 512.84,
       "close_date": "2026-12-18",
       "rsi": 57.5,
-      "volume": 35097368
+      "volume": 5377994
     },
     {
       "symbol": "META",
@@ -71,7 +61,17 @@
       "price": 712.46,
       "close_date": "2026-12-18",
       "rsi": 64.5,
-      "volume": 19704090
+      "volume": 3798000
+    },
+    {
+      "symbol": "AMZN",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 264.38,
+      "close_date": "2026-12-18",
+      "rsi": 57.0,
+      "volume": 7279562
     },
     {
       "symbol": "CDE",
@@ -81,7 +81,7 @@
       "price": 12.6,
       "close_date": "2026-12-18",
       "rsi": 45.2,
-      "volume": 75270762
+      "volume": 2970927
     }
   ],
   "counts": {
