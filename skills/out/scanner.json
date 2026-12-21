@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-21T15:13:16Z",
+  "created_at": "2026-12-21T23:00:08Z",
   "mode": "daily",
-  "as_of": "2026-12-18 close",
+  "as_of": "2026-12-21 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,74 +14,34 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "NVDA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 141.22,
-      "close_date": "2026-12-18",
-      "rsi": 46.1,
-      "volume": 72903165
-    },
-    {
       "symbol": "QQQ",
       "setups": [
         "breakout_20d"
       ],
-      "price": 677.9,
-      "close_date": "2026-12-18",
+      "price": 677.99,
+      "close_date": "2026-12-21",
       "rsi": 56.1,
-      "volume": 8842700
-    },
-    {
-      "symbol": "TSLA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 393.33,
-      "close_date": "2026-12-18",
-      "rsi": 55.3,
-      "volume": 8647261
-    },
-    {
-      "symbol": "AMD",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 512.84,
-      "close_date": "2026-12-18",
-      "rsi": 57.5,
-      "volume": 5377994
-    },
-    {
-      "symbol": "META",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 712.46,
-      "close_date": "2026-12-18",
-      "rsi": 64.5,
-      "volume": 3798000
+      "volume": 43133977
     },
     {
       "symbol": "AMZN",
       "setups": [
         "breakout_20d"
       ],
-      "price": 264.38,
-      "close_date": "2026-12-18",
-      "rsi": 57.0,
-      "volume": 7279562
+      "price": 269.62,
+      "close_date": "2026-12-21",
+      "rsi": 60.7,
+      "volume": 41374700
     },
     {
-      "symbol": "CDE",
+      "symbol": "META",
       "setups": [
-        "reclaim_ma20"
+        "breakout_20d"
       ],
-      "price": 12.6,
-      "close_date": "2026-12-18",
-      "rsi": 45.2,
-      "volume": 2970927
+      "price": 722.49,
+      "close_date": "2026-12-21",
+      "rsi": 66.3,
+      "volume": 14037096
     }
   ],
   "counts": {
@@ -90,7 +50,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 7
+    "hits": 3
   },
   "seconds": 0.1
 }
