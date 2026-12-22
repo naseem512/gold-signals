@@ -1,5 +1,29 @@
 [
   {
+    "doc_id": "20038037",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Newhouse",
+    "first": "Dan",
+    "name": "Hon. Dan Newhouse",
+    "district": "WA04",
+    "year": 2026,
+    "filed": "2026-12-18",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+  },
+  {
+    "doc_id": "20036884",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "James",
+    "first": "John",
+    "name": "Hon. John James",
+    "district": "MI10",
+    "year": 2026,
+    "filed": "2026-12-18",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf"
+  },
+  {
     "doc_id": "20038047",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -22,6 +46,18 @@
     "year": 2026,
     "filed": "2026-12-17",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+  },
+  {
+    "doc_id": "9116452",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Kustoff",
+    "first": "David",
+    "name": "Hon. David Kustoff",
+    "district": "TN08",
+    "year": 2026,
+    "filed": "2026-12-16",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf"
   },
   {
     "doc_id": "20038024",
@@ -94,6 +130,54 @@
     "year": 2026,
     "filed": "2026-12-15",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
+  },
+  {
+    "doc_id": "9116449",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Malliotakis",
+    "first": "Nicole",
+    "name": "Hon. Nicole Malliotakis",
+    "district": "NY11",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf"
+  },
+  {
+    "doc_id": "9116448",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Harshbarger",
+    "first": "Diana",
+    "name": "Hon. Diana Harshbarger",
+    "district": "TN01",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf"
+  },
+  {
+    "doc_id": "9116447",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Harshbarger",
+    "first": "Diana",
+    "name": "Hon. Diana Harshbarger",
+    "district": "TN01",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf"
+  },
+  {
+    "doc_id": "9116446",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Harshbarger",
+    "first": "Diana",
+    "name": "Hon. Diana Harshbarger",
+    "district": "TN01",
+    "year": 2026,
+    "filed": "2026-12-14",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf"
   },
   {
     "doc_id": "20038041",
@@ -634,89 +718,5 @@
     "year": 2026,
     "filed": "2026-11-13",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf"
-  },
-  {
-    "doc_id": "20035786",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Peters",
-    "first": "Scott H.",
-    "name": "Hon. Scott H. Peters",
-    "district": "CA50",
-    "year": 2026,
-    "filed": "2026-11-13",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf"
-  },
-  {
-    "doc_id": "20035779",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "DelBene",
-    "first": "Suzan K.",
-    "name": "Hon. Suzan K. DelBene",
-    "district": "WA01",
-    "year": 2026,
-    "filed": "2026-11-13",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf"
-  },
-  {
-    "doc_id": "20035757",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Jackson",
-    "first": "Jonathan",
-    "name": "Hon. Jonathan Jackson",
-    "district": "IL01",
-    "year": 2026,
-    "filed": "2026-11-13",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf"
-  },
-  {
-    "doc_id": "20035831",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Taylor",
-    "first": "David J.",
-    "name": "Hon. David J. Taylor",
-    "district": "OH02",
-    "year": 2026,
-    "filed": "2026-11-12",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
-  },
-  {
-    "doc_id": "20035826",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Doggett",
-    "first": "Lloyd",
-    "name": "Hon. Lloyd Doggett",
-    "district": "TX37",
-    "year": 2026,
-    "filed": "2026-11-11",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf"
-  },
-  {
-    "doc_id": "20035821",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Allen",
-    "first": "Richard W.",
-    "name": "Hon. Richard W. Allen",
-    "district": "GA12",
-    "year": 2026,
-    "filed": "2026-11-11",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf"
-  },
-  {
-    "doc_id": "9116403",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Fleischmann",
-    "first": "Charles J. \"Chuck\"",
-    "name": "Hon. Charles J. \"Chuck\" Fleischmann",
-    "district": "TN03",
-    "year": 2026,
-    "filed": "2026-11-10",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116403.pdf"
   }
 ]
