@@ -1280,5 +1280,16 @@
   "title": "XAUUSD TP1 hit",
   "type": "tp1",
   "id": 1797818400000
+ },
+ {
+  "t": 1797897636088,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: SELL trend trade",
+  "type": "trend",
+  "side": "SELL",
+  "entry": 3626.97998,
+  "sl": 3653.221697467258,
+  "tp": 3548.2548275982263
  }
 ]
