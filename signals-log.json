@@ -1322,5 +1322,16 @@
   "title": "XAUUSD TP1 hit (Scalp 15m)",
   "type": "tp1",
   "id": 1797930000000
+ },
+ {
+  "t": 1797950727541,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: SELL STOP order setup",
+  "type": "pending",
+  "side": "SELL",
+  "entry": 3591.7619932926664,
+  "sl": 3624.0570622947166,
+  "tp": 3494.876786286516
  }
 ]
