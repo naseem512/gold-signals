@@ -68,8 +68,8 @@
       "tp1": 1797930000000
     },
     "XAUUSD-setup": {
-      "count": 2,
-      "day": "2026-12-22",
+      "count": 0,
+      "day": "2026-12-23",
       "key": "pendingSELL",
       "setup": {
         "at": 1797950725689,
