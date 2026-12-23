@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-22T21:27:02Z",
+  "created_at": "2026-12-23T02:17:20Z",
   "mode": "daily",
-  "as_of": "2026-12-22 close",
+  "as_of": "2026-12-21 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,24 +14,34 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
+      "symbol": "QQQ",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 677.99,
+      "close_date": "2026-12-21",
+      "rsi": 56.2,
+      "volume": 37377062
+    },
+    {
       "symbol": "AMZN",
       "setups": [
         "breakout_20d"
       ],
-      "price": 272.83,
-      "close_date": "2026-12-22",
-      "rsi": 62.9,
-      "volume": 36600218
+      "price": 269.62,
+      "close_date": "2026-12-21",
+      "rsi": 60.9,
+      "volume": 39931937
     },
     {
       "symbol": "META",
       "setups": [
         "breakout_20d"
       ],
-      "price": 732.04,
-      "close_date": "2026-12-22",
-      "rsi": 67.8,
-      "volume": 11785991
+      "price": 722.49,
+      "close_date": "2026-12-21",
+      "rsi": 66.2,
+      "volume": 11948904
     }
   ],
   "counts": {
@@ -40,7 +50,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 2
+    "hits": 3
   },
   "seconds": 0.1
 }

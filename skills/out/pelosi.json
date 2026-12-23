@@ -1,5 +1,17 @@
 [
   {
+    "doc_id": "20037985",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Moskowitz",
+    "first": "Jared",
+    "name": "Hon. Jared Moskowitz",
+    "district": "FL23",
+    "year": 2026,
+    "filed": "2026-12-21",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+  },
+  {
     "doc_id": "20038037",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -706,17 +718,5 @@
     "year": 2026,
     "filed": "2026-11-16",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf"
-  },
-  {
-    "doc_id": "20035807",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Hill",
-    "first": "James French",
-    "name": "Hon. James French Hill",
-    "district": "AR02",
-    "year": 2026,
-    "filed": "2026-11-13",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf"
   }
 ]
