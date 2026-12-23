@@ -1445,5 +1445,18 @@
   "title": "XAUUSD TP1 hit (Scalp 15m)",
   "type": "tp1",
   "id": 1798028100000
+ },
+ {
+  "t": 1798056033705,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD: abhi BUY karein",
+  "type": "open",
+  "id": 1798052400000,
+  "side": "BUY",
+  "entry": 47087.08,
+  "sl": 45929.20003217729,
+  "tp1": 48244.95996782272,
+  "tp2": 50560.719903468154
  }
 ]
