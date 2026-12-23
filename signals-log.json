@@ -1468,5 +1468,31 @@
   "id": 1798028100000,
   "exit": "sl",
   "r": -1.043
+ },
+ {
+  "t": 1798059634720,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD: abhi BUY karein",
+  "type": "open",
+  "id": 1798056000000,
+  "side": "BUY",
+  "entry": 1522.91,
+  "sl": 1485.300327189263,
+  "tp1": 1560.5196728107371,
+  "tp2": 1635.7390184322114
+ },
+ {
+  "t": 1798059634761,
+  "market": "ETHUSD",
+  "mode": "safe",
+  "title": "ETHUSD: abhi BUY karein (Safe)",
+  "type": "open",
+  "id": 1798056000000,
+  "side": "BUY",
+  "entry": 1522.91,
+  "sl": 1485.300327189263,
+  "tp1": 1560.5196728107371,
+  "tp2": 1635.7390184322114
  }
 ]
