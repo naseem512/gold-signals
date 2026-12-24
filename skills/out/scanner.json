@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-24T17:15:13Z",
+  "created_at": "2026-12-24T22:51:07Z",
   "mode": "daily",
-  "as_of": "2026-12-23 close",
+  "as_of": "2026-12-24 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,54 +14,55 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "NVDA",
+      "symbol": "SPY",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 740.23,
+      "close_date": "2026-12-24",
+      "rsi": 56.8,
+      "volume": 27997541
+    },
+    {
+      "symbol": "QQQ",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 680.84,
+      "close_date": "2026-12-24",
+      "rsi": 56.5,
+      "volume": 18437086
+    },
+    {
+      "symbol": "AAPL",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 140.81,
-      "close_date": "2026-12-23",
-      "rsi": 46.7,
-      "volume": 85799625
+      "price": 345.67,
+      "close_date": "2026-12-24",
+      "rsi": 52.9,
+      "volume": 12929927
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "breakout_20d",
+        "bull_flag"
+      ],
+      "price": 736.89,
+      "close_date": "2026-12-24",
+      "rsi": 68.3,
+      "volume": 5385109
     },
     {
       "symbol": "AMZN",
       "setups": [
         "breakout_20d"
       ],
-      "price": 273.24,
-      "close_date": "2026-12-23",
-      "rsi": 63.2,
-      "volume": 8056179
-    },
-    {
-      "symbol": "MSFT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 460.21,
-      "close_date": "2026-12-23",
-      "rsi": 46.9,
-      "volume": 3451666
-    },
-    {
-      "symbol": "NEM",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 107.8,
-      "close_date": "2026-12-23",
-      "rsi": 49.7,
-      "volume": 874726
-    },
-    {
-      "symbol": "RGLD",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 258.19,
-      "close_date": "2026-12-23",
-      "rsi": 53.5,
-      "volume": 65911
+      "price": 274.21,
+      "close_date": "2026-12-24",
+      "rsi": 63.8,
+      "volume": 13949829
     }
   ],
   "counts": {
