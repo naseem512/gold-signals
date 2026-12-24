@@ -1516,5 +1516,25 @@
   "entry": 3610.593655635539,
   "sl": 3639.7406068345595,
   "tp": 3523.1528020384776
+ },
+ {
+  "t": 1798081237028,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD 72 ghante poore, trade band",
+  "type": "close",
+  "id": 1797818400000,
+  "exit": "time",
+  "r": 0.42
+ },
+ {
+  "t": 1798081237093,
+  "market": "XAUUSD",
+  "mode": "safe",
+  "title": "XAUUSD SL hit (Safe)",
+  "type": "close",
+  "id": 1797994800000,
+  "exit": "sl",
+  "r": -1.017
  }
 ]
