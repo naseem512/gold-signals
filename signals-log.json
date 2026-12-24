@@ -1536,5 +1536,29 @@
   "id": 1797994800000,
   "exit": "sl",
   "r": -1.017
+ },
+ {
+  "t": 1798102836061,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD TP1 hit",
+  "type": "tp1",
+  "id": 1798052400000
+ },
+ {
+  "t": 1798102836941,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD TP1 hit",
+  "type": "tp1",
+  "id": 1798056000000
+ },
+ {
+  "t": 1798102836980,
+  "market": "ETHUSD",
+  "mode": "safe",
+  "title": "ETHUSD TP1 hit (Safe)",
+  "type": "tp1",
+  "id": 1798056000000
  }
 ]
