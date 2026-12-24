@@ -1,88 +1,896 @@
 {
-  "checked": "2026-12-23T18:58:28.081340+00:00",
+  "checked": "2026-12-24T00:19:29.676070+00:00",
   "moves": [
     {
       "ticker": "AAPL",
-      "price": 342.71,
+      "price": 342.43,
       "prev_close": 341.54,
-      "pct": 0.34,
-      "time": "2026-12-23T18:58:27+00:00",
+      "pct": 0.26,
+      "time": "2026-12-23T21:00:01+00:00",
       "moving": false
     },
     {
       "ticker": "CDE",
-      "price": 12.26,
+      "price": 12.45,
       "prev_close": 12.22,
-      "pct": 0.29,
-      "time": "2026-12-23T18:58:20+00:00",
+      "pct": 1.88,
+      "time": "2026-12-23T21:00:02+00:00",
       "moving": false
     },
     {
       "ticker": "GC=F",
-      "price": 3621.9,
-      "prev_close": 3607.3,
-      "pct": 0.4,
-      "time": "2026-12-23T18:48:25+00:00",
+      "price": 3635.4,
+      "prev_close": 3618.6,
+      "pct": 0.46,
+      "time": "2026-12-24T00:08:35+00:00",
       "moving": false
     },
     {
       "ticker": "GDX",
-      "price": 76.68,
+      "price": 77.18,
       "prev_close": 76.05,
-      "pct": 0.83,
-      "time": "2026-12-23T18:58:21+00:00",
+      "pct": 1.49,
+      "time": "2026-12-23T21:00:00+00:00",
       "moving": false
     },
     {
       "ticker": "GLD",
-      "price": 330.15,
+      "price": 331.31,
       "prev_close": 329.68,
-      "pct": 0.14,
-      "time": "2026-12-23T18:58:23+00:00",
+      "pct": 0.49,
+      "time": "2026-12-23T21:00:00+00:00",
       "moving": false
     },
     {
       "ticker": "IAU",
-      "price": 67.7,
+      "price": 67.94,
       "prev_close": 67.62,
-      "pct": 0.13,
-      "time": "2026-12-23T18:58:21+00:00",
+      "pct": 0.47,
+      "time": "2026-12-23T21:00:00+00:00",
       "moving": false
     },
     {
       "ticker": "NEM",
-      "price": 107.17,
+      "price": 107.8,
       "prev_close": 106.51,
-      "pct": 0.61,
-      "time": "2026-12-23T18:58:23+00:00",
+      "pct": 1.21,
+      "time": "2026-12-23T21:00:02+00:00",
       "moving": false
     },
     {
       "ticker": "NVDA",
-      "price": 139.07,
+      "price": 140.81,
       "prev_close": 134.93,
-      "pct": 3.07,
-      "time": "2026-12-23T18:58:29+00:00",
+      "pct": 4.36,
+      "time": "2026-12-23T21:00:00+00:00",
       "moving": true
     },
     {
       "ticker": "RGLD",
-      "price": 256.88,
+      "price": 258.19,
       "prev_close": 255.51,
-      "pct": 0.54,
-      "time": "2026-12-23T18:57:28+00:00",
+      "pct": 1.05,
+      "time": "2026-12-23T21:00:00+00:00",
       "moving": false
     },
     {
       "ticker": "TSLA",
-      "price": 393.76,
+      "price": 394.02,
       "prev_close": 392.16,
-      "pct": 0.41,
-      "time": "2026-12-23T18:58:27+00:00",
+      "pct": 0.47,
+      "time": "2026-12-23T21:00:00+00:00",
       "moving": false
     }
   ],
   "items": [
+    {
+      "id": "rss:5e977133-edcc-3ab0-88fd-56495d6c55bf",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+      "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss",
+      "time": "2026-12-24T00:03:19+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:e81578eb-aab8-3ee7-8007-6e1b5afca9a0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+      "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss",
+      "time": "2026-12-23T23:55:38+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:5130f94e-e8ca-38cf-b514-14ffb7e4298d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Robert Kiyosaki Told CNN in February 2009 to Look at \u2018Buying Gold if You Have a Lot of Money.\u2019 $100,000 in Gold the Next Day Grew to About $370,600",
+      "summary": "On Feb. 4, 2009, Robert Kiyosaki told CNN to look at buying gold. $100,000 in gold the next day was worth about $370,600 as of the Dec. 18, 2026 close.",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/robert-kiyosaki-told-cnn-in-february-2009-to-look-at-buying-gold-if-you-have-a-lot-of-money-100000-in-gold-the-next-day-grew-to-about-370600/?.tsrc=rss",
+      "time": "2026-12-23T23:41:00+00:00",
+      "touches": [
+        "GC=F",
+        "GLD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:578b9902-f9b2-3690-a490-c093655055e3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+      "summary": "Ark\u2019s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P?.tsrc=rss",
+      "time": "2026-12-23T23:39:20+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:bb858a30-3b80-3656-aa28-bf2fcb12f2d9",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+      "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
+      "link": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
+      "time": "2026-12-23T23:35:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:24b9d3ab-a3f8-3515-a114-3181337a4184",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+      "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html?.tsrc=rss",
+      "time": "2026-12-23T23:21:20+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8000e974-3853-38a7-a4bf-697d7fe07d16",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla buyers face surprising shift in year-end deals",
+      "summary": "Automakers are cutting electric vehicle incentives by nearly $5,000 just as Americans face record monthly car payments.",
+      "link": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals?.tsrc=rss",
+      "time": "2026-12-23T23:17:00+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:23f426f9-08cf-3fea-8393-661c79c059ce",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
+      "summary": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the managed environment. The same software stack is intended to be reused across sites, including four Texas data center projects with 3.2 GW of approved Base Load power, which could shape how IREN turns its large AI backlog into operating capacity. We will now look at how IREN's first managed AI...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss",
+      "time": "2026-12-23T23:15:36+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:dd243050-ca4f-3229-84f6-00430a51b2a3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "What Aya Gold & Silver (TSX:AYA)'s Boumadine Progress Means For Shareholders",
+      "summary": "Aya Gold & Silver reported rapid progress at its Boumadine Project in Morocco, with infrastructure engineering advancing alongside the feasibility study, drilling already above 2026 targets, and contracts for access roads, plant design, and mining contractors moving toward awards. The combination of ahead of schedule drilling and the discovery of a new native silver zone under a proposed waste pile footprint highlights how Aya Gold & Silver is still defining the core geology while already...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aya-gold-silver-tsx-aya-231427739.html?.tsrc=rss",
+      "time": "2026-12-23T23:14:27+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:ae721c0a-3f16-3fc2-9940-d288bbbb9911",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+      "summary": "Key TakeawaysThe Dow Jones Industrial Average rose 0. 65% to 50,106.",
+      "link": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
+      "time": "2026-12-23T23:10:32+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:7ad59a95-cc7f-35d7-96eb-57665315681c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp. (NYSE:COHR) ranked 7th on this list. Investors\u2019 views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time [\u2026]",
+      "link": "https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html?.tsrc=rss",
+      "time": "2026-12-23T23:10:25+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:4fedcb18-8b77-36e8-af00-37718c55f1a7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+      "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
+      "time": "2026-12-23T23:10:10+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:9333c6a1-edc2-34f3-ac88-4c1c461658cd",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Small Caps Watch: ASX small caps extend gains as copper funding and critical minerals drilling feature",
+      "summary": "Australian small caps extended their gains on Wednesday, with the S&P/ASX Small Ordinaries Index (XSO) climbing 21.40 points, or 0.66%, to 3,251.70. The index has gained 79.60 points, or 2.51%, over the past five trading sessions, maintaining positive momentum heading into the Christmas...",
+      "link": "https://www.proactiveinvestors.com/companies/news/1104055/small-caps-watch-asx-small-caps-extend-gains-as-copper-funding-and-critical-minerals-drilling-feature-1104055.html?.tsrc=rss",
+      "time": "2026-12-23T23:00:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:fbf1344d-e74d-3b91-b710-65659f1b51f1",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Is AbbVie the Next Big Weight Loss Stock?",
+      "summary": "AbbVie just licensed a weight-loss candidate that posted outstanding clinical trial results.",
+      "link": "https://www.fool.com/investing/2026/12/23/is-abbvie-the-next-big-weight-loss-stock/?.tsrc=rss",
+      "time": "2026-12-23T22:50:03+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "earnings",
+        "regulatory"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:ed36067d-03ae-3ec9-915b-ae2bd0213077",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
+      "summary": "Tesla's Bitcoin dump made headlines years ago, yet the story keeps resurfacing every earnings season. Filings reveal what the company still holds today, and whether those leftover coins carry any real weight for the crypto market.",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/?.tsrc=rss",
+      "time": "2026-12-23T22:39:03+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:2231bc32-bb76-4631-bb99-a38c82d998e8",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
+      "summary": "Robinhood Markets just disclosed that it's giving CEO Vlad Tenev an Elon Musk-style pay package that could be worth more than $17 billion if the investing platform hits a series of ambitious milestones, including a more-than-tenfold increase in its stock price.",
+      "link": "https://finance.yahoo.com/markets/article/robinhood-just-handed-ceo-vlad-tenev-an-improbable-elon-musk-style-pay-package-223533104.html?.tsrc=rss",
+      "time": "2026-12-23T22:35:33+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:5e8afb80-60d1-3f7d-836c-3838afbbc0c3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Why Anthropic Stock Surged Today",
+      "summary": "Anthropic's gains today have pushed the company's market capitalization above $2 trillion again.",
+      "link": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/?.tsrc=rss",
+      "time": "2026-12-23T22:32:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:fc9a3b73-600b-3bdd-a92b-0530d5500658",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
+      "summary": "The next-gen nuclear reactor maker still has a lot to prove.",
+      "link": "https://www.fool.com/investing/2026/12/23/oklos-first-aurora-reactor-targets-late-2027-here-are-the-regulatory-milestones-that-decide-whether-it-gets-there/?.tsrc=rss",
+      "time": "2026-12-23T22:32:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:cb23a542-a671-3ff7-a280-b3e51dda9f6c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "The 3 Best Comeback Stocks to Buy for 2027",
+      "summary": "My favorite of these three beaten-down stocks is the one whose business is doing just fine.",
+      "link": "https://www.fool.com/investing/2026/12/23/the-3-best-comeback-stocks-to-buy-for-2027/?.tsrc=rss",
+      "time": "2026-12-23T22:32:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:691b658a-4be0-3b79-a5e1-60229ffacb1c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Spanish Mountain Gold Completes 60 km of Drilling and Announces Receipt of US$12.5 Million Second Instalment from Wheaton Precious Metals",
+      "summary": "VANCOUVER, British Columbia, December 23, 2026--Spanish Mountain Gold Ltd. (the \"Company\" or \"Spanish Mountain Gold\") (TSXV: SPA) (FSE: S3Y) (OTCQB: SPAUF) is pleased to announce that it has received the second instalment of US$12.5 million from Wheaton Precious Metals Corp. (\"Wheaton\") under the royalty agreement dated April 20, 2026 among the Company, its wholly-owned subsidiary Wildrose Resources Ltd. and Wheaton (the \"Royalty Agreement\"), in respect of the Spanish Mountain Gold Project in Br",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/spanish-mountain-gold-completes-60-223200220.html?.tsrc=rss",
+      "time": "2026-12-23T22:32:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:a3fffc71-75dd-36cd-826d-215410039f92",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+      "summary": "Shares climbed as the Starship full recovery and a fresh analyst upgrade kept the spotlight on reusability, today, Dec. 23, 2026.",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/?.tsrc=rss",
+      "time": "2026-12-23T22:29:00+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "analyst",
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:d427ac24-a24b-37f5-81f7-2145e1f7901f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
+      "summary": "Europe just put a price on one app\u2019s endless scrolling, and a bigger social media company could be next.",
+      "link": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/?.tsrc=rss",
+      "time": "2026-12-23T22:20:03+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:0064b0e5-4504-38ac-b5b7-75f06084ba6f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Majestic Gold Completes Acquisition of 25% Stake in Lion One Metals' JV Company For $29.9 Million",
+      "summary": "Majestic Gold (MJS.V) has acquired a 25% equity stake in joint-venture company American Eagle Resour",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/majestic-gold-completes-acquisition-25-221950367.html?.tsrc=rss",
+      "time": "2026-12-23T22:19:50+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:89771126-ac26-3e33-b2ec-850715ff89a5",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
+      "summary": "Wall Street regained momentum as falling oil prices and a recovery in technology stocks helped lift major indexes despite lingering inflation and trade concerns.",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/?.tsrc=rss",
+      "time": "2026-12-23T22:19:38+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [
+        "macro"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:705b0f36-5124-3388-bec0-c9c511634821",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: \u201cToo Cheap to Ignore\u201d",
+      "summary": "Key TakeawaysApplied Digital shares jumped 8% today after Altimeter Capital\u2019s Brad Gerstner said he\u2019s buying Nvidia again, along with the AI cloud that rents Applied Digital\u2019s Polaris Forge 1 campus. That tenant carries a heavy interest bill, so a big investor backing it helps Applied Digital too.",
+      "link": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw&.tsrc=rss",
+      "time": "2026-12-23T22:14:19+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:74e9d0d1-c1d8-3efe-a9b3-c63ab1c3b930",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
+      "summary": "Nvidia (NasdaqGS:NVDA) is reported to have received a planned US$250b chip order from SpaceX for 2027. The proposed purchase could make SpaceX Nvidia's largest single customer, with the order linked to Nvidia's projected 2027 revenue base. The scale of the SpaceX commitment arrives as Nvidia faces tighter US controls on advanced chip exports to China and related deployment oversight. The reported US$250b SpaceX chip order, and the customer concentration it creates, needs weighing against the...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html?.tsrc=rss",
+      "time": "2026-12-23T22:09:46+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8f5932ed-3937-3079-b3a5-5b9696ce7a5a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "IREN (IREN) Dropped, What Is Behind Its Latest Update?",
+      "summary": "IREN (NasdaqGS:IREN) just brought its first managed services capacity online at the Mackenzie data center in British Columbia, handing a live AI Cloud environment to a customer using NVIDIA B300 GPUs. IREN\u2019s first managed services handover lands at a tricky moment for the stock, with the share price down 71.1% year to date and the 1 year total shareholder return declining 70.7%, even though the 3 year total shareholder return is positive at 40.4%, so recent AI headlines and regulatory...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-dropped-behind-latest-220938098.html?.tsrc=rss",
+      "time": "2026-12-23T22:09:38+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:306f1063-86c3-3ecc-9ede-32b80f16832f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "He Trusts His EV\u2019s Self-Driving at 66, and After the Fatal Accident a Jury Adds $8 Million to Punish the Carmaker. That Money Goes to His Estate, and the IRS Treats It as Income at the Top Tax Rate",
+      "summary": "A jury punishes an automaker with $8 million, and the dead driver's family expects a windfall. Then the IRS and Medicare each claim a cut, and one executor decision determines how much of it survives.",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/he-trusts-his-evs-self-driving-at-66-and-after-the-fatal-accident-a-jury-adds-8-million-to-punish-the-carmaker-that-money-goes-to-his-estate-and-the-irs-treats-it-as-income-at-the-top-tax-rate/?.tsrc=rss",
+      "time": "2026-12-23T22:03:04+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:cee6f0c4-cbda-3b34-8b40-6b63baab06af",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Steppe Secures Early Redemption Rights and Additional Economic Benefits in Connection with Bond Maturity Extension",
+      "summary": "Ulaanbaatar, Mongolia--(Newsfile Corp. - December 23, 2026) - Steppe Gold Ltd. (TSX: STGO) (OTCQX: STPGF) (FSE: 2J9) (\"Steppe Gold\" or the \"Company\") announces that its wholly owned subsidiary, Boroo Gold LLC (\"Boroo Gold\"), has entered into amendments to its four outstanding bond subscription agreements with Boroo Pte. Ltd. (\"Boroo Singapore\"), providing for a further one-year maturity extension to December 31, 2027 and a contractual right to request early redemption of up to US$45 million in..",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/steppe-secures-early-redemption-rights-220300231.html?.tsrc=rss",
+      "time": "2026-12-23T22:03:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:41681a70-96ad-36e1-9dd9-d6395174e21f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "CDE",
+      "title": "Bought Silver at January\u2019s Peak? The SLV ETF Is Down 65% Since",
+      "summary": "One Friday in January erased more than a quarter of SLV's value in a single session, and the Fed is still tightening. Even the most optimistic bank forecast for silver leaves January's buyers far from breakeven.",
+      "link": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/?.tsrc=rss",
+      "time": "2026-12-23T21:57:52+00:00",
+      "touches": [
+        "CDE"
+      ],
+      "tags": [
+        "earnings",
+        "macro"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:966ba67b-f6cd-39d4-bc05-1523495b681b",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
+      "summary": "The investor noted that Broadcom \u201cis entering a revenue hypergrowth phase\u201d and that he owns both common stock and long-term equity anticipation securities (LEAP) \u201cin decent size, not yet a full position.\u201d",
+      "link": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c?.tsrc=rss",
+      "time": "2026-12-23T21:51:38+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:eb2b74ef-3b5f-400c-bd36-5d8f2bc265c1",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "US, China agree to extend trade truce for another 6 months, Trump says",
+      "summary": "The US and China have agreed to extend their current trade truce for another six months, Treasury Secretary Scott Bessent said Wednesday.",
+      "link": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html?.tsrc=rss",
+      "time": "2026-12-23T21:50:39+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:de5bf5af-3b48-3f9d-918c-e55478a34698",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+      "summary": "Anthropic's Claude is driving rapid growth, while Nvidia supplies the compute behind AI. Here's how the two compare for investors in the year ahead.",
+      "link": "https://www.fool.com/investing/2026/12/23/anthropic-or-nvidia-which-ai-stock-wins-in-2027/?.tsrc=rss",
+      "time": "2026-12-23T21:50:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d99d0c43-ba29-4fb8-a1ec-847ba421798c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla delivers its first Cybercab to a private owner",
+      "summary": "Tesla (TSLA) delivered its first Cybercab to a customer in Austin, Texas. Yahoo Finance Senior Autos Reporter and Senior Business Reporter Brooke DiPalma break down the story.",
+      "link": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html?.tsrc=rss",
+      "time": "2026-12-23T21:47:17+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:cac0986c-4f5d-372f-948a-f40d3a2c15f8",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
+      "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
+      "link": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/?.tsrc=rss",
+      "time": "2026-12-23T21:32:56+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:047a1235-5682-3429-a6da-2289fa756a9f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tom Lee Calls Tesla a \u2018Granny Shot\u2019 After Elon Musk Predicts Used Model S, X Could Outprice New Ones",
+      "summary": "Quick Read Fundstrat co-founder Tom Lee called Tesla a \"granny shot\" after Elon Musk suggested that discontinued Model S and Model X vehicles equipped with AI4 technology could eventually sell for more than their original prices. Tesla is shifting its...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-calls-tesla-granny-213004583.html?.tsrc=rss",
+      "time": "2026-12-23T21:30:04+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:78c415b7-ee7d-374e-bd68-6f324305c2f6",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Lion One and Majestic Gold Corp. Complete Strategic Joint Venture Transaction",
+      "summary": "NORTH VANCOUVER, British Columbia, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Lion One Metals Limited (TSXV: LIO) (OTCQX: LOMLF) (\u201cLion One\u201d or the \u201cCompany\u201d) and Majestic Gold Corp. (TSXV: MJS) (FSE: A0BK1D) (\u201cMajestic\u201d) are pleased to jointly announce that they have completed the previously announced transaction (the \u201cTransaction\u201d) under which Majestic is acquiring a 25% equity ownership interest in American Eagle Resources, Inc. (\u201cJVCO\u201d), a subsidiary of Lion One and indirect holder of the Tuvatu Gold",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lion-one-majestic-gold-corp-213000542.html?.tsrc=rss",
+      "time": "2026-12-23T21:30:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:c57372de-c5b1-395e-8de0-01b36a82ac5e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "LMCI Completes Acquisition of the Cullaton Gold Project and Closes Private Placement of C$22.7 Million",
+      "summary": "Acquisition and financing establish a well-capitalized Canadian gold exploration and development company focused on advancing a historically producing, high-grade gold project in NunavutVancouver, British Columbia--(Newsfile Corp. - December 23, 2026) - Laurentian Mountains Canadian Investments Limited (\"LMCI\" or the \"Company\"), also known and referred to as \"Cold Gold Resources\", is pleased to announce that it has completed the acquisition of the surface and mineral leases comprising the...",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/lmci-completes-acquisition-cullaton-gold-212500070.html?.tsrc=rss",
+      "time": "2026-12-23T21:25:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:72728ced-6db3-33e3-9fdd-f86960326b08",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Thinking about a gold IRA in 2027? Check these 5 factors first",
+      "summary": "Considering a gold IRA in 2027? Learn what to know about account fees, storage requirements, retirement withdrawals and choosing a reputable provider.",
+      "link": "https://www.usatoday.com/story/money/money-management/investing/2026/12/23/opening-gold-ira-2027-considerations/93364025007/?.tsrc=rss",
+      "time": "2026-12-23T21:17:52+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:27dabead-ae49-319b-b7a0-b29fb3fc31e0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla (TSLA), Why Is It Back In The Spotlight?",
+      "summary": "Tesla (TSLA) has just closed a long running intellectual property dispute with Matthews International over dry battery electrode technology, signing a settlement and licensing deal that fully resolves the litigation. Tesla\u2019s share price has started to regain some momentum, with a 7-day share price return of 7.09% and a 30-day move of 13.40%, even though the year-to-date share price return is still down 10.48%. Scan how other EV and AI heavyweights are reacting to similar legal and technology...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-why-back-spotlight-211318680.html?.tsrc=rss",
+      "time": "2026-12-23T21:13:18+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:e5fb23b5-fbcf-3855-bc2d-854aacf35404",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Diamond Source Jewelers Explains Why Gold Value and Jewelry Prices Are Moving Apart",
+      "summary": "GREENWOOD VILLAGE, CO, Dec. 23, 2026 (GLOBE NEWSWIRE) -- GREENWOOD VILLAGE, CO - December 23, 2026 - Diamond Source Jewelers has released a year-over-year comparison showing that the estimated gold content of a simple 14-karat wedding band is worth less than it was before Christmas 2025, even as retail jewelry prices have increased. The comparison uses a five-gram band to distinguish the value of its gold from the broader cost of replacing a finished piece. Gold traded near $3,600 per troy ounce",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/diamond-source-jewelers-explains-why-211200708.html?.tsrc=rss",
+      "time": "2026-12-23T21:12:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:2e9de8cc-9b30-39c0-ba69-3d4622b86672",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
+      "summary": "Consumer stocks were advancing late Wednesday afternoon, with the State Street Consumer Staples Sele",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205744122.html?.tsrc=rss",
+      "time": "2026-12-23T20:57:44+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:927d0f7a-9381-35de-8910-670a848bfcee",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+      "summary": "Yorkville Ives sees a powerful AI opportunity for Apple that is not yet reflected in how the company is valued",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html?.tsrc=rss",
+      "time": "2026-12-23T20:55:15+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:19bec8ed-6659-3d78-97e0-8e739921965f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
+      "summary": "You have stopped working, or soon will, and your savings sit in up to three places: a brokerage account, a traditional IRA or workplace plan, and perhaps a Roth IRA. Each year you decide which one pays the bills. That choice matters because each account is taxed differently, and your income also sets what you pay for Medicare. An extra IRA withdrawal or a Roth conversion counts on this year's return only if done by December 31. A Roth conversion means moving IRA money into a Roth IRA and paying",
+      "link": "https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23?.tsrc=rss",
+      "time": "2026-12-23T20:50:04+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:b0626b4e-f3d5-3597-bb4b-78b58fea2ce7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla delivers first Cybercab to private buyer",
+      "summary": "Investing.com -- Tesla has delivered its first Cybercab to a private customer, CEO Elon Musk announced Wednesday, marking the first sale of the company\u2019s purpose-built robotaxi to someone outside its own ride-hailing fleet.",
+      "link": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html?.tsrc=rss",
+      "time": "2026-12-23T20:47:14+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:5fde474a-7d09-3a3f-a31d-ad2b33130425",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Musk: Tesla\u2019s First Customer Cybercab \u201cDelivered Itself, Naturally.\u201d Now Tesla Has to Sell Thousands More",
+      "summary": "Key TakeawaysTesla delivered its first Cybercab to a private owner on Dec. 23, at a listed price of $29,990 plus a $299-a-month autonomy subscription.",
+      "link": "https://www.tikr.com/blog/musk-teslas-first-customer-cybercab-delivered-itself-naturally-now-tesla-has-to-sell-thousands-more?ref=yahoofinance&tlnk=yf-261223-v3cwwfx7&.tsrc=rss",
+      "time": "2026-12-23T20:02:52+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:0bb9a5db-d48d-3cfe-9077-4c00df96e71b",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors?.tsrc=rss",
+      "time": "2026-12-23T20:01:02+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:1df6ca60-739b-39b0-bfc5-4833ea352e85",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "BC-Gold-Silver",
+      "summary": "NEW YORK (AP) \u2014 Futures trading on the NY Merc Wednesday:Open High Low Settle Chg.'s open int 368,599 down 242  SILVER  5,000 troy oz.",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200013453.html?.tsrc=rss",
+      "time": "2026-12-23T20:00:13+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [
+        "macro"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:76c9146a-7852-3d74-ace2-2d2955ba7899",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Greenland Mines (GRML) Applies to Expand Skaergaard Exploration License by 107 Square Kilometers",
+      "summary": "LOS ANGELES, CA - December 23, 2026 (NEWMEDIAWIRE) - Greenland Mines (NASDAQ: GRML) (FSE: HK6) announced that its 80%-owned subsidiary, Major Precious Greenland A/S, has applied to the Government of Greenland to add approximately 107 square kilometer...",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/greenland-mines-grml-applies-expand-200000497.html?.tsrc=rss",
+      "time": "2026-12-23T20:00:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:100b6676-330b-3696-a2ec-693b25168d27",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Does AOM ETF Protect Your Savings In A Crash?",
+      "summary": "This is for people who keep a large part of their savings in the iShares Core 40/60 Moderate Allocation ETF (AOM), which rose only about 1.4% over the past week. The S&P 500 fund, which holds about 500 of the largest US companies, rose about 6%. AOM mixes stocks and bonds, mostly bonds, as the 40/60 in its name says, so on a typical day over the past year it moved a little under half as much as the S&P 500 fund. It has lost less than stocks in every big fall that began after its launch, but it h",
+      "link": "https://www.trefis.com/stock/aom/articles/638119/does-ishares-aom-etf-protect-your-savings-in-a-crash/2026-12-23?.tsrc=rss",
+      "time": "2026-12-23T19:40:04+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8a273b9e-0e52-3b9d-a688-68c9c4bccc26",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "SpaceX Stock Gets a Boost as Dan Ives Raises Price Target After Starship\u2019s First Full Recovery",
+      "summary": "Yorkville Ives analyst Daniel Ives raised his price target on SpaceX (SPCX) to $250 from $225, while keeping his Buy rating. Ives pointed to progress in SpaceX\u2019s rocket business and rising demand for its AI computing services. The latest move comes after a key test flight of Starship, which marked a major step in the company\u2019s push to make its rockets fully reusable. The new target points to about 66% upside from SpaceX\u2019s closing price of $150.35 on December 22. Ives also sees room for a possibl",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-gets-boost-dan-191500414.html?.tsrc=rss",
+      "time": "2026-12-23T19:15:00+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:947ab921-736c-3db0-80f1-4479c631d226",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "AHMAD FX Announces Its Gold-Market Analysis",
+      "summary": "AHMAD FX Announces Its Gold-Market Analysis and Trading Education Channel Amid Global Economic Uncertainty DUBAI, United Arab Emirates, Dec. 23, 2026 (GLOBE NEWSWIRE) -- AHMAD FX has announced its dedicated focus on gold-market analysis, XAU/USD trading updates and financial market education, introducing its channel as a resource for individuals seeking to better understand the forces influencing global gold prices. Through its public content, AHMAD FX shares market analysis, trading strategies,",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/ahmad-fx-announces-gold-market-185300646.html?.tsrc=rss",
+      "time": "2026-12-23T18:53:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
     {
       "id": "rss:dacc9f12-c071-351c-b46c-a7053b5a2eb2",
       "source": "Yahoo Finance",
@@ -99,38 +907,6 @@
       "new": true
     },
     {
-      "id": "rss:668a6c77-d184-496f-92e4-e656d05a1054",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
-      "summary": "Yahoo Finance's Executive Editor Brian Sozzi and today's Market Hang panel discuss Nvidia (NVDA) CEO Jensen Huang's apology tour and whether it will lead to meaningful change at the company and restore investor confidence. Today's Market Hang panel includes  StockBrokers.com Director of Investor Research Jessica Inskip,  The Technology Letter Editor Tiernan Ray, Barron\u2019s Reporter Jacob Sonenshine, and Ritholtz Wealth Management Research Associate and Exhibit A Co-Founder Matt Cerminaro.",
-      "link": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html?.tsrc=rss",
-      "time": "2026-12-23T18:44:29+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:fa0c0a8b-fa76-36c2-806d-038a6ec8d066",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Why The Metals Company Stock Rocketed Higher Today",
-      "summary": "China isn't quietly accepting the passage of AI chips legislation.",
-      "link": "https://www.fool.com/investing/2026/12/23/why-the-metals-company-stock-is-rocketing-higher-today/?.tsrc=rss",
-      "time": "2026-12-23T18:42:38+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:aa1d2faf-f2db-3c25-a7d6-8dc87e826f2c",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -140,8 +916,7 @@
       "link": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G?.tsrc=rss",
       "time": "2026-12-23T18:39:51+00:00",
       "touches": [
-        "AAPL",
-        "NVDA"
+        "AAPL"
       ],
       "tags": [
         "regulatory"
@@ -181,51 +956,6 @@
       "new": true
     },
     {
-      "id": "rss:e42bc167-b70f-3b5d-a0d1-c85bf936f41c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Sector Update: Tech Stocks Mixed Wednesday Afternoon",
-      "summary": "Tech stocks were mixed Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-wednesday-183524612.html?.tsrc=rss",
-      "time": "2026-12-23T18:35:24+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:603149fc-8429-34bf-8f6a-2c9c1ef79c3d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Why Higher Interest Rates Threaten The AI Financing Boom",
-      "summary": "Mark Malek of Siebert Financial still favors artificial intelligence stocks, but lower prices alone haven't convinced him to buy every pullback.",
-      "link": "https://finance.yahoo.com/video/why-higher-interest-rates-threaten-183411869.html?.tsrc=rss",
-      "time": "2026-12-23T18:34:11+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:fcc17112-7eb8-343e-85d0-504334cb558b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Why Malek Cut His Nvidia Conviction From Five To Three",
-      "summary": "Mark Malek of Siebert Financial still favors artificial intelligence stocks, but lower prices alone haven't convinced him to buy every pullback.",
-      "link": "https://finance.yahoo.com/video/why-malek-cut-nvidia-conviction-183410147.html?.tsrc=rss",
-      "time": "2026-12-23T18:34:10+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:f5b46df1-7fcd-3f5b-b900-b5d92a351d15",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -249,275 +979,6 @@
       "summary": "Tesla shares fell 1.28% to $387.15 on Wednesday morning as investors compared Elon Musk's production claim with reported output.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/musk-claims-2-million-car-183002281.html?.tsrc=rss",
       "time": "2026-12-23T18:30:02+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:3fb6a176-b6e3-3acb-a93d-3353e3da9497",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "My Top Dividend Stocks to Buy for 2027",
-      "summary": "Verizon, Vici, and Main Street Capital are all reliable income plays.",
-      "link": "https://www.fool.com/investing/2026/12/23/my-top-dividend-stocks-to-buy-for-2027/?.tsrc=rss",
-      "time": "2026-12-23T18:25:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:0348489e-1016-33e2-9388-be87a611e9ec",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "3 Consumer Growth Stocks That Could Double by 2031",
-      "summary": "Amer Sports, Boot Barn, and Shake Shack are growing fast enough that doubling by 2031 looks realistic, and each has a long runway of new stores ahead.",
-      "link": "https://www.fool.com/investing/2026/12/23/3-consumer-growth-stocks-that-could-double-by-2031/?.tsrc=rss",
-      "time": "2026-12-23T18:25:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:bb58ba35-50f2-3f2a-b225-764c78964b6a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-      "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
-      "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "time": "2026-12-23T18:25:00+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:c8709d88-8372-3889-917a-be97747916b8",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Dell Is Up 173% in 2026 but 41% Off Its High: Take Profits, or Buy More?",
-      "summary": "Key TakeawaysDell stock is up 172. 9% this year but sits about 41% below its 52-week high after Nvidia said it would keep ownership of some AI systems.",
-      "link": "https://www.tikr.com/blog/dell-is-up-173-in-2026-but-41-off-its-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-7qq8jvvg&.tsrc=rss",
-      "time": "2026-12-23T18:20:25+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:54025b1c-c15f-3653-ae35-308c21140b59",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "If the Stock Market Crashes in 2027, This Is the No. 1 Move Warren Buffett Said Every Investor Should Make",
-      "summary": "Some of Warren Buffett's greatest investments were made during periods of widespread panic.",
-      "link": "https://www.fool.com/investing/2026/12/23/if-the-stock-market-crashes-in-2027-this-is-the-no-1-move-warren-buffett-said-every-investor-should-make/?.tsrc=rss",
-      "time": "2026-12-23T18:20:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e8be40ea-520d-48ab-b3b1-40fab02d7b8e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Which cheap chip stocks are winning out",
-      "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs. Today's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
-      "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html?.tsrc=rss",
-      "time": "2026-12-23T18:15:22+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:6313da9c-b95b-3206-be21-694d063fdfe2",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Why Did Marvell Stock Fall On Tuesday?",
-      "summary": "Marvell Technology stock fell 7.6% on Tuesday, December 22, while the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases from December 19 to December 22, and SEC filings on December 21 and 22, showed nothing for the company. Chip stocks fell that day after Congress passed a China chip bill tightening controls. Of the 32 other semiconductor companies with a market value of $2 billion or more, 31 ended lower.",
-      "link": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23?.tsrc=rss",
-      "time": "2026-12-23T18:10:04+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:73829aec-175f-3b9b-aed2-85fe806161f5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Baird Picked Seagate and GlobalFoundries for 2027. Hard Drives Look Like the Safer Shortage",
-      "summary": "Key TakeawaysSeagate and GlobalFoundries are among Baird\u2019s 2027 picks highlighted by CNBC. Nvidia and Micron aren\u2019t.",
-      "link": "https://www.tikr.com/blog/baird-picked-seagate-and-globalfoundries-for-2027-hard-drives-look-like-the-safer-shortage?ref=yahoofinance&tlnk=yf-261223-4x8hqfrf&.tsrc=rss",
-      "time": "2026-12-23T18:06:55+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:c63d9f52-b439-47ef-92ac-867e8bb770af",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla delivers first Cybercab to private individual",
-      "summary": "Tesla's self-driving and autonomy initiatives hit a new milestone today with the first delivery of a Cybercab to a private individual.",
-      "link": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html?.tsrc=rss",
-      "time": "2026-12-23T18:05:21+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:1b84b71e-636b-3954-8efa-93939375c0f8",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027?",
-      "summary": "One vote in Congress sent three AI chip giants tumbling in a single afternoon, and Nvidia's latest forecast hints the damage may matter less than it looks. The bigger risk could be hiding inside your own retirement accounts.",
-      "link": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/?.tsrc=rss",
-      "time": "2026-12-23T18:00:54+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:3c45282b-2f99-484e-946c-5921a9d5e947",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Why Jensen Huang's apology tour doesn't matter",
-      "summary": "Yahoo Finance's Executive Editor Brian Sozzi welcomes his panelists to look beyond Nvidia (NVDA) CEO Jensen Huang's apology tour to discuss whether it will lead to meaningful change at the company or do little to restore investor confidence. Today's Market Hang panel includes  StockBrokers.com Director of Investor Research Jessica Inskip,  The Technology Letter Editor Tiernan Ray, Barron\u2019s Reporter Jacob Sonenshine, and Ritholtz Wealth Management Research Associate; Exhibit A Co-Founder Matt Cerminaro,",
-      "link": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html?.tsrc=rss",
-      "time": "2026-12-23T17:57:03+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:fcd3ac9c-e9b3-3200-8f55-2004a1b761df",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech \u2014 sparking concern over Nvidia auditing process",
-      "summary": "Paul Griggs appeared to slur words and repeat questions after reportedly knocking back booze with Huang at a company retreat in Southern California.",
-      "link": "https://nypost.com/2026/12/23/business/pwc-boss-downed-whiskey-with-jensen-huang-appeared-to-slur-speech-at-fireside-chat-report/?.tsrc=rss",
-      "time": "2026-12-23T17:54:10+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:eac511c0-708e-369f-a720-f952fa49a270",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Realty Income Is Making a Big Change in 2027. Here's What It Could Mean for Your Passive Income.",
-      "summary": "The monthly dividend stock is expanding its growth capabilities heading into 2027.",
-      "link": "https://www.fool.com/investing/2026/12/23/realty-income-is-making-a-big-change-in-2027-here-s-what-it-could-mean-for-your-passive-income/?.tsrc=rss",
-      "time": "2026-12-23T17:53:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:44573d26-5035-3093-b2da-34090beb3e2e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "A $500 Investment in Micron Could Be Worth This Much by the End of 2027",
-      "summary": "Is the dip a buying opportunity or a sign to stay far away?",
-      "link": "https://www.fool.com/investing/2026/12/23/a-usd500-investment-in-micron-could-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-      "time": "2026-12-23T17:53:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:1d7abc1a-03f1-36c7-b246-fa4d0faa464d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates \u2018Compelling Opportunity\u2019",
-      "summary": "Tigress Financial lowered its price target on Nvidia to $360 from $425 but maintained a \u2018Strong Buy\u2019 rating, according to The Fly.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-sees-price-target-cut-but-analyst-says-recent-valuation-compression-creates-compelling-opportunity/cNdKMznRaeU?.tsrc=rss",
-      "time": "2026-12-23T17:52:17+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "analyst"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:c01a7d9e-dbcc-3dcd-8c0b-961e9cfe5c1f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
-      "summary": "A mix of catalysts, including robotaxis, contrarian value, the likelihood of falling jet fuel prices, tighter data center regulation, and an expanding addressable market, makes these five stocks excellent buys for 2027.",
-      "link": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/?.tsrc=rss",
-      "time": "2026-12-23T17:51:01+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:04907b07-b0e7-3d07-89bc-9666e991410c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
-      "summary": "Investors weren't happy with Tesla, Space Exploration Technologies, or Rocket Lab stocks for most of 2026 -- but they're warming to the idea.",
-      "link": "https://www.fool.com/investing/2026/12/23/tesla-spacex-rocket-lab-head-into-2027-price-where-id-buy-each/?.tsrc=rss",
-      "time": "2026-12-23T17:49:01+00:00",
       "touches": [
         "TSLA"
       ],
@@ -621,51 +1082,6 @@
       "new": true
     },
     {
-      "id": "rss:ce2ce3e8-7364-3a03-836b-823856802855",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Is Ford Stock Ready For A $2.2 Billion Germany Bill?",
-      "summary": "Ford Motor said in early December that it plans to stop building vehicles at a plant in Germany in June 2028, and that it expects pretax special charges of up to $2.2 billion for the closure. If you own the stock, the question is what that bill would cost you. The cash Ford has to pay it matters more than the size of the charge, and on that measure the bill looks manageable.",
-      "link": "https://www.trefis.com/stock/f/articles/637998/is-ford-stock-ready-for-a-2-2-billion-germany-bill/2026-12-23?.tsrc=rss",
-      "time": "2026-12-23T17:00:09+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:ae8a18f6-5e4c-3a83-8f6f-3855ec5762ab",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount",
-      "summary": "Tesla Shares Fall as China Weakness and Legal Turmoil Threaten the Bull Case",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-struggles-reclaim-400-165109363.html?.tsrc=rss",
-      "time": "2026-12-23T16:51:09+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:ece73b6a-6ed8-3abd-a9aa-740590e2f5af",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany \u2013 Hamburg Rollout Eyed In 2027",
-      "summary": "According to a report by Der Spiegel, Hamburg\u2019s transport minister said the city plans to initially allow each operator to deploy 100 vehicles.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-looks-to-enter-robotaxi-race-in-germany-hamburg-rollout-eyed-in-2027/cNdKsbyRaeu?.tsrc=rss",
-      "time": "2026-12-23T16:39:52+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:fcfbbf43-629b-301f-a2b0-5d88827b9dc7",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -713,40 +1129,6 @@
       "new": true
     },
     {
-      "id": "rss:f2139b3c-f987-3c8c-8e21-b4ef7b9cb3b7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Silver Range looks to advance Nevada gold projects and secure new partners in 2027",
-      "summary": "Silver Range Resources Ltd (TSX-V:SNG, OTC:SLRRF) is heading into 2027 with a focus on securing partners for its most prospective gold projects, led by an emerging exploration target at its East Goldfield property in Nevada. In a year-end shareholder letter, CEO Mike Power said the company...",
-      "link": "https://www.proactiveinvestors.com/companies/news/1104049/silver-range-looks-to-advance-nevada-gold-projects-and-secure-new-partners-in-2027-1104049.html?.tsrc=rss",
-      "time": "2026-12-23T16:18:00+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:b45fa6cd-7eb8-3858-904a-a8478afc2709",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "\u2018Tesla Went From Zero to 2M Cars/Year,\u2019 Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
-      "summary": "Tesla shares have rallied hard since merger talks with SpaceX collapsed, yet the stock still trails where the year began. Why a rebound, a bullish analyst, and a sky-high valuation are pulling investors in opposite directions.",
-      "link": "https://247wallst.com/investing/2026/12/23/tesla-went-from-zero-to-2m-cars-year-says-elon-musk-tsla-has-jumped-12-in-a-month-but-is-still-down-14-this-year/?.tsrc=rss",
-      "time": "2026-12-23T16:04:23+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:d061a46f-fe20-3d16-9c75-b3aefd4e37d4",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -764,21 +1146,6 @@
       "new": true
     },
     {
-      "id": "rss:543bca88-3adb-3c28-9502-e2f938ca6796",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027.",
-      "summary": "Bitcoin's 2026 has been a crypto winter with a side of frostbite. Here is why the thaw could start next year.",
-      "link": "https://www.fool.com/investing/2026/12/23/bitcoin-has-plunged-47-in-2026-here-are-3-reasons-it-can-rebound-in-2027/?.tsrc=rss",
-      "time": "2026-12-23T15:57:02+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:7265fdf8-5be9-3a23-88d2-c58ab696e5be",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -791,23 +1158,6 @@
         "AAPL"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7ef2daad-394d-37ad-a169-8b2562d29bd2",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Musk Calls Cybercab \u201cSomething Special.\u201d Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date",
-      "summary": "Key TakeawaysTesla\u2019s Robotaxi app has blocked Cybercab rides in two Austin suburbs since Dec. 16, the day after an empty Cybercab hit a barrier, and Elon Musk called Cybercab \u201csomething special\u201d two days later.",
-      "link": "https://www.tikr.com/blog/musk-calls-cybercab-something-special-tesla-halted-it-in-two-texas-suburbs-after-a-crash-bulls-need-a-restart-date?ref=yahoofinance&tlnk=yf-261223-hgv6992h&.tsrc=rss",
-      "time": "2026-12-23T15:34:28+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "halt"
-      ],
       "new": true
     },
     {
@@ -843,21 +1193,6 @@
       "new": true
     },
     {
-      "id": "rss:a199da60-8cd5-33e7-8321-0f1a4ac93070",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Bulls Spread \u201cthe Myth\u201d That Robotaxis Beat Uber on Cost, per Gary Black. Who\u2019s Right?",
-      "summary": "Key TakeawaysGary Black shared an analysis that says the car is only about 23% of what a driverless ride costs. Black has the better argument for now: Uber\u2019s network keeps cars busier, and that saves more per mile than a cheaper Cybercab does.",
-      "link": "https://www.tikr.com/blog/tesla-bulls-spread-the-myth-that-robotaxis-beat-uber-on-cost-per-gary-black-whos-right?ref=yahoofinance&tlnk=yf-261223-rpgmjqqg&.tsrc=rss",
-      "time": "2026-12-23T15:19:45+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:71074973-93ef-339e-8f24-94945e804f90",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -872,39 +1207,6 @@
       "tags": [
         "macro"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:6be6fb54-c215-46d5-b6b1-884d03281699",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
-      "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses S&P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027.",
-      "link": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html?.tsrc=rss",
-      "time": "2026-12-23T15:07:33+00:00",
-      "touches": [
-        "NVDA",
-        "TSLA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:008ae0aa-4aec-3290-bbe4-5011b28fcbca",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran",
-      "summary": "Oil prices fell Wednesday morning after US President Trump said there were \"no immediate plan\" to at",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-fall-president-trump-150619114.html?.tsrc=rss",
-      "time": "2026-12-23T15:06:19+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
       "new": true
     },
     {
@@ -940,55 +1242,6 @@
       "new": true
     },
     {
-      "id": "rss:4a34d1ed-d9fe-303c-8732-107ffda7658d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "What Happens to Your Gold IRA if the Company That Sold It Goes Out of Business",
-      "summary": "Your gold IRA runs through three separate companies, and only one of them failing leaves your metal safely in place. Which one matters most, and what should you check in your own account before trouble hits?",
-      "link": "https://247wallst.com/personal-finance/2026/12/23/what-happens-to-your-gold-ira-if-the-company-that-sold-it-goes-out-of-business/?.tsrc=rss",
-      "time": "2026-12-23T15:00:49+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:dc7ec45e-ddaf-3b30-9f4b-699dc8646d68",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Silver Prices Today: What Investors Need to Know About Silver\u2019s Latest Move",
-      "summary": "Silver is sliding again, and a hot inflation report is only part of the story. Two forces are tightening their grip on the metal, and one of them pays investors something silver never can.",
-      "link": "https://247wallst.com/investing/2026/12/23/silver-prices-today-what-investors-need-to-know-about-silvers-latest-move-4/?.tsrc=rss",
-      "time": "2026-12-23T15:00:37+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "macro"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:55f791e4-5b8c-3cb5-8c04-f31a25871c47",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "BC-Gold Futures",
-      "summary": "NEW YORK (AP) \u2014 Prices as of 10:00:00 AM Wednesday, December 23.Contract Open High Low Last Change Today's Volume Tuesday's Volume  Dec 26 3608.",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150023111.html?.tsrc=rss",
-      "time": "2026-12-23T15:00:23+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "macro"
-      ],
-      "new": true
-    },
-    {
       "id": "rss:e5d906bd-ebf6-33f7-810a-2c354b3387a5",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1021,128 +1274,15 @@
       "new": true
     },
     {
-      "id": "rss:7694631b-eb04-3d74-bc0c-a5cd4164c494",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "\u2018The Landlord of the AI Buildout,\u2019 Says Dan Ives of SpaceX. SPCX Has Surged 20% in a Month, and Starship\u2019s First Full Recovery Drove His Target Up to $250",
-      "summary": "Starship just caught both stages, yet Morgan Stanley warns the rocket may take a back seat to something else driving SpaceX's valuation. Which business really moves the stock, and why does one Wall Street bull call the company a landlord?",
-      "link": "https://247wallst.com/investing/2026/12/23/the-landlord-of-the-ai-buildout-says-dan-ives-of-spacex-spcx-has-surged-20-in-a-month-and-starships-first-full-recovery-drove-his-target-up-to-250/?.tsrc=rss",
-      "time": "2026-12-23T14:53:38+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:4f606141-2740-3938-abdf-85258f20a662",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Europe Sales Soar 140%",
-      "summary": "Chinese rivals are flooding European showrooms while the continent's legacy giants stall, yet Tesla is finding a way to thrive in the middle of the brawl. What separates it from the pack, and why does Elon Musk's own pitch miss the point?",
-      "link": "https://247wallst.com/investing/2026/12/23/tesla-europe-sales-soar-140/?.tsrc=rss",
-      "time": "2026-12-23T14:52:47+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:25e01b5c-0327-3742-999a-086813760da6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Waymo Gave 925,000 Rides Last Week on Over 7,000 Cars. So When Does Alphabet Get Paid?",
-      "summary": "Key TakeawaysWaymo gave more than 925,000 rides last week on a fleet of more than 7,000 vehicles, a pace of about 48 million rides a year. Waymo sits inside Alphabet\u2019s Other Bets segment, which lost $2.",
-      "link": "https://www.tikr.com/blog/waymo-gave-925000-rides-last-week-on-over-7000-cars-so-when-does-alphabet-get-paid?ref=yahoofinance&tlnk=yf-261223-v72pv735&.tsrc=rss",
-      "time": "2026-12-23T14:50:44+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:1ae23fe8-e2b7-383b-b6b8-5a22a0224823",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Elon Musk Says Tesla Went From Zero to 2 Million Cars a Year. But Is the Stock a Buy at 430 Times Earnings?",
-      "summary": "Tesla has the factories to build 2 million cars a year. Its results show it hasn't done it yet.",
-      "link": "https://www.fool.com/investing/2026/12/23/elon-musk-says-tesla-went-from-zero-to-2-million-cars-a-year-is-the-stock-a-buy-at-430-times-earnings/?.tsrc=rss",
-      "time": "2026-12-23T14:47:20+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:ec500dfb-af17-330a-9dcf-ef8bda2700f1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Which Magnificent 7 stock offers the most upside for 2027?",
-      "summary": "Investing.com -- The seven stocks split into three groups on valuation and on InvestingPro Fair Value upside. NVIDIA (NVDA) screens cheapest relative to its own history, with the most upside. Tesla (TSLA) and Apple (AAPL) sit at the other end, trading well above model value. Prices are as of Dec 22, 2026 (close). Fair Value is as of Dec 23, 2026, and the multiples are as of each company\u2019s latest reported period.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/magnificent-7-stock-offers-most-143608249.html?.tsrc=rss",
-      "time": "2026-12-23T14:36:08+00:00",
-      "touches": [
-        "AAPL",
-        "NVDA",
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:3631754e-24c9-3d45-9abc-ce53b0ccaa63",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "3 Things to Know About Vista Gold's Artemis Deal",
-      "summary": "Vista Gold says building Mt Todd alone would have come with dilution, so it agreed to be acquired by Artemis Gold, pending shareholder approval.",
-      "link": "https://www.fool.com/earnings/takeaways/2026/12/23/vista-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "time": "2026-12-23T14:31:50+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "deal",
-        "regulatory"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:b3159598-46a4-36c8-a489-a809f11f451e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Value per Security",
-      "summary": "LONDON, December 23, 2026-- DB ETC PLC",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/value-per-security-142800918.html?.tsrc=rss",
-      "time": "2026-12-23T14:28:00+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:1b40bbb2-1e72-327d-a431-1f4d7446e860",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "GC=F",
+      "ticker": "GLD",
       "title": "Gold Investors Face an Unexpected Inflation Twist",
       "summary": "A familiar inflation hedge is facing an unfamiliar challenge.",
       "link": "https://finance.yahoo.com/markets/commodities/articles/gold-investors-face-unexpected-inflation-142134600.html?.tsrc=rss",
       "time": "2026-12-23T14:21:34+00:00",
       "touches": [
-        "GC=F",
         "GLD"
       ],
       "tags": [
@@ -1166,51 +1306,6 @@
       "new": true
     },
     {
-      "id": "rss:d9a1b827-765d-32c6-9798-268e017a0890",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "American Eagle Gold Corp. (TSXV: AE) Reflects on Successful 2026, Expands Drill Program, and Invites Investors to Ore Day Vancouver",
-      "summary": "TORONTO, Ontario, December 23, 2026 \u2014 Leads & Copy \u2014 American Eagle Gold Corp. (TSXV: AE) (OTCQB: AMEGF) is reflecting on a successful 2026, a year marked by significant fundraising, strategic investments, and the continuation of its largest-ever drill program at its 100%-owned NAK copper-gold...",
-      "link": "https://canadianmarkets.news/american-eagle-gold-corp-tsxv-ae-reflects-on-successful-2026-expands-drill-program-and-invites-investors-to-ore-day-vancouver/?.tsrc=rss",
-      "time": "2026-12-23T13:51:20+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:8857550f-09cf-3e2f-a434-2dd5d41085d7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "What Could Send Apple Stock Higher?",
-      "summary": "Apple stock has had a strong year, so the question for anyone who owns it is what could lift it meaningfully from here. More than one thing could lift the shares, but the nearest sits inside Apple's biggest business, where Apple introduced a new phone in September. The catch is that on its November call Apple could not say when it would make as many as people want. So what is Apple counting on, and is it working yet.",
-      "link": "https://www.trefis.com/stock/aapl/articles/637925/what-could-send-apple-stock-higher/2026-12-23?.tsrc=rss",
-      "time": "2026-12-23T13:50:12+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f8058c03-e12e-3ef1-b7f7-eaa9751daed1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Park Edge Advisors to Launch the Park Edge Adaptive Risk\u2122 ETF, Closes Section 351 Exchange Window for Eligible Investors on January 6th, 2027",
-      "summary": "Park Edge Advisors, LLC (\"Park Edge\") previously announced plans to launch the Park Edge Adaptive Risk\u2122 ETF (NYSE Arca: KISS) (the \"Fund\") with Twin Oak ETF Company (\"Twin Oak\"). The Fund is expected to begin trading the week of January 11-15, 2027. Before launch, eligible investors can contribute portfolios of appreciated securities in exchange for Fund shares through a Section 351 exchange. The exchange window closes January 6th, 2027.",
-      "link": "https://finance.yahoo.com/markets/options/articles/park-edge-advisors-launch-park-133900377.html?.tsrc=rss",
-      "time": "2026-12-23T13:39:00+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:53ef7052-9a8f-36fa-82e3-a83fd9a27abb",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1223,57 +1318,6 @@
         "NEM"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:4c326301-1a21-33db-b846-e4d7477612fc",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Clara completes 1,151m drilling programme at Harrington",
-      "summary": "Initial gold assay results from 16 RC holes are expected in early 2027, with further work planned subject to weather.",
-      "link": "https://www.mining-technology.com/news/clara-completes-1151m-drilling-harrington/?.tsrc=rss",
-      "time": "2026-12-23T13:22:15+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:73d3bba9-6a7d-3881-9ca7-a2ebd60e25a3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "TSX futures edge higher ahead of key U.S. inflation data",
-      "summary": "Investing.com - Futures linked to Canada\u2019s main stock index pointed higher on Wednesday, although gains were capped by gold and oil prices, while investors awaited the release of key U.S. inflation data.",
-      "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-edge-higher-ahead-131212851.html?.tsrc=rss",
-      "time": "2026-12-23T13:12:12+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "macro"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:d180af7d-68ba-4c44-a4aa-092e2cc4755a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Silver price today, Wednesday, December 23, 2026:  Silver slides 39.5% since last year",
-      "summary": "Silver March futures opened at $41.76 per ounce on Wednesday, December 23, 2026, down 1.2% from Tuesday's open. Silver prices are down from the open, falling to $41.50 as of 7:29 a.m. ET.",
-      "link": "https://finance.yahoo.com/personal-finance/investing/article/silver-price-today-wednesday-december-23-2026-silver-slides-395-since-last-year-123717042.html?.tsrc=rss",
-      "time": "2026-12-23T12:37:17+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "macro"
-      ],
       "new": true
     },
     {
@@ -1444,82 +1488,6 @@
       "time": "2026-12-22T04:24:00+00:00",
       "touches": [
         "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:5ec9a79d-a29b-38fd-9d80-c71d2a931bf8",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "A 44-Year-Old Bought $10,000 of Gold the Day It Became as Easy to Buy as a Stock in 2004. Now 66, She Has About $76,400 and Saw It Rise in 2008 as Stocks Sank",
-      "summary": "A 44-year-old who put $10,000 into the first U.S. gold ETF on its first day in 2004 has about $76,400 at 66, and her gold rose in 2008 as stocks sank.",
-      "link": "https://247wallst.com/personal-finance/2026/12/21/a-44-year-old-bought-10000-of-gold-the-day-it-became-as-easy-to-buy-as-a-stock-in-2004-now-66-she-has-about-76400-and-saw-it-rise-in-2008-as-stocks-sank/?.tsrc=rss",
-      "time": "2026-12-21T23:52:00+00:00",
-      "touches": [
-        "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:b7fe2e08-1fb4-372a-9a26-3f47cd486115",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "Daily ETF Flows: Investors Buy The Dip In GLD",
-      "summary": "<p>Here are the daily ETF fund flows for December 18, 2026.</p>",
-      "link": "http://www.etf.com/sections/daily-etf-flows/daily-etf-flows-investors-buy-dip-gld?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
-      "time": "2026-12-21T23:05:05+00:00",
-      "touches": [
-        "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e3aab9c4-362f-345d-a6e0-5366a17777e7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "ETF League Tables: State Street Gains $125M",
-      "summary": "<p>Table below reflects daily flows on December 18, 2026 and asset totals as of that date.</p>",
-      "link": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-state-street-gains-125m?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
-      "time": "2026-12-21T23:05:05+00:00",
-      "touches": [
-        "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:5e7df4e5-9004-3fcc-a011-d2de0ed81af4",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NEM",
-      "title": "Mining stocks outlook for 2027: Kinross Gold leads on valuation",
-      "summary": "Investing.com -- Miners enter 2027 after a sharp sell-off, with copper miners giving back about 25% after the AI sell-off began in October, and copper, aluminium and gold prices about 20% lower since September.",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/mining-stocks-outlook-2027-kinross-212609556.html?.tsrc=rss",
-      "time": "2026-12-21T21:26:09+00:00",
-      "touches": [
-        "NEM"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7ec9678b-2502-32ce-af1e-f29a7e9593c6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "XLB: No Five-Year Win Over The Market Since 2009",
-      "summary": "$10,000 put in the materials fund XLB ten years ago is $23,500 today, against $37,700 in an S&P 500 fund. XLB beat the S&P 500 in 60 of 203 one-year holds since 2009 and 15 of 179 three-year holds, but in none of the five-year holds that started after December 2008. Good single years for materials are common; a winning five years has not come since then.",
-      "link": "https://www.trefis.com/stock/xlb/articles/637002/keep-xlb-10-000-became-23-500-in-10-years-the-s-p-500-fund-37-700/2026-12-21?.tsrc=rss",
-      "time": "2026-12-21T19:30:11+00:00",
-      "touches": [
-        "GLD",
-        "NEM"
       ],
       "tags": [],
       "new": true

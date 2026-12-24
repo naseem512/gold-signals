@@ -1,8 +1,8 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-23T18:58:27Z",
+  "created_at": "2026-12-24T00:19:29Z",
   "mode": "daily",
-  "as_of": "2026-12-21 close",
+  "as_of": "2026-12-23 close",
   "universe": 17,
   "scanned": 17,
   "failed": 0,
@@ -14,34 +14,44 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "QQQ",
+      "symbol": "AMZN",
       "setups": [
         "breakout_20d"
       ],
-      "price": 677.99,
-      "close_date": "2026-12-21",
-      "rsi": 56.2,
-      "volume": 18607908
+      "price": 273.24,
+      "close_date": "2026-12-23",
+      "rsi": 63.2,
+      "volume": 22760861
     },
     {
       "symbol": "META",
       "setups": [
         "breakout_20d"
       ],
-      "price": 722.49,
-      "close_date": "2026-12-21",
-      "rsi": 66.2,
-      "volume": 4981183
+      "price": 730.22,
+      "close_date": "2026-12-23",
+      "rsi": 67.3,
+      "volume": 8088818
     },
     {
-      "symbol": "AMZN",
+      "symbol": "MSFT",
       "setups": [
-        "breakout_20d"
+        "reclaim_ma20"
       ],
-      "price": 269.62,
-      "close_date": "2026-12-21",
-      "rsi": 60.9,
-      "volume": 11058860
+      "price": 460.21,
+      "close_date": "2026-12-23",
+      "rsi": 46.8,
+      "volume": 12419035
+    },
+    {
+      "symbol": "NEM",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 107.8,
+      "close_date": "2026-12-23",
+      "rsi": 49.6,
+      "volume": 2622203
     }
   ],
   "counts": {
@@ -50,7 +60,7 @@
     "illiquid": 0,
     "short": 0,
     "scanned": 17,
-    "hits": 3
+    "hits": 4
   },
   "seconds": 0.1
 }
