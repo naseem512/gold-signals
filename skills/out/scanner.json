@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-24T08:49:32Z",
+  "created_at": "2026-12-24T17:15:13Z",
   "mode": "daily",
   "as_of": "2026-12-23 close",
   "universe": 17,
@@ -21,7 +21,7 @@
       "price": 140.81,
       "close_date": "2026-12-23",
       "rsi": 46.7,
-      "volume": 196558036
+      "volume": 85799625
     },
     {
       "symbol": "AMZN",
@@ -31,7 +31,7 @@
       "price": 273.24,
       "close_date": "2026-12-23",
       "rsi": 63.2,
-      "volume": 22760861
+      "volume": 8056179
     },
     {
       "symbol": "MSFT",
@@ -41,7 +41,7 @@
       "price": 460.21,
       "close_date": "2026-12-23",
       "rsi": 46.9,
-      "volume": 12419035
+      "volume": 3451666
     },
     {
       "symbol": "NEM",
@@ -51,7 +51,7 @@
       "price": 107.8,
       "close_date": "2026-12-23",
       "rsi": 49.7,
-      "volume": 2622203
+      "volume": 874726
     },
     {
       "symbol": "RGLD",
@@ -61,7 +61,7 @@
       "price": 258.19,
       "close_date": "2026-12-23",
       "rsi": 53.5,
-      "volume": 251912
+      "volume": 65911
     }
   ],
   "counts": {
@@ -72,5 +72,5 @@
     "scanned": 17,
     "hits": 5
   },
-  "seconds": 0.1
+  "seconds": 0.2
 }
