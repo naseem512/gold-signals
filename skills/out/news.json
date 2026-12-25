@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T19:49:34.928362+00:00",
+  "checked": "2026-12-25T23:58:13.616907+00:00",
   "moves": [
     {
       "ticker": "AAPL",
@@ -83,6 +83,132 @@
     }
   ],
   "items": [
+    {
+      "id": "rss:3697353b-6920-3ab9-8bff-3c671833d936",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000",
+      "summary": "The U.S. Mint launched the American Gold Eagle on Oct. 20, 1986, when gold was $425 an ounce. $10,000 of gold bought then was worth about $86,063 as of the Dec. 18 close.",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss",
+      "time": "2026-12-25T23:38:00+00:00",
+      "touches": [
+        "GC=F",
+        "GLD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+      "summary": "Offering a solid yield and consistent dividend growth, NextEra remains a standout among utility stocks.",
+      "link": "https://www.fool.com/investing/2026/12/25/heres-what-10000-in-nextera-energy-would-pay-you-in-dividends-in-2027/?.tsrc=rss",
+      "time": "2026-12-25T22:50:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:a40638d5-e953-3922-b960-d034389ec155",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
+      "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
+      "time": "2026-12-25T22:25:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:d1ed574c-4403-3f99-9d71-19d618d733b7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+      "summary": "You could see your investment grow to over $450,000.",
+      "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+      "time": "2026-12-25T22:25:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:287dcbd0-5b3d-3804-9429-df2937e686cf",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+      "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
+      "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
+      "time": "2026-12-25T21:48:35+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:08d7b692-43ba-37d9-bab7-0e97314eba4a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+      "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
+      "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+      "time": "2026-12-25T21:02:45+00:00",
+      "touches": [
+        "AAPL",
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6d4a3b92-5cd0-34f0-87c5-29fed5d50bd4",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+      "summary": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms.",
+      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+      "time": "2026-12-25T20:32:44+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:65c4f74d-2728-366b-973f-54256c112963",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+      "summary": "Buffett believed that most people shouldn\u2019t pick stocks as he did. Instead, try a low-cost index fund like this one.",
+      "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
+      "time": "2026-12-25T19:50:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
     {
       "id": "rss:4d9dac64-0066-30a1-9a01-bdda83405af1",
       "source": "Yahoo Finance",
@@ -242,69 +368,6 @@
       "new": true
     },
     {
-      "id": "rss:3f51a49c-c8e5-348c-907d-3ac42f5a5472",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Nvidia\u2019s biggest bull resets his stock price target for 2027",
-      "summary": "Here is what could happen to Nvidia shares next.",
-      "link": "https://www.thestreet.com/investing/stocks/nvidias-biggest-bull-resets-his-stock-price-target-for-2027?.tsrc=rss",
-      "time": "2026-12-25T18:17:00+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "analyst"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:b538fd37-5c22-35e0-bee6-24874e563b00",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-      "summary": "Netflix, Apple, Verizon, and American Express are all worth owning going into 2027, but I think one is the most attractive of the four.",
-      "link": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss",
-      "time": "2026-12-25T18:03:01+00:00",
-      "touches": [
-        "AAPL",
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:de1a9870-9f55-3dc6-ae6e-bc116aada78c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
-      "summary": "The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.",
-      "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss",
-      "time": "2026-12-25T18:03:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:813bbb21-0fe5-34da-b8e0-21b48b3b50fb",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders",
-      "summary": "Key TakeawaysFormer SEC Chair Gary Gensler said the AI spending boom will probably crest by the end of 2027, and that stock markets usually crest before the spending does. Analysts still expect Nvidia\u2019s revenue to grow 27% in its year ending January 2029, which comes right after the crest Gensler sees.",
-      "link": "https://www.tikr.com/blog/opinion-ais-capex-boom-will-probably-crest-by-end-of-2027-per-gary-gensler-thats-a-warning-for-nvidia-holders?ref=yahoofinance&tlnk=yf-261225-m3rw5mf8&.tsrc=rss",
-      "time": "2026-12-25T17:55:56+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:5f05747e-e4c0-3cda-9a9a-330c201762d3",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -330,113 +393,6 @@
       "time": "2026-12-25T16:42:46+00:00",
       "touches": [
         "TSLA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:9e22a9d4-5ac4-3f0d-9448-ad4c0ef52bcb",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
-      "summary": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
-      "time": "2026-12-25T16:28:08+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:bfed9380-c02c-32bb-a01a-2309b228b0a6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
-      "summary": "Jensen Huang wants to stop selling chips and start leasing them, a move born from a smuggling scandal. For a retiree with a six-figure NVIDIA stake, the rally feels great, but the shift could rewrite how the company reports its growth.",
-      "link": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/?.tsrc=rss",
-      "time": "2026-12-25T16:05:12+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:5d6f9908-fa5c-384e-ae9c-de9eedd218da",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
-      "summary": "AMD has crushed Nvidia this year, yet the business with faster growth, lower multiples and far more cash sits on the losing side. Stretch the timeline back a few years and the scoreboard flips, which raises a question about which stock holds the real edge.",
-      "link": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/?.tsrc=rss",
-      "time": "2026-12-25T15:57:38+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:d4eae9c8-9682-3219-8ca2-4f74f7b5720f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out",
-      "summary": "Bear markets are painful, and history is clear that the best thing to do is, well, nothing.",
-      "link": "https://www.fool.com/investing/2026/12/25/if-a-bear-market-is-coming-history-says-investors-who-avoid-this-1-mistake-will-win-out/?.tsrc=rss",
-      "time": "2026-12-25T15:50:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:af16046a-2ba8-3770-b6f8-940350bb63cb",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Should NuScale Investors Worry About a Reverse Split in 2027?",
-      "summary": "NuScale's shares may be further from the reverse-split danger zone than they look.",
-      "link": "https://www.fool.com/investing/2026/12/25/should-nuscale-investors-worry-about-reverse-stock-split-2027/?.tsrc=rss",
-      "time": "2026-12-25T15:50:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:54009f78-8c6b-383f-b0d2-8f8366516671",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
-      "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
-      "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
-      "time": "2026-12-25T15:38:42+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:6bf29848-2999-3f2f-aa06-49acb844191d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "2 Dividend Stocks to Buy Now and Never Sell",
-      "summary": "You can hold these stocks through every market storm.",
-      "link": "https://www.fool.com/investing/2026/12/25/2-dividend-stocks-to-buy-now-and-never-sell/?.tsrc=rss",
-      "time": "2026-12-25T15:20:02+00:00",
-      "touches": [
-        "NVDA"
       ],
       "tags": [
         "capital"
@@ -779,13 +735,13 @@
       "new": true
     },
     {
-      "id": "rss:67468b21-aaa5-37bc-a065-7f2d74ab9444",
+      "id": "rss:bdca0587-f28c-3146-b6ff-402c1de9fb50",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "GC=F",
       "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option",
       "summary": "1911 Gold Corporation (\"1911 Gold\" or the \"Company\") (TSXV: AUMB) (OTCQX: AUMBF) (FRA: 2KY) is pleased to announce that it has entered into a gold purchase agreement dated December 24, 2026 (the \"Stream Agreement\") with Auramet Capital Partners, L.P. (\"Auramet\"), pursuant to which Auramet will pay the Company a cash deposit of US$10,000,000 (the \"Deposit\") in exchange for the right to purchase 2.95% of the payable gold produced from the Company's True North Gold Project (\"True North\") and the su",
-      "link": "https://finance.yahoo.com/news/1911-gold-enters-us-10-223900564.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/1911-gold-enters-us-10-223900920.html?.tsrc=rss",
       "time": "2026-12-24T22:39:00+00:00",
       "touches": [
         "GC=F"
@@ -1143,21 +1099,6 @@
       "new": true
     },
     {
-      "id": "rss:b5929451-ed0e-32f5-aaaf-3888b356bdde",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
-      "summary": "Apple rose 0.57% Thursday, leaving the target about 16% above the current price.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss",
-      "time": "2026-12-24T17:28:07+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:153b2d8e-9ca5-3d1d-b46a-afcbc4389547",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1186,23 +1127,6 @@
       ],
       "tags": [
         "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:257fd5be-d95b-38d4-afd9-e7b5626f8ec1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Russia\u2019s Sberbank Launches Bitcoin, Ether Trading in Banking App",
-      "summary": "Russia\u2019s largest bank, Sberbank, has started offering Bitcoin (CRYPTO: $BTC) and Ether (CRYPTO: $ETH) trading...",
-      "link": "https://www.cryptoprowl.com/releases/russias-sberbank-launches-bitcoin-ether-trading-in-banking-app-8536?.tsrc=rss",
-      "time": "2026-12-24T17:06:00+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [
-        "capital"
       ],
       "new": true
     },
@@ -1251,40 +1175,6 @@
         "TSLA"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f6988e38-143d-3fce-b067-f4bdf16aad8e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Musk: \u201cMany Machines Are Needed to Make the Machines to Make the Machines.\u201d Optimus Means Tesla Buys Machine Tools Too",
-      "summary": "Key TakeawaysGermany\u2019s competition watchdog cleared Tesla to buy parts of EMAG, a German maker of high-precision machine tools. The deal is small for Tesla, but it shows that Optimus has to be a factory-building project before it can bring in revenue.",
-      "link": "https://www.tikr.com/blog/musk-many-machines-are-needed-to-make-the-machines-to-make-the-machines-optimus-means-tesla-buys-machine-tools-too?ref=yahoofinance&tlnk=yf-261225-qw8x5rrr&.tsrc=rss",
-      "time": "2026-12-24T16:49:34+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:8ea4dd70-8c4e-3d9f-be51-3ffec6118083",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge",
-      "summary": "A rough year for two popular inflation hedges hides a decade of impressive purchasing-power gains.",
-      "link": "https://www.fool.com/investing/2026/12/24/gold-s-35-slide-and-bitcoin-s-brutal-drawdown-the-myth-of-the-perfect-hedge/?.tsrc=rss",
-      "time": "2026-12-24T15:52:02+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "macro"
-      ],
       "new": true
     },
     {
@@ -1348,39 +1238,6 @@
         "GLD"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:5130f94e-e8ca-38cf-b514-14ffb7e4298d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "Robert Kiyosaki Told CNN in February 2009 to Look at \u2018Buying Gold if You Have a Lot of Money.\u2019 $100,000 in Gold the Next Day Grew to About $370,600",
-      "summary": "On Feb. 4, 2009, Robert Kiyosaki told CNN to look at buying gold. $100,000 in gold the next day was worth about $370,600 as of the Dec. 18, 2026 close.",
-      "link": "https://247wallst.com/personal-finance/2026/12/23/robert-kiyosaki-told-cnn-in-february-2009-to-look-at-buying-gold-if-you-have-a-lot-of-money-100000-in-gold-the-next-day-grew-to-about-370600/?.tsrc=rss",
-      "time": "2026-12-23T23:41:00+00:00",
-      "touches": [
-        "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:41681a70-96ad-36e1-9dd9-d6395174e21f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "CDE",
-      "title": "Bought Silver at January\u2019s Peak? The SLV ETF Is Down 65% Since",
-      "summary": "One Friday in January erased more than a quarter of SLV's value in a single session, and the Fed is still tightening. Even the most optimistic bank forecast for silver leaves January's buyers far from breakeven.",
-      "link": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/?.tsrc=rss",
-      "time": "2026-12-23T21:57:52+00:00",
-      "touches": [
-        "CDE"
-      ],
-      "tags": [
-        "earnings",
-        "macro"
-      ],
       "new": true
     }
   ],
