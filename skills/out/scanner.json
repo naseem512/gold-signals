@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-25T13:42:52Z",
+  "created_at": "2026-12-25T19:49:34Z",
   "mode": "daily",
   "as_of": "2026-12-24 close",
   "universe": 17,
@@ -73,5 +73,5 @@
     "scanned": 17,
     "hits": 5
   },
-  "seconds": 0.1
+  "seconds": 0.2
 }
