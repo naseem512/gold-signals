@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T23:58:13.616907+00:00",
+  "checked": "2026-12-26T05:50:00.408499+00:00",
   "moves": [
     {
       "ticker": "AAPL",
@@ -83,6 +83,197 @@
     }
   ],
   "items": [
+    {
+      "id": "rss:1b8c7d22-d6c7-3ceb-889b-da5080c3125f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+      "summary": "The retail giant could grow its earnings at a healthy clip for years and still deliver disappointing returns for investors.",
+      "link": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
+      "time": "2026-12-26T05:24:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:560709b1-ed85-3050-b3a0-33d765977523",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Gold Recycling Market Size to Reach USD 1.94 Billion by 2033, Growing at 5.5% CAGR as Gold Price Volatility and Compliance-Driven Traceability Fuel Secondary Recovery - Verified Market Research",
+      "summary": "The Global Gold Recycling Market is expanding steadily as industrial buyers, jewelry manufacturers, and electronics producers increasingly turn to secondary gold sources to stabilize supply and manage cost volatility. Rising regulatory emphasis on responsible sourcing, waste traceability, and hazardous material handling is pushing recyclers to formalize collection and strengthen documentation across the value chain. Advances in pyrometallurgical and hydrometallurgical processing technologies are",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-recycling-market-size-reach-043100651.html?.tsrc=rss",
+      "time": "2026-12-26T04:31:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:a3300c20-8cb6-36ad-824f-ee1d9ca5c5fb",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather\u2019s Gift Is Now Worth About $18,288",
+      "summary": "On Christmas 2005, a grandfather put a one-ounce gold coin in each of his five grandchildren's stockings, when gold was $500 an ounce. As of the Dec. 18 close, each coin's gold is worth about $3,658.",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/five-grandchildren-found-a-1-ounce-gold-coin-in-their-christmas-stockings-in-2005-when-gold-was-500-their-88-year-old-grandfathers-gift-is-now-worth-about-18288/?.tsrc=rss",
+      "time": "2026-12-26T04:22:00+00:00",
+      "touches": [
+        "GC=F",
+        "GLD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:eebb9f35-35ba-3bc5-abaa-b1eb1e53c491",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
+      "summary": "The specialty glass maker can easily afford a dividend increase, but management has other plans for the company's growing cash flow.",
+      "link": "https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/?.tsrc=rss",
+      "time": "2026-12-26T04:12:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:79c14cd0-02eb-300e-a399-63fcb6c2dd15",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+      "summary": "Tesla (NasdaqGS:TSLA) is projected to exceed 500,000 vehicle deliveries in Q4 2026 according to multiple industry analysts. Analyst projections suggest Q4 2026 deliveries would set a new quarterly record for the automaker if achieved. Potential record Q4 volumes are also expected to push Tesla to a new annual delivery high for 2026. Analysts see possible record Q4 deliveries as only one part of Tesla's evolving demand, capacity and supply story. Find out what the 3 warning signs mean for...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss",
+      "time": "2026-12-26T03:08:25+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:29fe53f2-a508-387a-983f-50ef4d383d42",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Lucid sends Elon Musk a 35,000-car message",
+      "summary": "While Tesla built a new car to run without a driver, Lucid is building Uber\u2019s robotaxis on the same line as its family SUV.",
+      "link": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message?.tsrc=rss",
+      "time": "2026-12-26T03:03:00+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:7b9082d8-6526-3c66-8dca-46dfcd151111",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Havelock Investments Names Goldco Its Top Gold IRA Company Going Into 2027",
+      "summary": "Havelock Investments ranks Goldco its top gold IRA company for 2027 after scoring firms on six factors, and shares three questions savers should ask before moving retirement money.Chicago, IL , Dec. 25, 2026 (GLOBE NEWSWIRE) -- Havelock Investments, a Chicago-based publisher of plain-language research on gold IRAs and precious metals, today named Goldco its top gold IRA company going into 2027. Goldco holds the No. 1 \"Best Overall\" spot in Havelock's current rankings, and the firm said the compa",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/havelock-investments-names-goldco-top-025500985.html?.tsrc=rss",
+      "time": "2026-12-26T02:55:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:1d3e8b5e-17aa-3209-9951-79b5c5adc7a4",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Apple shoppers face a surprising deadline after Christmas",
+      "summary": "Americans who received an iPhone, iPad or AirPods for Christmas could have considerably less time to return their gifts than they realize.",
+      "link": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas?.tsrc=rss",
+      "time": "2026-12-26T02:37:00+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:e2e7b837-7641-3704-8334-d745ee8833c0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+      "summary": "Quick Read Elon Musk\u2019s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk\u2019s fortune is tied to...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+      "time": "2026-12-26T02:30:07+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:a58e0495-f087-35d5-9f31-a5d7f3d84a1d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+      "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
+      "link": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/?.tsrc=rss",
+      "time": "2026-12-26T01:51:02+00:00",
+      "touches": [
+        "AAPL",
+        "NVDA",
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:0e7a2b08-00e1-35dd-bc8b-6b3530fd81aa",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+      "summary": "Raymond James\u2019 Simon Leopold has the Street\u2019s highest price target on Nvidia. His record on the stock tells a more complicated story.",
+      "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
+      "time": "2026-12-26T01:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:372ba1ab-aa49-31f3-9f30-1e5719128c3f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+      "summary": "SpaceX is a remarkable business, but a $1.9 trillion starting price makes it a tough engine for a $300-a-month millionaire plan.",
+      "link": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/?.tsrc=rss",
+      "time": "2026-12-26T00:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
     {
       "id": "rss:3697353b-6920-3ab9-8bff-3c671833d936",
       "source": "Yahoo Finance",
@@ -284,87 +475,6 @@
         "NVDA"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:18fd2760-5d8e-3179-b3b0-38b497752ad7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
-      "summary": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
-      "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
-      "time": "2026-12-25T18:36:31+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "legal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:150d4d28-a62f-3f09-8d0d-f991b3b3fcc7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
-      "summary": "One of Berkshire\u2019s core businesses could help it capitalize on the AI boom.",
-      "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss",
-      "time": "2026-12-25T18:35:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:53974aba-b6ce-367f-bb14-da1f7ecb7be3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
-      "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her case has a surprising twist for 2027.",
-      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
-      "time": "2026-12-25T18:32:33+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:eff562ac-4e08-306b-ae96-924d247ad26c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
-      "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX\u2019s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does.",
-      "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
-      "time": "2026-12-25T18:20:32+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:c81d54d5-04c9-33b8-a93c-97111f8b311c",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-      "summary": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze.",
-      "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
-      "time": "2026-12-25T18:17:22+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "people"
-      ],
       "new": true
     },
     {
@@ -735,13 +845,13 @@
       "new": true
     },
     {
-      "id": "rss:bdca0587-f28c-3146-b6ff-402c1de9fb50",
+      "id": "rss:67468b21-aaa5-37bc-a065-7f2d74ab9444",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "GC=F",
       "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option",
       "summary": "1911 Gold Corporation (\"1911 Gold\" or the \"Company\") (TSXV: AUMB) (OTCQX: AUMBF) (FRA: 2KY) is pleased to announce that it has entered into a gold purchase agreement dated December 24, 2026 (the \"Stream Agreement\") with Auramet Capital Partners, L.P. (\"Auramet\"), pursuant to which Auramet will pay the Company a cash deposit of US$10,000,000 (the \"Deposit\") in exchange for the right to purchase 2.95% of the payable gold produced from the Company's True North Gold Project (\"True North\") and the su",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/1911-gold-enters-us-10-223900920.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/news/1911-gold-enters-us-10-223900564.html?.tsrc=rss",
       "time": "2026-12-24T22:39:00+00:00",
       "touches": [
         "GC=F"
@@ -1020,36 +1130,6 @@
       "new": true
     },
     {
-      "id": "rss:8e63ccd8-0196-32ab-9883-9f51e2f263f5",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-      "summary": "On Dec. 24, 2026, stocks extend gains as the broader market pushes higher before the holiday break.",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/?.tsrc=rss",
-      "time": "2026-12-24T17:40:05+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:43fdfbbe-5281-3236-b83a-450d78f16341",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-      "summary": "Google's custom chips are becoming a business in their own right.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss",
-      "time": "2026-12-24T17:38:44+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:173bd477-44ff-3d8b-81bd-1450814c29cb",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1075,102 +1155,6 @@
       "summary": "Tesla's latest breakthrough could reshape its long-term revenue model.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-delivers-major-tesla-173830009.html?.tsrc=rss",
       "time": "2026-12-24T17:38:30+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:b1a62c74-1452-337d-872e-b52a56b890a2",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-      "summary": "Google's custom AI chips are becoming a business themselves.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss",
-      "time": "2026-12-24T17:38:28+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:153b2d8e-9ca5-3d1d-b46a-afcbc4389547",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-      "summary": "Tesla rose 0.35% Thursday as a federal safety review of the two-seat vehicle continued.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-      "time": "2026-12-24T17:27:55+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:5be9cea2-6b8b-3f83-86f7-16fbffcd1128",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Billionaire John Paulson Had $1.14 Billion Riding on Just 3 Gold Stocks, and Their Value Climbed $99 Million Without Buying Another Share",
-      "summary": "John Paulson parked nearly 40% of his firm's reported portfolio in three gold developers that earn nothing yet. A December deal at NovaGold deepens his bet, and the next big disclosure could decide whether it pays off.",
-      "link": "https://247wallst.com/investing/2026/12/24/billionaire-john-paulson-had-1-14-billion-riding-on-just-3-gold-stocks-and-their-value-climbed-99-million-without-buying-another-share/?.tsrc=rss",
-      "time": "2026-12-24T17:26:34+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "deal"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:7f81ad33-607a-3fda-bbc0-c8f235899b07",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Limited Edition Collectibles: When 'Limited' Actually Means Worthless",
-      "summary": "Here's a look at the markdown patterns the retailer has followed in previous years, including what shoppers should buy now and what may be worth waiting on.",
-      "link": "https://moneylion.com/trending/money/limited-edition-collectibles-or-worthless-trash?.tsrc=rss",
-      "time": "2026-12-24T17:00:39+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:d4a1be03-e459-3810-aa26-f8789b2d8fa0",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-      "summary": "The iShares Core S&P U.S. Value ETF (IUSV) is a value fund, meant to own US companies priced cheaply against their profits and assets. Over the past decade, $100,000 in it became about $284,000 with every dividend reinvested. That beat safe Treasury bills easily, but an S&P 500 fund, which holds the largest US companies, did better, and owners sat through a sharp fall on the way.",
-      "link": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24?.tsrc=rss",
-      "time": "2026-12-24T17:00:06+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:661abf53-7bee-30a2-998b-edeb30639e77",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
-      "summary": "You may be in your sixties, or close, with much of your savings in the Nasdaq-100 fund, QQQ. It holds the largest companies listed on the Nasdaq stock exchange. Once the paychecks stop, the question is whether it can pay your bills, and whether one fund should carry your whole retirement.",
-      "link": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss",
-      "time": "2026-12-24T16:50:12+00:00",
       "touches": [
         "TSLA"
       ],
@@ -1221,21 +1205,6 @@
       "time": "2026-12-24T14:08:27+00:00",
       "touches": [
         "GDX"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:2b905f0b-dee1-3d28-ba03-a17f900d05d2",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
-      "summary": "A 67-year-old found 20 American Gold Eagles her late mother bought in October 2008 and kept wrapped in foil in the freezer. As of the Dec. 18, 2026 close, they were worth about $73,153.",
-      "link": "https://247wallst.com/personal-finance/2026/12/23/her-mother-bought-20-gold-coins-for-about-14250-as-stocks-crashed-in-2008-and-hid-them-in-the-freezer-her-67-year-old-daughter-found-them-worth-about-73000-and-the-gain-from-her-lifetime-will-ne/?.tsrc=rss",
-      "time": "2026-12-24T04:26:00+00:00",
-      "touches": [
-        "GLD"
       ],
       "tags": [],
       "new": true
