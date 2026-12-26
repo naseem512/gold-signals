@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T05:50:00.408499+00:00",
+  "checked": "2026-12-26T12:58:47.687711+00:00",
   "moves": [
     {
       "ticker": "AAPL",
@@ -84,19 +84,326 @@
   ],
   "items": [
     {
-      "id": "rss:1b8c7d22-d6c7-3ceb-889b-da5080c3125f",
+      "id": "rss:8c4ecd73-68c0-388e-b4a0-3488e23e5d53",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "NVDA",
-      "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
-      "summary": "The retail giant could grow its earnings at a healthy clip for years and still deliver disappointing returns for investors.",
-      "link": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
-      "time": "2026-12-26T05:24:02+00:00",
+      "title": "SpaceX Could Become Nvidia\u2019s Biggest Customer in 2027. Here\u2019s What It Means for the Chipmaker.",
+      "summary": "SpaceX could account for more than one-third of Nvidia's revenue next year.",
+      "link": "https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/?.tsrc=rss",
+      "time": "2026-12-26T12:05:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:3e7977ae-ec65-3742-b7ba-57751308d94e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla gears up for UK household energy launch",
+      "summary": "Elon Musk\u2019s Tesla is gearing up to enter Britain\u2019s energy market before a March deadline.",
+      "link": "https://uk.finance.yahoo.com/news/tesla-gears-uk-household-energy-120000094.html?.tsrc=rss",
+      "time": "2026-12-26T12:00:00+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:2441f4ca-1b35-3217-9a2d-63da8f91c7af",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Vertiv Holdings Co Is 16% of a $3.2 Billion Fund\u2019s Stock Portfolio. It\u2019s Fallen 23% Since Sept. 30",
+      "summary": "Key TakeawaysA $3. 2 billion fund had 16% of its stock portfolio, $521 million, in Vertiv on Sept.",
+      "link": "https://www.tikr.com/blog/vertiv-holdings-co-is-16-of-a-3-2-billion-funds-stock-portfolio-its-fallen-19-since-sept-30?ref=yahoofinance&tlnk=yf-261226-x6r7q8vr&.tsrc=rss",
+      "time": "2026-12-26T11:50:27+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:1592a8b5-ceac-3727-8e03-cbd89b3fc92a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Should You Sell Apple Stock Like Warren Buffett Did?",
+      "summary": "The famed investor had two good reasons to sell much of Berkshire's stake in the iPhone maker, but neither likely applies to most shareholders.",
+      "link": "https://www.fool.com/investing/2026/12/26/should-you-sell-apple-stock-like-warren-buffett-did/?.tsrc=rss",
+      "time": "2026-12-26T11:47:02+00:00",
+      "touches": [
+        "AAPL",
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:211c9ee2-77df-3964-b431-ba1b9f047268",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Elon Musk Says AI Running on the Sun\u2019s Power Could Be \u2018Quadrillions More Than Human\u2019 and He\u2019s Already Building for It in Space",
+      "summary": "Quick Read Elon Musk believes AI powered by a meaningful share of the sun\u2019s energy could eventually produce \"quadrillions more\" intelligence than humanity, making space-based computing a potentially transformative frontier. SpaceX is already pursuing solar-powered satellites that function as data...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-ai-running-114506072.html?.tsrc=rss",
+      "time": "2026-12-26T11:45:06+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:440d86d9-6ec0-37e2-a631-b1161b0d83be",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+      "summary": "Analysts see the AI leader's stock trading between $90 and $300. Here's where the average lands.",
+      "link": "https://www.fool.com/investing/2026/12/26/bought-anthropic-at-its-usd83-ipo-price-here-s-what-wall-street-thinks-the-ai-stock-will-be-worth-by-the-end-of-2027/?.tsrc=rss",
+      "time": "2026-12-26T10:48:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:9c24623d-fd38-3c66-8efe-8e2f6f6160a3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Donald Trump Says \u2018I Don\u2019t Want to Preside over a Depression\u2019 When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang\u2019s Return",
+      "summary": "Quick Read President Donald Trump defended his support for Nvidia CEO Jensen Huang, saying he believes Huang is uniquely capable of keeping the chipmaker competitive and creating more economic value. Trump warned that Nvidia\u2019s struggles could hurt the broader economy,...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-says-don-t-104505339.html?.tsrc=rss",
+      "time": "2026-12-26T10:45:05+00:00",
       "touches": [
         "NVDA"
       ],
       "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:a6bde617-f1d2-3742-b678-507836737ac3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Opinion: Top Five Hyperscalers Spend \u201cOver $1 Trillion\u201d Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
+      "summary": "Key TakeawaysJim Lebenthal of Cerity Partners said on Dec. 24 that the five biggest hyperscalers will spend over $1 trillion on capex in 2027.",
+      "link": "https://www.tikr.com/blog/opinion-top-five-hyperscalers-spend-over-1-trillion-next-year-per-jim-lebenthal-that-floor-should-steady-nvidia-holders?ref=yahoofinance&tlnk=yf-261226-j39ghf6q&.tsrc=rss",
+      "time": "2026-12-26T10:40:22+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:ee4decaf-2800-3b65-9c5b-4ee2a47d69e5",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+      "summary": "Analysts are questioning how long Nvidia can maintain its exceptional growth.",
+      "link": "https://www.fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell/?.tsrc=rss",
+      "time": "2026-12-26T10:32:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:e0a16791-c57d-3ff9-be6a-743d229b987f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Walmart Is a Top-10 Holding in Vanguard's Value ETF. Is the Stock Still a Value?",
+      "summary": "The fact that the fund holds Walmart does not make the retail stock a value play.",
+      "link": "https://www.fool.com/investing/2026/12/26/walmart-is-a-top-10-holding-in-vanguards-value-etf-is-the-stock-still-a-value/?.tsrc=rss",
+      "time": "2026-12-26T10:25:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:eb09f7c6-3641-351e-8539-e910444643c7",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
+      "summary": "These three healthcare leaders could keep on giving well beyond the holidays.",
+      "link": "https://www.fool.com/investing/2026/12/26/wall-street-s-2027-wish-list-3-healthcare-stocks-worth-unwrapping-now/?.tsrc=rss",
+      "time": "2026-12-26T10:22:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:5eb0f362-8442-34a3-8715-9086f9b9fac6",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
+      "summary": "Nvidia still sells the chips everyone wants, but Marvell gets paid however the AI chip race shakes out, and I think that makes it the more interesting buy right now.",
+      "link": "https://www.fool.com/investing/2026/12/26/should-you-forget-nvidia-and-buy-this-other-ai-semiconductor-stocks-instead/?.tsrc=rss",
+      "time": "2026-12-26T10:22:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:649f36b6-d062-3102-a9ec-41a817f136ac",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
+      "summary": "Stocks are 19 for 19 after midterms since 1950. Here's what could make it 20, or break the streak.",
+      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/?.tsrc=rss",
+      "time": "2026-12-26T10:22:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8efef761-69f9-3172-a6bc-c6eccb326561",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Peter Schiff Nearly Nailed Bitcoin\u2019s 2026 Crash \u2014 Who Else Saw It Coming?",
+      "summary": "Peter Brandt singled out $58,000 to $62,000 in January. Standard Chartered anticipated a slide toward $50,000 while keeping a six-figure year-end forecast. Peter Schiff discussed\u2026",
+      "link": "https://www.ccn.com/news/crypto/bitcoins-crash-peter-schiff-within-december-low/?.tsrc=rss",
+      "time": "2026-12-26T10:12:56+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [
         "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:ef326d27-1457-31ed-b458-ef5da73ed2fa",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Where Will Anthropic Stock Be in 5 Years?",
+      "summary": "Claude may be one of the best businesses in AI, but I think Anthropic's unusual structure gives shareholders less say and a smaller slice of the upside than they might expect.",
+      "link": "https://www.fool.com/investing/2026/12/26/where-will-anthropic-stock-be-in-5-years/?.tsrc=rss",
+      "time": "2026-12-26T09:39:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:56422310-32ef-3d2b-9aaf-cacf2521cb36",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now",
+      "summary": "SpaceX's massive investments in computing power could pay off nicely, but investors are already paying a hefty premium for the stock.",
+      "link": "https://www.fool.com/investing/2026/12/26/prediction-this-is-where-spacex-shares-will-trade-2-years-from-now/?.tsrc=rss",
+      "time": "2026-12-26T09:39:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:9376f767-94e0-3997-984b-c10de09dd2bd",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+      "summary": "Wall Street\u2019s $1.5 trillion powder keg looks ready to blow.",
+      "link": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/?.tsrc=rss",
+      "time": "2026-12-26T09:26:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:32df6201-20d7-3f38-a428-2862336c1ea4",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
+      "summary": "The price is right for these stocks.",
+      "link": "https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/?.tsrc=rss",
+      "time": "2026-12-26T09:22:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:bc28a7f0-e250-3db4-9fd0-8ae02b422408",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
+      "summary": "Orbital computing could be worth hundreds of billions of dollars for SpaceX.",
+      "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
+      "time": "2026-12-26T08:50:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:47a23f73-fdd4-3503-a940-b2c2c09fb8ee",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
+      "summary": "All four of these stocks have held up unusually well during market sell-offs, but only two look like buys to me.",
+      "link": "https://www.fool.com/investing/2026/12/26/the-4-best-stocks-to-hold-if-the-market-gets-rough-in-2027/?.tsrc=rss",
+      "time": "2026-12-26T07:46:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:40263bd8-a477-3993-8c6c-e6162c64993f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback \u2014 Turns Bullish On Broadcom",
+      "summary": "Burry has turned more optimistic about Broadcom, citing shifting dynamics in the artificial intelligence chip market.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-warns-netflix-big-dumb-deal-warner-bros-setback-bullish-broadcom/cNd8Ck4RaB4?.tsrc=rss",
+      "time": "2026-12-26T07:19:53+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "deal"
       ],
       "new": true
     },
@@ -129,23 +436,6 @@
         "GLD"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:eebb9f35-35ba-3bc5-abaa-b1eb1e53c491",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
-      "summary": "The specialty glass maker can easily afford a dividend increase, but management has other plans for the company's growing cash flow.",
-      "link": "https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/?.tsrc=rss",
-      "time": "2026-12-26T04:12:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
       "new": true
     },
     {
@@ -236,40 +526,7 @@
       "time": "2026-12-26T01:51:02+00:00",
       "touches": [
         "AAPL",
-        "NVDA",
         "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:0e7a2b08-00e1-35dd-bc8b-6b3530fd81aa",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
-      "summary": "Raymond James\u2019 Simon Leopold has the Street\u2019s highest price target on Nvidia. His record on the stock tells a more complicated story.",
-      "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
-      "time": "2026-12-26T01:20:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "analyst"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:372ba1ab-aa49-31f3-9f30-1e5719128c3f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
-      "summary": "SpaceX is a remarkable business, but a $1.9 trillion starting price makes it a tough engine for a $300-a-month millionaire plan.",
-      "link": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/?.tsrc=rss",
-      "time": "2026-12-26T00:20:02+00:00",
-      "touches": [
-        "NVDA"
       ],
       "tags": [],
       "new": true
@@ -286,55 +543,6 @@
       "touches": [
         "GC=F",
         "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-      "summary": "Offering a solid yield and consistent dividend growth, NextEra remains a standout among utility stocks.",
-      "link": "https://www.fool.com/investing/2026/12/25/heres-what-10000-in-nextera-energy-would-pay-you-in-dividends-in-2027/?.tsrc=rss",
-      "time": "2026-12-25T22:50:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:a40638d5-e953-3922-b960-d034389ec155",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-      "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
-      "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
-      "time": "2026-12-25T22:25:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:d1ed574c-4403-3f99-9d71-19d618d733b7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-      "summary": "You could see your investment grow to over $450,000.",
-      "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
-      "time": "2026-12-25T22:25:01+00:00",
-      "touches": [
-        "NVDA"
       ],
       "tags": [],
       "new": true
@@ -364,70 +572,7 @@
       "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
       "time": "2026-12-25T21:02:45+00:00",
       "touches": [
-        "AAPL",
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:6d4a3b92-5cd0-34f0-87c5-29fed5d50bd4",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-      "summary": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms.",
-      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
-      "time": "2026-12-25T20:32:44+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:65c4f74d-2728-366b-973f-54256c112963",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
-      "summary": "Buffett believed that most people shouldn\u2019t pick stocks as he did. Instead, try a low-cost index fund like this one.",
-      "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
-      "time": "2026-12-25T19:50:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:4d9dac64-0066-30a1-9a01-bdda83405af1",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
-      "summary": "The AI-driven memory boom is still going. Here's what Micron's latest results, customer deals, and low valuation could mean for long-term investors.",
-      "link": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/?.tsrc=rss",
-      "time": "2026-12-25T19:26:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:481b178a-4806-32e9-8193-3bfc507b96c6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "1 Bold Prediction for GE Vernova in 2027",
-      "summary": "GE Vernova's backlog could grow faster than expected.",
-      "link": "https://www.fool.com/investing/2026/12/25/1-bold-prediction-for-ge-vernova-in-2027/?.tsrc=rss",
-      "time": "2026-12-25T19:20:02+00:00",
-      "touches": [
-        "NVDA"
+        "AAPL"
       ],
       "tags": [],
       "new": true
@@ -443,36 +588,6 @@
       "time": "2026-12-25T19:03:00+00:00",
       "touches": [
         "TSLA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7bb0d4a4-5e1a-3c46-882f-cff740d6fc31",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "The 3 Best Stocks to Buy Before the New Year",
-      "summary": "The AI trade should come roaring back in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/?.tsrc=rss",
-      "time": "2026-12-25T18:49:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:09b20f7b-2ec9-3d50-86ba-030d74dbea9f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Michael Burry is buying a chip supplier to Google",
-      "summary": "Burry\u2019s latest buy works behind the scenes for some of tech\u2019s biggest spenders. He thinks the market is missing where its sales are headed.",
-      "link": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
-      "time": "2026-12-25T18:47:00+00:00",
-      "touches": [
-        "NVDA"
       ],
       "tags": [],
       "new": true
@@ -1068,36 +1183,6 @@
       "new": true
     },
     {
-      "id": "rss:0ef28540-9360-4616-943a-e80d811f41ea",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-      "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion. Yahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
-      "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
-      "time": "2026-12-24T18:24:43+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:fc8339fd-c391-39d1-ad99-351505e521ca",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "S&P/TSX Composite Index Extends Gains to Two-Week High As Healthcare Stocks Rise",
-      "summary": "The S&P/TSX Composite Index maintained its upward momentum in holiday-shortened trade on Thursday, a",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-tsx-composite-index-extends-181051618.html?.tsrc=rss",
-      "time": "2026-12-24T18:10:51+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:8784a656-f508-36a1-9e2d-fecf51ffc997",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1144,21 +1229,6 @@
       "tags": [
         "legal"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:a84138b6-9eae-3965-97fe-22b9f808dd39",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Elon Musk Delivers on Major Tesla Promise Before 2027",
-      "summary": "Tesla's latest breakthrough could reshape its long-term revenue model.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-delivers-major-tesla-173830009.html?.tsrc=rss",
-      "time": "2026-12-24T17:38:30+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [],
       "new": true
     },
     {
