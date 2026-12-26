@@ -1593,5 +1593,31 @@
   "id": 1798232400000,
   "exit": "sl",
   "r": -1.014
+ },
+ {
+  "t": 1798311629665,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD: abhi BUY karein",
+  "type": "open",
+  "id": 1798308000000,
+  "side": "BUY",
+  "entry": 49633.21,
+  "sl": 48817.0474047221,
+  "tp1": 50449.3725952779,
+  "tp2": 52081.697785833705
+ },
+ {
+  "t": 1798311629746,
+  "market": "BTCUSD",
+  "mode": "safe",
+  "title": "BTCUSD: abhi BUY karein (Safe)",
+  "type": "open",
+  "id": 1798308000000,
+  "side": "BUY",
+  "entry": 49633.21,
+  "sl": 48817.0474047221,
+  "tp1": 50449.3725952779,
+  "tp2": 52081.697785833705
  }
 ]
