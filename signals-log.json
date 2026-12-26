@@ -1619,5 +1619,25 @@
   "sl": 48817.0474047221,
   "tp1": 50449.3725952779,
   "tp2": 52081.697785833705
+ },
+ {
+  "t": 1798318839919,
+  "market": "ETHUSD",
+  "mode": "active",
+  "title": "ETHUSD 72 ghante poore, trade band",
+  "type": "close",
+  "id": 1798056000000,
+  "exit": "time",
+  "r": 1.489
+ },
+ {
+  "t": 1798318840196,
+  "market": "ETHUSD",
+  "mode": "safe",
+  "title": "ETHUSD 72 ghante poore, trade band (Safe)",
+  "type": "close",
+  "id": 1798056000000,
+  "exit": "time",
+  "r": 1.489
  }
 ]
