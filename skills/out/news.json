@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T23:39:38.842171+00:00",
+  "checked": "2026-12-27T05:41:39.258910+00:00",
   "moves": [
     {
       "ticker": "AAPL",
@@ -84,6 +84,214 @@
   ],
   "items": [
     {
+      "id": "rss:415662de-ab68-35e6-8f7c-d3eae1f205ab",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+      "summary": "Wall Street\u2019s Nvidia targets run from $130 to $350. The answer is probably in between, and that still leaves plenty of upside.",
+      "link": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss",
+      "time": "2026-12-27T05:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:4181faff-a7e3-3333-a29e-412b9246739f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+      "summary": "China\u2019s slowdown story is no longer a background worry, it is front-page material as bond yields touch record lows and local shares turn sharply red. That kind of stress in the world\u2019s second largest economy can reshape fortunes for exporters and luxury brands tied to Chinese demand, creating both sharp pitfalls and rare entry points. This article walks through three stocks from our screener that appear positioned on the positive side of that tug of war. The three companies in this article...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
+      "time": "2026-12-27T05:09:54+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:396488a2-4f32-387f-abb3-7e5827257844",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Trump Defends Backing Jensen Huang: \u201cI Don\u2019t Want to Preside Over a Depression.\u201d Is Nvidia Too Big to Fail?",
+      "summary": "Key TakeawaysPresident Trump said \u201cI don\u2019t want to preside over a depression\u201d when he was asked about backing Jensen Huang\u2019s return as Nvidia\u2019s CEO. Having the president on his side makes Huang\u2019s job safer, and that should shrink the key-man discount on Nvidia\u2019s stock.",
+      "link": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj&.tsrc=rss",
+      "time": "2026-12-27T04:53:40+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:e6649cc6-6516-3831-aee3-c7b59c4f717c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Taiwan's Taiex forecast to reach 50,000 points in 2027",
+      "summary": "Taiwan's benchmark Taiex could hit 50,000 points in 2027 under favourable conditions, though gains are likely to be smaller than this year, Focus Taiwan reported on December 26, citing senior investment executives. The Taiwan Stock Exchange index had a turbulent 2026, and the forecasts come against that backdrop.",
+      "link": "http://www.intellinews.com/taiwans-taiex-forecast-to-reach-50000-points-in-2027/?.tsrc=rss",
+      "time": "2026-12-27T04:36:20+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:7a88ed03-57ca-377d-9cb0-a9a3c0c9394a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
+      "summary": "A 71-year-old widower found two 1-kilogram gold bars in his late wife's safe deposit box. She paid about $56,392 in 2009 with part of an inheritance; they were worth about $235,194 as of the Dec. 18 close, and the gain from her lifetime will never be taxed.",
+      "link": "https://247wallst.com/personal-finance/2026/12/26/his-late-wife-bought-two-kilo-gold-bars-with-her-inheritance-in-2009-for-56392-the-71-year-old-widower-found-them-in-her-safe-deposit-box-worth-235194-and-the-gain-from-her-lifetime-will-never-b/?.tsrc=rss",
+      "time": "2026-12-27T04:24:00+00:00",
+      "touches": [
+        "GC=F",
+        "GLD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d57ff46f-bf60-371e-9736-b876eaa286c3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "After Its Big IPO, Is SpaceX Set Up for a Big 2027?",
+      "summary": "SpaceX can reward long-term investors if it maintains high sequential growth rates.",
+      "link": "https://www.fool.com/investing/2026/12/26/after-its-big-ipo-is-spacex-set-up-for-a-big-2027/?.tsrc=rss",
+      "time": "2026-12-27T03:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:121bf02e-8d31-3c58-8ded-c19d81c9547f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "SoftBank's $500B Ohio plan has a money problem",
+      "summary": "SoftBank has a big customer and a famous backer. It is still missing a key thing it needs to start building at full speed.",
+      "link": "https://www.thestreet.com/latest-news/softbank-paused-ipo-ohio-funding-gap?.tsrc=rss",
+      "time": "2026-12-27T03:17:00+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:96e3ae4f-14c2-39b8-8466-e89db1db0e0f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
+      "summary": "Is Archer Aviation a better stock to own than Nvidia for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/?.tsrc=rss",
+      "time": "2026-12-27T02:52:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:b63bbd55-ca46-36e4-bce7-85967f995941",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Royal Gold (RGLD) Stock May Be Reasonably Priced As Royalty Deal Expands Exposure",
+      "summary": "Royal Gold has delivered strong share price gains in recent years, which naturally raises the question of whether the current valuation is fully backed by the cash the business can generate. With the stock around US$260, the key issue for you is how that price lines up with the company\u2019s future cash flows. Over the past 5 years, Royal Gold has delivered a share price return of 161.8%, which puts a lot of weight on whether its future cash flows can keep supporting that kind of investor...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/royal-gold-rgld-stock-may-020651145.html?.tsrc=rss",
+      "time": "2026-12-27T02:06:51+00:00",
+      "touches": [
+        "GC=F",
+        "RGLD"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:fafd5658-d0ea-3412-9c6f-6dc1f790780d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
+      "summary": "Investors who waited for a better price earlier this month got one, but they didn't have much time to take advantage of it.",
+      "link": "https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/?.tsrc=rss",
+      "time": "2026-12-27T01:54:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d76f1c9c-2703-3e9e-9c65-962ab1341fe4",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "America Got Left Behind on EV Tech",
+      "summary": "We like to think Tesla Superchargers are the fastest way to juice up our EVs, \u2014but that's already outdated.NIO's battery swap stations are changing the game in China, hitting over 70 million swaps across 3,200 locations. But BYD might have an even cooler trick up its sleeve: a charger delivering 250 miles (400 km) of range in just 5 minutes, thanks to new battery tech and groundbreaking power delivery.Meanwhile, China's rapid advancements in EV technology have shaken up the global luxury car market, leaving European brands scrambling. Is China the future of electric cars?Subscribe to The Hustle:\ud83d\udd17 https://clickhubspot.com/vu3lGet the 5-minute newsletter keeping 2M+ innovators in the loop\ud83d\udd17 https://clickhubspot.com/3klnAbout HubSpot: HubSpot is a customer platform that provides education, software, and support to help businesses grow better. The platform includes marketing, sales, service, commerce, operations, and website management products that start free and scale to meet our customers\u2019 needs at any stage of growth. Today, thousands of customers around the world use HubSpot\u2019s powerful and easy-to-use tools and apps to attract, engage, and delight customers.#TheHustle #HubSpot",
+      "link": "https://thehustle.videonest.co/videos/1786838/america-got-left-behind-on-ev-tech-EUo7UiIXHr?.tsrc=rss",
+      "time": "2026-12-27T00:41:02+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:4dd4ae85-9202-3ad7-9f75-79890c07bdb3",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
+      "summary": "Nvidia can overcome potential curbs on chip shipments to China and deliver impressive gains in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/?.tsrc=rss",
+      "time": "2026-12-27T00:05:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:aa29388b-ec24-3fc8-b38c-f52fed5a7ae0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GLD",
+      "title": "A 55-Year-Old Put $100,000 Into Royal Gold at the End of 2016. Now 65, His Shares Are Worth About $404,700, and a Dividend Raised Every Year Since 2005 Pays Him $3,315 a Year",
+      "summary": "A 55-year-old put $100,000 into Royal Gold at the end of 2016 and took every dividend as cash. Now 65, his shares were worth about $404,700 as of the Dec. 18 close, and a dividend raised every year since 2005 pays him about $3,315 a year.",
+      "link": "https://247wallst.com/personal-finance/2026/12/26/a-55-year-old-put-100000-into-royal-gold-at-the-end-of-2016-now-65-his-shares-are-worth-about-404700-and-a-dividend-raised-every-year-since-2005-pays-him-3315-a-year/?.tsrc=rss",
+      "time": "2026-12-26T23:49:00+00:00",
+      "touches": [
+        "GLD",
+        "RGLD"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    },
+    {
       "id": "rss:8065bebd-f833-386e-bb59-b2ee4c6a84ae",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -109,6 +317,21 @@
       "summary": "Even investors who started with a small position in the growth stock may have good reason to take some profits.",
       "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
       "time": "2026-12-26T23:07:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:fceb6daf-aaed-3dc4-9079-578591b703f0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia Lost a Notch on Its Credit Rating and Faces New China Limits. Why NVDA Stock Investors Shouldn\u2019t Ignore Either",
+      "summary": "S&P cut Nvidia's credit rating, and Congress passed tighter China chip limits on the same day, so I'd hold NVDA but wait before buying more.",
+      "link": "https://www.barchart.com/story/news/9444372/nvidia-lost-a-notch-on-its-credit-rating-and-faces-new-china-limits-why-nvda-stock-investors-shouldnt-ignore-either?.tsrc=rss",
+      "time": "2026-12-26T22:40:35+00:00",
       "touches": [
         "NVDA"
       ],
@@ -177,6 +400,23 @@
         "TSLA"
       ],
       "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:a4aeaea4-409b-31b3-a07b-bd46778cb6ce",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "S&P Global Just Lowered Nvidia\u2019s Credit Rating. What That Actually Means for NVDA Stock",
+      "summary": "S&P Global\u2019s downgrade of Nvidia to an AA- rating raises fresh questions about governance and regulatory risks. What should investors do?",
+      "link": "https://www.barchart.com/story/news/9444237/s-p-global-just-lowered-nvidias-credit-rating-what-that-actually-means-for-nvda-stock?.tsrc=rss",
+      "time": "2026-12-26T21:16:16+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "analyst"
+      ],
       "new": true
     },
     {
@@ -273,70 +513,6 @@
       "new": true
     },
     {
-      "id": "rss:c786d2b8-ced7-30c3-aa48-51ccb23e9242",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?",
-      "summary": "This year\u2019s stunning market reversal shows why putting everything behind one investing style could backfire.",
-      "link": "https://www.fool.com/investing/2026/12/26/growth-stocks-vs-value-stocks-which-should-you-buy-in-2027/?.tsrc=rss",
-      "time": "2026-12-26T19:20:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:69e8165d-4b27-32c5-aafa-c5bd227c4b91",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
-      "summary": "Hyperliquid heads into 2027 with OpenAI trading, rising HYPE ETF inflows and $85 million in buybacks as the altcoin outperforms Bitcoin.",
-      "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "time": "2026-12-26T19:02:09+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:d158af9d-5e69-32bc-b81d-67852854847f",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "'Pushing for This Is a Mistake': Hugging Face CEO Cl\u00e9ment Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
-      "summary": "Quick Read Hugging Face CEO Cl\u00e9ment Delangue pushed back against Sen. Elizabeth Warren\u2019s call for DOJ scrutiny of Nvidia\u2019s proposed $12.93 billion acquisition, arguing that more regulatory delays could hurt open-source AI development. Warren and other Democratic senators warn that...",
-      "link": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
-      "time": "2026-12-26T19:00:05+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "deal",
-        "people",
-        "regulatory"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:991e33fd-048e-3ec3-9898-9b281f3b2ff2",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
-      "summary": "Government bonds are giving stocks a run for their money.",
-      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss",
-      "time": "2026-12-26T18:20:03+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:18039aac-8c30-34e0-bb9e-1b4ca208167a",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -352,38 +528,6 @@
       "new": true
     },
     {
-      "id": "rss:cb905cf0-0f82-3ef7-9df6-ffadda891b65",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
-      "summary": "Over the past five years, Broadcom has raised its dividend by an average of 13% per year.",
-      "link": "https://www.fool.com/investing/2026/12/26/broadcoms-dividend-keeps-growing-is-it-the-best-ai-income-stock/?.tsrc=rss",
-      "time": "2026-12-26T17:50:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [
-        "capital"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:09cf187a-fe14-37d9-b94d-fc05a0446f64",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
-      "summary": "There's more to this political shake-up than meets the eye.",
-      "link": "https://www.fool.com/investing/2026/12/26/donald-trump-is-about-to-face-a-divided-washington-here-s-what-history-says-could-happen-to-the-s-and-p-500-in-2027/?.tsrc=rss",
-      "time": "2026-12-26T17:50:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:e38fcf20-eae1-3ead-a4c0-7a2e00400761",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -393,27 +537,11 @@
       "link": "https://247wallst.com/investing/etf/2026/12/26/schd-doesnt-own-apple-or-nvidia-fidelitys-high-dividend-etf-owns-both-yields-about-3-and-has-averaged-nearly-13-a-year-since-2016/?.tsrc=rss",
       "time": "2026-12-26T17:33:15+00:00",
       "touches": [
-        "AAPL",
-        "NVDA"
+        "AAPL"
       ],
       "tags": [
         "capital"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:23b6f7f8-a4a7-345e-9f16-a6c314199a70",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
-      "summary": "Nvidia stock has the potential to double by the end of 2027.",
-      "link": "https://www.fool.com/investing/2026/12/26/prediction-a-usd3-000-investment-in-nvidia-made-today-will-be-worth-this-much-12-months-from-now/?.tsrc=rss",
-      "time": "2026-12-26T17:21:01+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
       "new": true
     },
     {
@@ -442,38 +570,6 @@
       "time": "2026-12-26T17:00:06+00:00",
       "touches": [
         "TSLA"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:c491d244-873b-37d7-8ba1-ce4829ad5414",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.",
-      "summary": "Joby Aviation has highlighted the low emissions of its eVTOL aircraft, but that's because it uses electricity.",
-      "link": "https://www.fool.com/investing/2026/12/26/the-air-taxi-boom-will-need-a-lot-of-power-3-energy-stocks-that-could-benefit/?.tsrc=rss",
-      "time": "2026-12-26T16:50:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:2c55f743-b07d-32b3-a619-7bc190fbd872",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "5 things you probably didn't know about Nvidia CEO Jensen Huang",
-      "summary": "From an unexpected sports career to an indelible promise to employees, the billionaire chipmaker\u2019s life is full of surprises.",
-      "link": "https://www.thestreet.com/personalities/things-you-didnt-know-about-jensen-huang?.tsrc=rss",
-      "time": "2026-12-26T16:29:00+00:00",
-      "touches": [
-        "NVDA"
       ],
       "tags": [
         "people"
@@ -653,13 +749,13 @@
       "new": true
     },
     {
-      "id": "rss:11c619e2-d8cf-3dda-b8d0-09602c0aa0d5",
+      "id": "rss:3e7977ae-ec65-3742-b7ba-57751308d94e",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "TSLA",
       "title": "Tesla gears up for UK household energy launch",
       "summary": "Elon Musk\u2019s Tesla is gearing up to enter Britain\u2019s energy market before a March deadline.",
-      "link": "https://www.telegraph.co.uk/business/2026/12/26/tesla-gears-up-for-household-energy-launch/?.tsrc=rss",
+      "link": "https://uk.finance.yahoo.com/news/tesla-gears-uk-household-energy-120000094.html?.tsrc=rss",
       "time": "2026-12-26T12:00:00+00:00",
       "touches": [
         "TSLA"
@@ -902,21 +998,6 @@
       "new": true
     },
     {
-      "id": "rss:b538fd37-5c22-35e0-bee6-24874e563b00",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-      "summary": "Netflix, Apple, Verizon, and American Express are all worth owning going into 2027, but I think one is the most attractive of the four.",
-      "link": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss",
-      "time": "2026-12-25T18:03:01+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:5f05747e-e4c0-3cda-9a9a-330c201762d3",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -996,24 +1077,6 @@
         "AAPL"
       ],
       "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:8ea45915-232a-3180-b4e7-ef46116efc0a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "TSLA",
-      "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
-      "summary": "Tesla trades at 183 times 2027 earnings, yet one Wall Street bull sees a path to a much higher price. Robotaxis, Optimus, and a stalled merger all have to cooperate, and a heavy spending bill could derail the plan.",
-      "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/?.tsrc=rss",
-      "time": "2026-12-25T14:07:33+00:00",
-      "touches": [
-        "TSLA"
-      ],
-      "tags": [
-        "earnings",
-        "deal"
-      ],
       "new": true
     },
     {
@@ -1101,8 +1164,7 @@
       "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
       "time": "2026-12-25T11:11:01+00:00",
       "touches": [
-        "GC=F",
-        "TSLA"
+        "GC=F"
       ],
       "tags": [],
       "new": true
@@ -1123,53 +1185,6 @@
       "tags": [
         "earnings"
       ],
-      "new": true
-    },
-    {
-      "id": "rss:6c654c56-c2f4-32a9-9bb5-f5a43838dfa3",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
-      "summary": "Newmont gained a lift as gold prices moved back above $3,600 an ounce after four consecutive down sessions had pressured the metal. The move in bullion highlights how closely Newmont's operating fortunes remain tied to gold pricing even as cost and margin questions linger. We will now look at how this gold price rebound could influence Newmont's broader investment narrative and risk reward balance. Scan beyond Newmont and see how other producers are reacting to this gold move with our...",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html?.tsrc=rss",
-      "time": "2026-12-25T05:11:40+00:00",
-      "touches": [
-        "GC=F",
-        "NEM"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e286ac8f-89ea-3fd2-9350-1e6d009ddfd6",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "On Her Wedding Day in 1999, a 27-Year-Old\u2019s Parents Gave Her 10 Gold Coins Worth About $2,590. Now 54, She Has Kept Them in a Cedar Chest, and They\u2019re Worth About $36,577",
-      "summary": "Her parents bought 10 gold coins the day before her 1999 wedding. Kept in a cedar chest for 27 years, the gift is now worth about $36,577. Here's what she can do with them.",
-      "link": "https://247wallst.com/personal-finance/2026/12/24/on-her-wedding-day-in-1999-a-27-year-olds-parents-gave-her-10-gold-coins-worth-about-2590-now-54-she-has-kept-them-in-a-cedar-chest-and-theyre-worth-about-36577/?.tsrc=rss",
-      "time": "2026-12-25T04:17:00+00:00",
-      "touches": [
-        "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:d3eccbb7-7954-3643-8af7-2c132d9cf107",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-      "summary": "2022 was the year stocks and bonds fell together. A 62-year-old's $500,000 60/40 mix lost $80,565; with 10% in gold it lost $7,670 less, and the gold has nearly doubled since.",
-      "link": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss",
-      "time": "2026-12-24T23:53:00+00:00",
-      "touches": [
-        "GC=F",
-        "GLD"
-      ],
-      "tags": [],
       "new": true
     }
   ],
