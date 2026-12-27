@@ -1,18 +1,11 @@
 {
  "events": [
   {
-   "t": 1798032600000,
-   "title": "Core PCE Price Index m/m",
+   "t": 1798657200000,
+   "title": "FOMC Meeting Minutes",
    "country": "USD",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "t": 1798032600000,
-   "title": "Final GDP q/q",
-   "country": "USD",
-   "forecast": "4.3%",
-   "previous": "4.3%"
+   "forecast": "",
+   "previous": ""
   }
  ]
 }
