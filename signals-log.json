@@ -1705,5 +1705,25 @@
   "entry": 3630.429932,
   "sl": 3644.9857700648904,
   "tp": 3586.7624178053293
+ },
+ {
+  "t": 1798423233775,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD SL hit",
+  "type": "close",
+  "id": 1798308000000,
+  "exit": "sl",
+  "r": -1.018
+ },
+ {
+  "t": 1798423234335,
+  "market": "BTCUSD",
+  "mode": "safe",
+  "title": "BTCUSD SL hit (Safe)",
+  "type": "close",
+  "id": 1798308000000,
+  "exit": "sl",
+  "r": -1.018
  }
 ]
