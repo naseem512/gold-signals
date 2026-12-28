@@ -1660,5 +1660,29 @@
   "title": "ETHUSD TP1 hit",
   "type": "tp1",
   "id": 1798326000000
+ },
+ {
+  "t": 1798416029820,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: SELL trend trade",
+  "type": "trend",
+  "side": "SELL",
+  "entry": 3625.540039,
+  "sl": 3637.3790184544973,
+  "tp": 3590.0231006365084
+ },
+ {
+  "t": 1798416030082,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: abhi SELL karein",
+  "type": "open",
+  "id": 1798412400000,
+  "side": "SELL",
+  "entry": 3627.580039,
+  "sl": 3639.4190184544973,
+  "tp1": 3615.7410595455026,
+  "tp2": 3592.0631006365084
  }
 ]
