@@ -1870,5 +1870,13 @@
   "id": 1798538400000,
   "exit": "tp",
   "r": 2.962
+ },
+ {
+  "t": 1798574432927,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD TP1 hit",
+  "type": "tp1",
+  "id": 1798552800000
  }
 ]
