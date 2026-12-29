@@ -1,5 +1,29 @@
 [
   {
+    "doc_id": "20038113",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "Taylor",
+    "first": "David J.",
+    "name": "Hon. David J. Taylor",
+    "district": "OH02",
+    "year": 2026,
+    "filed": "2026-12-28",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+  },
+  {
+    "doc_id": "20038077",
+    "type": "P",
+    "type_name": "Periodic Transaction Report",
+    "last": "DelBene",
+    "first": "Suzan K.",
+    "name": "Hon. Suzan K. DelBene",
+    "district": "WA01",
+    "year": 2026,
+    "filed": "2026-12-28",
+    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf"
+  },
+  {
     "doc_id": "20038106",
     "type": "P",
     "type_name": "Periodic Transaction Report",
@@ -694,29 +718,5 @@
     "year": 2026,
     "filed": "2026-11-21",
     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
-  },
-  {
-    "doc_id": "20036883",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "McClellan",
-    "first": "Jennifer",
-    "name": "Hon. Jennifer McClellan",
-    "district": "VA04",
-    "year": 2026,
-    "filed": "2026-11-20",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf"
-  },
-  {
-    "doc_id": "20036844",
-    "type": "P",
-    "type_name": "Periodic Transaction Report",
-    "last": "Kean",
-    "first": "Thomas H.",
-    "name": "Hon. Thomas H. Kean Jr",
-    "district": "NJ07",
-    "year": 2026,
-    "filed": "2026-11-19",
-    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf"
   }
 ]
