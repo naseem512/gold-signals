@@ -1783,5 +1783,28 @@
   "entry": 3598.23999,
   "sl": 3621.0928040183558,
   "tp": 3529.681547944933
+ },
+ {
+  "t": 1798517122008,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD SL hit",
+  "type": "close",
+  "id": 1798423200000,
+  "exit": "sl",
+  "r": -1.022
+ },
+ {
+  "t": 1798517122901,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD: abhi BUY karein",
+  "type": "open",
+  "id": 1798513200000,
+  "side": "BUY",
+  "entry": 49144.53,
+  "sl": 48215.89914339571,
+  "tp1": 50073.160856604285,
+  "tp2": 51930.42256981285
  }
 ]
