@@ -1837,5 +1837,15 @@
   "title": "XAUUSD TP1 hit (Scalp 15m)",
   "type": "tp1",
   "id": 1798538400000
+ },
+ {
+  "t": 1798545632716,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD SL hit",
+  "type": "close",
+  "id": 1798513200000,
+  "exit": "sl",
+  "r": -1.016
  }
 ]
