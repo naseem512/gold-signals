@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-29T21:11:35Z",
+  "created_at": "2026-12-30T02:41:07Z",
   "mode": "daily",
   "as_of": "2026-12-29 close",
   "universe": 17,
@@ -14,16 +14,6 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "AMD",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 476.95,
-      "close_date": "2026-12-29",
-      "rsi": 50.9,
-      "volume": 10655094
-    },
-    {
       "symbol": "META",
       "setups": [
         "bull_flag"
@@ -31,7 +21,17 @@
       "price": 722.07,
       "close_date": "2026-12-29",
       "rsi": 62.9,
-      "volume": 6207889
+      "volume": 7680668
+    },
+    {
+      "symbol": "AMD",
+      "setups": [
+        "bull_flag"
+      ],
+      "price": 476.95,
+      "close_date": "2026-12-29",
+      "rsi": 50.9,
+      "volume": 10841717
     }
   ],
   "counts": {
