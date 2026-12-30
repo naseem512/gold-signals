@@ -1952,5 +1952,21 @@
   "sl": 1533.3530739376167,
   "tp1": 1604.7069260623832,
   "tp2": 1676.06077818715
+ },
+ {
+  "t": 1798671634444,
+  "market": "BTCUSD",
+  "mode": "active",
+  "title": "BTCUSD TP1 hit",
+  "type": "tp1",
+  "id": 1798664400000
+ },
+ {
+  "t": 1798671634737,
+  "market": "BTCUSD",
+  "mode": "safe",
+  "title": "BTCUSD TP1 hit (Safe)",
+  "type": "tp1",
+  "id": 1798664400000
  }
 ]
