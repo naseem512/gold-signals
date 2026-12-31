@@ -1968,5 +1968,16 @@
   "title": "BTCUSD TP1 hit (Safe)",
   "type": "tp1",
   "id": 1798664400000
+ },
+ {
+  "t": 1798675233958,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: SELL trend trade",
+  "type": "trend",
+  "side": "SELL",
+  "entry": 3521.659912,
+  "sl": 3550.9546862115585,
+  "tp": 3433.7755893653243
  }
 ]
