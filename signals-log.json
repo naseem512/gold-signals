@@ -1987,5 +1987,16 @@
   "title": "ETHUSD TP1 hit",
   "type": "tp1",
   "id": 1798664400000
+ },
+ {
+  "t": 1798681832293,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD: SELL STOP order setup",
+  "type": "pending",
+  "side": "SELL",
+  "entry": 3529.17145027463,
+  "sl": 3557.9665977567915,
+  "tp": 3442.786007828145
  }
 ]
