@@ -2008,5 +2008,15 @@
   "id": 1798659900000,
   "exit": "sl",
   "r": -1.031
+ },
+ {
+  "t": 1798815626773,
+  "market": "XAUUSD",
+  "mode": "active",
+  "title": "XAUUSD 72 ghante poore, trade band",
+  "type": "close",
+  "id": 1798552800000,
+  "exit": "time",
+  "r": 0.099
  }
 ]
