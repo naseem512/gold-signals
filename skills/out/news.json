@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T23:34:43.946935+00:00",
+  "checked": "2027-01-02T06:06:18.506171+00:00",
   "moves": [
     {
       "ticker": "AAPL",
@@ -83,6 +83,185 @@
     }
   ],
   "items": [
+    {
+      "id": "rss:f9184877-bd0e-3cb3-bc3a-98947fb1be3d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
+      "summary": "Nvidia's Jensen Huang will face an enormous amount of pressure in 2027, and he may not survive as CEO.",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/?.tsrc=rss",
+      "time": "2027-01-02T05:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:b09bb24a-cfcf-314f-b0f8-428146691a98",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
+      "summary": "Investors are getting considerably more earnings for their money when it comes to some of the fund's biggest holdings.",
+      "link": "https://www.fool.com/investing/2027/01/01/vanguard-s-growth-etf-finished-2026-within-a-penny-of-where-it-started-here-s-why-i-think-that-s-good-news-for-buyers/?.tsrc=rss",
+      "time": "2027-01-02T04:32:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:0fd48dd3-25b2-3e00-945d-400d51230c39",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Her Late Mother Kept 24 Gold Coins in a Box of Christmas Ornaments After Paying About $7,595 for Them in 2002. Her 66-Year-Old Daughter Found Them Worth $87,282, and the IRS Counts Her Cost as $80,124",
+      "summary": "A 66-year-old packing up her late mother's Christmas ornaments found 24 one-ounce gold coins bought in December 2002 for about $7,595. As of the Dec. 24, 2026 close they were worth about $87,282, and her tax basis is about $80,124.",
+      "link": "https://247wallst.com/personal-finance/2027/01/01/her-late-mother-kept-24-gold-coins-in-a-box-of-christmas-ornaments-after-paying-about-7595-for-them-in-2002-her-66-year-old-daughter-found-them-worth-87282-and-the-irs-counts-her-cost-as-80124/?.tsrc=rss",
+      "time": "2027-01-02T04:19:00+00:00",
+      "touches": [
+        "GC=F",
+        "GLD"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:ecd45bbb-9dad-3ad8-8382-c0c0e445221e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Top bank resets gold price target for 2027",
+      "summary": "Two major forces could spark a big rebound.",
+      "link": "https://www.thestreet.com/investing/top-bank-resets-gold-price-target-2027?.tsrc=rss",
+      "time": "2027-01-02T03:33:00+00:00",
+      "touches": [
+        "GC=F"
+      ],
+      "tags": [
+        "analyst"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:c93b47ec-293c-3d28-bdbf-22044c18d5aa",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+      "summary": "History is clear: Nvidia's stock skyrockets following a down year.",
+      "link": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/?.tsrc=rss",
+      "time": "2027-01-02T03:20:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:c0f89c1e-25fd-39f2-9576-88cab3dd106a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+      "summary": "She walked away from Wall Street\u2019s biggest winner.",
+      "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+      "time": "2027-01-02T02:17:00+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:ad047d39-031a-38ad-9544-b8b28ba3d947",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+      "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+      "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
+      "time": "2027-01-02T01:41:01+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:fd0dace4-74f6-3d0e-86a2-c2254630b69e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+      "summary": "Give your retirement portfolio some breathing room.",
+      "link": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/?.tsrc=rss",
+      "time": "2027-01-02T00:28:02+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [
+        "macro"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:652ca561-dd42-38b2-9c1d-4d4c3320de6c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AAPL",
+      "title": "Corning Will \u201cTriple Production\u201d at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+      "summary": "Key TakeawaysCorning (GLW) closed at $102. 44 on December 31.",
+      "link": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh&.tsrc=rss",
+      "time": "2027-01-02T00:19:24+00:00",
+      "touches": [
+        "AAPL"
+      ],
+      "tags": [
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "NVDA",
+      "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17",
+      "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
+      "time": "2027-01-02T00:12:31+00:00",
+      "touches": [
+        "NVDA"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:9a9e1fac-99c0-3fd6-b074-c24b9ef52661",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GC=F",
+      "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It\u2019s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+      "summary": "A 68-year-old inherited the one-kilo gold bar her late brother bought in 2010 and kept in a bank box. He paid about $34,015, and it was worth about $116,924 as of the Dec. 24, 2026 close.",
+      "link": "https://247wallst.com/personal-finance/2027/01/01/her-late-brother-paid-about-34000-for-a-kilo-gold-bar-in-2010-and-kept-it-in-a-bank-box-his-68-year-old-sister-now-owns-it-its-worth-about-116900-and-the-gain-from-his-lifetime-will-never-be/?.tsrc=rss",
+      "time": "2027-01-01T23:47:00+00:00",
+      "touches": [
+        "GC=F",
+        "GLD"
+      ],
+      "tags": [],
+      "new": true
+    },
     {
       "id": "rss:5b854a5a-1582-3754-9e60-05ba9aa4781d",
       "source": "Yahoo Finance",
@@ -371,21 +550,6 @@
       "new": true
     },
     {
-      "id": "rss:aef0d6fa-9138-3fe8-b6ed-6ed186ed9d5d",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
-      "summary": "If you\u2019re investing for the long-term future, \u201ctoday\u201d is almost always a good day to buy the S&P 500.",
-      "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
-      "time": "2027-01-01T18:05:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:b105172e-c240-3ef1-84a8-0814f9d7fdfd",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -395,8 +559,7 @@
       "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
       "time": "2027-01-01T18:00:00+00:00",
       "touches": [
-        "AAPL",
-        "NVDA"
+        "AAPL"
       ],
       "tags": [],
       "new": true
@@ -443,8 +606,7 @@
       "link": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/?.tsrc=rss",
       "time": "2027-01-01T17:45:43+00:00",
       "touches": [
-        "AAPL",
-        "NVDA"
+        "AAPL"
       ],
       "tags": [
         "earnings"
@@ -452,46 +614,16 @@
       "new": true
     },
     {
-      "id": "rss:77b2e970-b5b3-3a55-8d3f-e1530eccf505",
+      "id": "rss:338980cf-5e13-3426-bd00-87c528307715",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "NVDA",
-      "title": "Trump\u2019s Best Big Stock Buy of 2026 Nearly Tripled",
-      "summary": "One disclosed purchase in the president's accounts left dozens of others behind, yet the stock has since shed a third of its peak value. Does the AI server boom still have room to run, or has the easy money already been made?",
-      "link": "https://247wallst.com/investing/2027/01/01/trumps-best-big-stock-buy-of-2026-nearly-tripled/?.tsrc=rss",
-      "time": "2027-01-01T17:43:49+00:00",
+      "ticker": "AAPL",
+      "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+      "summary": "In two prior Barchart articles, I discussed shorting out-of-the-money Apple puts, and specifically, vertical AAPL put credit spreads. It's worked out well\u2014over 5% each time for 2 months. It's worth repeating.",
+      "link": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money?.tsrc=rss",
+      "time": "2027-01-01T17:29:44+00:00",
       "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f5ce4b27-62ce-3533-81f0-fc9e19f3af5e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
-      "summary": "Quantum computing could become a huge industry, and I think these three companies, each betting on a different kind of quantum machine, give investors three ways to win if it does.",
-      "link": "https://www.fool.com/investing/2027/01/01/3-quantum-computing-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
-      "time": "2027-01-01T17:20:02+00:00",
-      "touches": [
-        "NVDA"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:e0623844-1f2c-3981-86ae-6b69d9c5d2cc",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NVDA",
-      "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
-      "summary": "Washington is tightening the screws on advanced chips going to China, and the ripple effects reach far beyond Nvidia and ASML. Supply security for rare earths and other critical minerals suddenly looks less like a niche topic and more like a front line issue. This article walks through three stocks from a Non China Rare Earth and Critical Mineral Producers screener that are directly exposed to this shift, and why they may deserve a closer look now. The three stocks highlighted next are only a...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-us-170858900.html?.tsrc=rss",
-      "time": "2027-01-01T17:08:58+00:00",
-      "touches": [
-        "NVDA"
+        "AAPL"
       ],
       "tags": [],
       "new": true
@@ -1139,36 +1271,6 @@
       "new": true
     },
     {
-      "id": "rss:59e87ee6-7fac-3971-a663-af949a69446e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-      "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "time": "2026-12-31T22:36:02+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:a1a3994b-e597-3756-935d-d16967872fba",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Lundin Gold Share Capital and Voting Rights Update",
-      "summary": "Lundin Gold Inc. (TSX: LUG; Nasdaq Stockholm: LUG; OTCQX: LUGDF) (\"Lundin Gold\" or the \"Company\") reports the following in accordance with the Swedish Financial Instruments Trading Act. PDF Version",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lundin-gold-share-capital-voting-220000378.html?.tsrc=rss",
-      "time": "2026-12-31T22:00:00+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:2f6b884a-fa25-3dcd-830b-8192bb584bc0",
       "source": "Yahoo Finance",
       "kind": "headline",
@@ -1186,64 +1288,16 @@
       "new": true
     },
     {
-      "id": "rss:6f2cdd9a-e9c2-32e1-8eaf-4e9efcf3da7e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AAPL",
-      "title": "Apple\u2019s $249 AirPods may be causing an unexpected iPhone problem",
-      "summary": "Some iPhone owners report losing more than 100GB of storage space after connecting their wireless earbuds.",
-      "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem?.tsrc=rss",
-      "time": "2026-12-31T20:47:00+00:00",
-      "touches": [
-        "AAPL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
       "id": "rss:f6f7f243-49c9-3a23-85be-0ccad869f2e6",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "GC=F",
+      "ticker": "GLD",
       "title": "AI Boom Or Bust? Plan $1 Million For Both",
       "summary": "Say you have $1 million, and you are about to live on it. In 2027, AI stocks could boom or break. Prices could cool or keep rising. No one knows which. So we tested a plain mix of stocks, Treasuries and a little gold.",
       "link": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31?.tsrc=rss",
       "time": "2026-12-31T20:10:24+00:00",
       "touches": [
-        "GC=F",
         "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:7a0349b6-ee91-3d00-bc89-93cfdaa29145",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "BC-Gold-Silver",
-      "summary": "NEW YORK (AP) \u2014 Futures trading on the NY Merc Thursday:Open High Low Settle Chg.'s open int 371,268 up 959  SILVER  5,000 troy oz.",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200015477.html?.tsrc=rss",
-      "time": "2026-12-31T20:00:15+00:00",
-      "touches": [
-        "GC=F"
-      ],
-      "tags": [
-        "macro"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:38fe80fb-f6fc-339d-bd6d-b327ccb044de",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GC=F",
-      "title": "Gold's Record Rally Turns Into Its Worst Year Since 2013",
-      "summary": "Happy New Year, traders. Welcome to our final market wrap of 2026, where we take a look back at the year of trading in gold markets with a focus on the market news, economic data, and headlines that had the most impact on gold prices and other key correlated assets\u2014and may continue to in the future.",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/golds-record-rally-turns-worst-193228246.html?.tsrc=rss",
-      "time": "2026-12-31T19:32:28+00:00",
-      "touches": [
-        "GC=F"
       ],
       "tags": [],
       "new": true
@@ -1307,51 +1361,6 @@
       "time": "2026-12-31T11:16:00+00:00",
       "touches": [
         "RGLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:2f2d4c91-4e1d-3677-9cc2-c8ded177e2be",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "A 72-Year-Old Widow Was Giving Away Her Late Husband\u2019s Fishing Gear When She Found 25 Gold Coins in the Tackle Box. He Paid About $15,210 in 2007, They\u2019re Worth $90,918, and His Lifetime\u2019s Gain Will Never Be Taxed",
-      "summary": "A 72-year-old widow found 25 American Buffalo gold coins in her late husband's tackle box. He bought them in January 2007 for about $15,210. As of the Dec. 24, 2026 close, they were worth about $90,918.",
-      "link": "https://247wallst.com/personal-finance/2026/12/30/a-72-year-old-widow-was-giving-away-her-late-husbands-fishing-gear-when-she-found-25-gold-coins-in-the-tackle-box-he-paid-about-15210-in-2007-theyre-worth-90918-and-his-lifeti/?.tsrc=rss",
-      "time": "2026-12-31T04:18:00+00:00",
-      "touches": [
-        "GLD"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:c86a2392-bb00-3482-8070-73721c09643a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "NEM",
-      "title": "How Bad Would Failed Panama Talks Be For Franco-Nevada Stock?",
-      "summary": "If you own Franco-Nevada, the decision to follow is in Panama. The Cobre Panam\u00e1 mine has been closed for some time and now sends the company only ounces from processing ore left in stockpiles. On November 17, 2026, Franco-Nevada said Panama's government would start formal talks with its partner, First Quantum Minerals, on a new agreement for the mine. Talks can fail, so it is fair to ask how much of what you own would go with them.",
-      "link": "https://www.trefis.com/stock/fnv/articles/639808/how-bad-would-failed-panama-talks-be-for-franco-nevada-stock/2026-12-30?.tsrc=rss",
-      "time": "2026-12-31T00:53:27+00:00",
-      "touches": [
-        "NEM"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:0e29c5ce-c3dd-360d-9f62-954289b41032",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GLD",
-      "title": "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000",
-      "summary": "A retired mechanic, now 70, bought one gold coin with each year's tax refund from 2005 to 2015. The 11 coins cost about $11,704 and were worth about $40,004 as of the Dec. 24, 2026 close.",
-      "link": "https://247wallst.com/personal-finance/2026/12/30/a-mechanic-bought-one-gold-coin-with-his-tax-refund-every-april-from-2005-to-2015-now-70-he-has-11-coins-that-cost-about-11700-and-are-worth-about-40000/?.tsrc=rss",
-      "time": "2026-12-30T23:52:00+00:00",
-      "touches": [
-        "GLD"
       ],
       "tags": [],
       "new": true
